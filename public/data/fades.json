@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-26T20:10+00:00",
+ "generated_at": "2026-11-28T22:08+00:00",
  "season": 2026,
  "week": 12,
  "rule": {
@@ -3393,6 +3393,34 @@
      "trackN": 524
     },
     {
+     "player_id": "00-0036410",
+     "name": "Tee Higgins",
+     "team": "CIN",
+     "opp": "NO",
+     "pos": "WR",
+     "depth": "WR2",
+     "line": 86.7,
+     "est": 51.9,
+     "z": 4.83,
+     "games": [
+      59,
+      95,
+      90,
+      157,
+      22,
+      148,
+      155,
+      32,
+      66,
+      43
+     ],
+     "why": [
+      "one big game (157) lifts his average -- 79 a game in the others"
+     ],
+     "track": 0.814,
+     "trackN": 524
+    },
+    {
      "player_id": "00-0040236",
      "name": "Kyle Monangai",
      "team": "CHI",
@@ -3507,34 +3535,6 @@
      "trackN": 524
     },
     {
-     "player_id": "00-0036410",
-     "name": "Tee Higgins",
-     "team": "CIN",
-     "opp": "NO",
-     "pos": "WR",
-     "depth": "WR2",
-     "line": 86.7,
-     "est": 63.5,
-     "z": 2.91,
-     "games": [
-      59,
-      95,
-      90,
-      157,
-      22,
-      148,
-      155,
-      32,
-      66,
-      43
-     ],
-     "why": [
-      "one big game (157) lifts his average -- 79 a game in the others"
-     ],
-     "track": 0.716,
-     "trackN": 657
-    },
-    {
      "player_id": "00-0039798",
      "name": "Isaiah Davis",
      "team": "NYJ",
@@ -3639,28 +3639,6 @@
      "trackN": 657
     },
     {
-     "player_id": "00-0038977",
-     "name": "Tank Dell",
-     "team": "HOU",
-     "opp": "BAL",
-     "pos": "WR",
-     "depth": "WR4",
-     "line": 49.5,
-     "est": 36.1,
-     "z": 2.23,
-     "games": [
-      45,
-      105,
-      21,
-      27
-     ],
-     "why": [
-      "one big game (105) lifts his average -- 31 a game in the others"
-     ],
-     "track": 0.716,
-     "trackN": 657
-    },
-    {
      "player_id": "00-0039139",
      "name": "Jahmyr Gibbs",
      "team": "DET",
@@ -3745,7 +3723,7 @@
      "trackN": 657
     }
    ],
-   "updated_at": "2026-11-26T15:10-05:00"
+   "updated_at": "2026-11-28T17:08-05:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-26T20:10+00:00",
+ "generated_at": "2026-11-28T22:09+00:00",
  "season": 2026,
  "week": 12,
  "liveFromWeek": 9,
@@ -3571,12 +3571,12 @@
      "team": "HOU",
      "opp": "BAL",
      "pos": "RB",
-     "chance": 0.3401,
+     "chance": 0.3403,
      "hits": 1,
      "n": 8,
      "own": 0.125,
-     "lift": 0.2151,
-     "est": 67.1,
+     "lift": 0.2153,
+     "est": 67.8,
      "recent": [
       [
        "2025",
@@ -3615,9 +3615,171 @@
       ]
      ],
      "why": [
-      "+4.0 touches a game from teammates who are out",
       "2.3 red-zone touches a game",
       "touches up: 17.9 lately vs 13.8",
+      "scored in 1 of his last 8 games"
+     ],
+     "result": null
+    },
+    {
+     "player_id": "00-0033555",
+     "name": "Mack Hollins",
+     "team": "NE",
+     "opp": "LAC",
+     "pos": "WR",
+     "chance": 0.289,
+     "hits": 1,
+     "n": 8,
+     "own": 0.125,
+     "lift": 0.164,
+     "est": 50.3,
+     "recent": [
+      [
+       "2025",
+       "",
+       0
+      ],
+      [
+       "2026-09-09",
+       "SEA",
+       0
+      ],
+      [
+       "2026-09-20",
+       "PIT",
+       0
+      ],
+      [
+       "2026-09-27",
+       "JAX",
+       0
+      ],
+      [
+       "2026-10-04",
+       "BUF",
+       0
+      ],
+      [
+       "2026-11-08",
+       "GB",
+       1
+      ],
+      [
+       "2026-11-15",
+       "DET",
+       0
+      ]
+     ],
+     "why": [
+      "+1.5 touches a game from teammates who are out",
+      "scored in 1 of his last 8 games"
+     ],
+     "result": null
+    },
+    {
+     "player_id": "00-0037239",
+     "name": "Chris Olave",
+     "team": "NO",
+     "opp": "CIN",
+     "pos": "WR",
+     "chance": 0.2872,
+     "hits": 1,
+     "n": 8,
+     "own": 0.125,
+     "lift": 0.1622,
+     "est": 78.2,
+     "recent": [
+      [
+       "2026-10-05",
+       "ATL",
+       0
+      ],
+      [
+       "2026-10-11",
+       "MIN",
+       0
+      ],
+      [
+       "2026-10-18",
+       "NYG",
+       1
+      ],
+      [
+       "2026-10-25",
+       "PIT",
+       0
+      ],
+      [
+       "2026-11-08",
+       "CLE",
+       0
+      ],
+      [
+       "2026-11-15",
+       "CAR",
+       0
+      ],
+      [
+       "2026-11-22",
+       "CHI",
+       0
+      ]
+     ],
+     "why": [
+      "scored in 1 of his last 8 games"
+     ],
+     "result": null
+    },
+    {
+     "player_id": "00-0037238",
+     "name": "Drake London",
+     "team": "ATL",
+     "opp": "MIN",
+     "pos": "WR",
+     "chance": 0.2822,
+     "hits": 1,
+     "n": 8,
+     "own": 0.125,
+     "lift": 0.1572,
+     "est": 77.0,
+     "recent": [
+      [
+       "2026-10-05",
+       "NO",
+       0
+      ],
+      [
+       "2026-10-11",
+       "BAL",
+       0
+      ],
+      [
+       "2026-10-18",
+       "CHI",
+       0
+      ],
+      [
+       "2026-10-25",
+       "SF",
+       1
+      ],
+      [
+       "2026-11-01",
+       "TB",
+       0
+      ],
+      [
+       "2026-11-08",
+       "CIN",
+       0
+      ],
+      [
+       "2026-11-15",
+       "KC",
+       0
+      ]
+     ],
+     "why": [
       "scored in 1 of his last 8 games"
      ],
      "result": null
@@ -3678,56 +3840,56 @@
      "result": null
     },
     {
-     "player_id": "00-0037239",
-     "name": "Chris Olave",
-     "team": "NO",
-     "opp": "CIN",
-     "pos": "WR",
-     "chance": 0.2705,
+     "player_id": "00-0038935",
+     "name": "Brenton Strange",
+     "team": "JAX",
+     "opp": "TEN",
+     "pos": "TE",
+     "chance": 0.2767,
      "hits": 1,
      "n": 8,
      "own": 0.125,
-     "lift": 0.1455,
-     "est": 74.9,
+     "lift": 0.1517,
+     "est": 35.2,
      "recent": [
       [
-       "2026-10-05",
-       "ATL",
+       "2026-10-04",
+       "CIN",
        0
       ],
       [
        "2026-10-11",
-       "MIN",
+       "PHI",
        0
       ],
       [
        "2026-10-18",
-       "NYG",
-       1
-      ],
-      [
-       "2026-10-25",
-       "PIT",
+       "HOU",
        0
       ],
       [
-       "2026-11-08",
-       "CLE",
+       "2026-11-01",
+       "IND",
+       0
+      ],
+      [
+       "2026-11-05",
+       "BAL",
        0
       ],
       [
        "2026-11-15",
-       "CAR",
-       0
+       "TEN",
+       1
       ],
       [
        "2026-11-22",
-       "CHI",
+       "NYG",
        0
       ]
      ],
      "why": [
-      "+1.0 touches a game from teammates who are out",
+      "+1.5 touches a game from teammates who are out",
       "scored in 1 of his last 8 games"
      ],
      "result": null
@@ -3786,171 +3948,9 @@
       "scored in 1 of his last 8 games"
      ],
      "result": null
-    },
-    {
-     "player_id": "00-0037238",
-     "name": "Drake London",
-     "team": "ATL",
-     "opp": "MIN",
-     "pos": "WR",
-     "chance": 0.2661,
-     "hits": 1,
-     "n": 8,
-     "own": 0.125,
-     "lift": 0.1411,
-     "est": 73.2,
-     "recent": [
-      [
-       "2026-10-05",
-       "NO",
-       0
-      ],
-      [
-       "2026-10-11",
-       "BAL",
-       0
-      ],
-      [
-       "2026-10-18",
-       "CHI",
-       0
-      ],
-      [
-       "2026-10-25",
-       "SF",
-       1
-      ],
-      [
-       "2026-11-01",
-       "TB",
-       0
-      ],
-      [
-       "2026-11-08",
-       "CIN",
-       0
-      ],
-      [
-       "2026-11-15",
-       "KC",
-       0
-      ]
-     ],
-     "why": [
-      "scored in 1 of his last 8 games"
-     ],
-     "result": null
-    },
-    {
-     "player_id": "00-0038935",
-     "name": "Brenton Strange",
-     "team": "JAX",
-     "opp": "TEN",
-     "pos": "TE",
-     "chance": 0.2626,
-     "hits": 1,
-     "n": 8,
-     "own": 0.125,
-     "lift": 0.1376,
-     "est": 32.5,
-     "recent": [
-      [
-       "2026-10-04",
-       "CIN",
-       0
-      ],
-      [
-       "2026-10-11",
-       "PHI",
-       0
-      ],
-      [
-       "2026-10-18",
-       "HOU",
-       0
-      ],
-      [
-       "2026-11-01",
-       "IND",
-       0
-      ],
-      [
-       "2026-11-05",
-       "BAL",
-       0
-      ],
-      [
-       "2026-11-15",
-       "TEN",
-       1
-      ],
-      [
-       "2026-11-22",
-       "NYG",
-       0
-      ]
-     ],
-     "why": [
-      "scored in 1 of his last 8 games"
-     ],
-     "result": null
-    },
-    {
-     "player_id": "00-0033555",
-     "name": "Mack Hollins",
-     "team": "NE",
-     "opp": "LAC",
-     "pos": "WR",
-     "chance": 0.2612,
-     "hits": 1,
-     "n": 8,
-     "own": 0.125,
-     "lift": 0.1362,
-     "est": 44.5,
-     "recent": [
-      [
-       "2025",
-       "",
-       0
-      ],
-      [
-       "2026-09-09",
-       "SEA",
-       0
-      ],
-      [
-       "2026-09-20",
-       "PIT",
-       0
-      ],
-      [
-       "2026-09-27",
-       "JAX",
-       0
-      ],
-      [
-       "2026-10-04",
-       "BUF",
-       0
-      ],
-      [
-       "2026-11-08",
-       "GB",
-       1
-      ],
-      [
-       "2026-11-15",
-       "DET",
-       0
-      ]
-     ],
-     "why": [
-      "scored in 1 of his last 8 games"
-     ],
-     "result": null
     }
    ],
-   "updated_at": "2026-11-26T15:10-05:00"
+   "updated_at": "2026-11-28T17:09-05:00"
   }
  ]
 }
