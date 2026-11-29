@@ -41,6 +41,13 @@
    "file": "2026-wk11.json",
    "backfilled": false,
    "snapshot_at": "2026-11-22T16:51:38.482Z"
+  },
+  {
+   "season": 2026,
+   "week": 12,
+   "file": "2026-wk12.json",
+   "backfilled": false,
+   "snapshot_at": "2026-11-29T16:51:57.603Z"
   }
  ]
 }

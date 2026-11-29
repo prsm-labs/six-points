@@ -41,6 +41,13 @@
    "file": "2026-wk11.json",
    "source": "lock",
    "generated_at": "2026-11-17T11:01:01.651349+00:00"
+  },
+  {
+   "season": 2026,
+   "week": 12,
+   "file": "2026-wk12.json",
+   "source": "lock",
+   "generated_at": "2026-11-24T11:01:02.267399+00:00"
   }
  ]
 }
