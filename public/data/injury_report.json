@@ -10903,6 +10903,41 @@
         "injury": "Shoulder"
       },
       {
+        "team": "CAR",
+        "name": "Bobby Okereke",
+        "position": "LB",
+        "status": "Out",
+        "injury": "Foot"
+      },
+      {
+        "team": "CAR",
+        "name": "Feleipe Franks",
+        "position": "TE",
+        "status": "Questionable",
+        "injury": "Wrist"
+      },
+      {
+        "team": "CAR",
+        "name": "Patrick Jones II",
+        "position": "LB",
+        "status": "Out",
+        "injury": "Ankle"
+      },
+      {
+        "team": "CAR",
+        "name": "Thomas Incoom",
+        "position": "LB",
+        "status": "Questionable",
+        "injury": "Calf"
+      },
+      {
+        "team": "CAR",
+        "name": "Jonathon Brooks",
+        "position": "RB",
+        "status": "Questionable",
+        "injury": "Groin"
+      },
+      {
         "team": "CHI",
         "name": "Elijah Hicks",
         "position": "S",
@@ -10971,13 +11006,6 @@
         "position": "DE",
         "status": "Out",
         "injury": "Hamstring"
-      },
-      {
-        "team": "CLE",
-        "name": "Raheim Sanders",
-        "position": "RB",
-        "status": "Questionable",
-        "injury": "Hip"
       },
       {
         "team": "CLE",
@@ -11202,13 +11230,6 @@
         "position": "TE",
         "status": "Questionable",
         "injury": "Knee"
-      },
-      {
-        "team": "IND",
-        "name": "Cam Taylor-Britt",
-        "position": "CB",
-        "status": "Questionable",
-        "injury": "Groin"
       },
       {
         "team": "IND",
@@ -11596,10 +11617,24 @@
         "injury": "Illness"
       },
       {
+        "team": "NYG",
+        "name": "Elijah Campbell",
+        "position": "S",
+        "status": "Out",
+        "injury": "Hamstring"
+      },
+      {
+        "team": "NYG",
+        "name": "Andru Phillips",
+        "position": "CB",
+        "status": "Questionable",
+        "injury": "Neck"
+      },
+      {
         "team": "NYJ",
         "name": "David Onyemata",
         "position": "DT",
-        "status": "Questionable",
+        "status": "Out",
         "injury": "Abdomen"
       },
       {
@@ -11734,6 +11769,55 @@
         "position": "WR",
         "status": "Out",
         "injury": "Groin"
+      },
+      {
+        "team": "TB",
+        "name": "Christian Rozeboom",
+        "position": "LB",
+        "status": "Questionable",
+        "injury": "Finger"
+      },
+      {
+        "team": "TB",
+        "name": "Antoine Winfield Jr.",
+        "position": "S",
+        "status": "Out",
+        "injury": "Ankle"
+      },
+      {
+        "team": "TB",
+        "name": "SirVocea Dennis",
+        "position": "LB",
+        "status": "Questionable",
+        "injury": "Back"
+      },
+      {
+        "team": "TB",
+        "name": "Josh Hayes",
+        "position": "CB",
+        "status": "Out",
+        "injury": "Knee"
+      },
+      {
+        "team": "TB",
+        "name": "Jalen McMillan",
+        "position": "WR",
+        "status": "Questionable",
+        "injury": "Knee"
+      },
+      {
+        "team": "TB",
+        "name": "Elijah Simmons",
+        "position": "DT",
+        "status": "Questionable",
+        "injury": "Concussion"
+      },
+      {
+        "team": "TB",
+        "name": "Benjamin Morrison",
+        "position": "CB",
+        "status": "Out",
+        "injury": "Hamstring"
       },
       {
         "team": "TEN",
