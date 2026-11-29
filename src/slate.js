@@ -28,7 +28,7 @@ export function loadSlate({ all = false } = {}) {
   caches[k] = (async () => {
     const data = await fetchJson(all ? '/data/all_matchups_latest.json?all=1' : '/data/all_matchups_latest.json')
     if (!data) return null
-    const odds = await fetchJson(`/data/odds/${data.season}-wk${data.week}.json`)
+    const odds = null // 2026-11-29 (user): sportsbook prices / edges hidden app-wide; build_odds.py still pulls anytime-TD prices for internal tracking
     return { ...enrichSlate(data, odds), past: Boolean(data.past), replay: Boolean(data.replay) }
   })()
   return caches[k]

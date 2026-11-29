@@ -74,7 +74,6 @@ function ListCard({ title, sub, items, renderRow, prop = 'td', defTag = 'td' }) 
               </div>
               <div className="meta-line small" style={{ margin: 0 }}>
                 {m.position}<DepthTag m={m} /> vs {m.opponent}{defText && <span title={defTitle}>{` · ${defText}`}</span>}
-                {m.book ? ` · ${fmtAmerican(m.book.best)} ${m.book.bestBook}` : ''}
               </div>
             </div>
           </div>
@@ -225,8 +224,6 @@ function QuickReads() {
         <ListCard title="🔥 Hot Hands" sub="Scored in the last 3 games, outside the week's top 25% — the group that beat the model" items={hot} renderRow={(m) => fmtPct(m.p_td, 1)} />
         {priced.length > 0 && (
           <>
-            <ListCard title="📖 We Rate Higher Than the Book" sub="Anytime TD, our chance most above the best price. Context, not value: in week 7 this group scored at the book's number (we said 24.5%, book 17.2%, 17.0% scored). mkt = market check" items={bestValue} renderRow={edgeRow} />
-            <ListCard title="📖 Book Rates Higher Than Us" sub="Priced shorter than our chance. Not a fade: in week 7 these scored nearer the book's number (we said 14.8%, book 20.3%, 18.7% scored). mkt = market check" items={overvalued} renderRow={edgeRow} />
           </>
         )}
         <div className="card cheat-list">

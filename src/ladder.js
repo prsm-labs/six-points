@@ -33,6 +33,6 @@ export function teamLadder(players, { alts = 2 } = {}) {
     for (const m of inBand.slice(0, 1 + alts)) used.add(m.player_id)
     return { ...band, pick: inBand[0] || null, alts: inBand.slice(1, 1 + alts), size: inBand.length }
   })
-  const honorable = rows.map((r) => r.m).filter((m) => !used.has(m.player_id) && m.market != null).sort(valueSort)[0] || null
+  const honorable = rows.map((r) => r.m).filter((m) => !used.has(m.player_id)).sort(valueSort)[0] || null // 2026-11-29: no book prices -> HM = highest chance left
   return { bands, honorable, count: rows.length }
 }

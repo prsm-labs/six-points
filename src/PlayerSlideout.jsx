@@ -355,8 +355,7 @@ export default function PlayerSlideout() {
                     {ydsRankText(weekRow) && <div title={ydsRankTitle(weekRow)}>Yards: {weekRow.opponent} {ydsRankText(weekRow)} <span className="meta-line small">({weekRow.position === 'WR' ? 'context — not in Est. Yards for WRs' : 'part of Est. Yards and the 100+ chance'})</span></div>}
                     {whoScoresText(weekRow) && <div title={ROLE_NOTE}>{whoScoresText(weekRow)} <span className="meta-line small">(context — not in the grade)</span></div>}
                     {weekRow.td_l3 != null && <div>TDs in his last 3 games: {weekRow.td_l3} (last game {weekRow.td_last ?? 0}){weekRow.hotHand ? ' · 🔥 hot hand outside the top 25%' : ''}</div>}
-                    <div>Anytime TD: <AllBookLinks book={weekRow.book} /> <StatePicker /></div>
-                    {weekRow.edge != null && <div title={edgeText(weekRow)}>vs best price: <span className={edgeClass(weekRow.edge)}>{fmtEdge(weekRow.edge)} pts</span> · market check <b>{weekRow.market}%</b> <span className="meta-line small">(half ours, half the book — context, not in the grade)</span></div>}
+                    {false && weekRow.edge != null && <div title={edgeText(weekRow)}>vs best price: <span className={edgeClass(weekRow.edge)}>{fmtEdge(weekRow.edge)} pts</span> · market check <b>{weekRow.market}%</b> <span className="meta-line small">(half ours, half the book — context, not in the grade)</span></div>}
                     </div>
                     </Fold>
                     <div className="slideout-gambly">Send to Gambly:

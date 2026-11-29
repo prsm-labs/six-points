@@ -140,7 +140,6 @@ export default function MyPicksTab() {
                       </div>
                     </div>
                   </div>
-                  {sameWeek && <span className="pick-book"><BestPriceLink book={m.book} /></span>}
                   <span className="pick-result">
                     {!res && <span className="meta-line small">pending</span>}
                     {res && (

@@ -38,8 +38,9 @@ export const PROPS = {
 }
 
 export const MODES = [
-  { key: 'balanced', label: '⚖️ Balanced', blurb: 'Strongest TD pairs by the model, best value TD pairs, soft matchups, hot hands, a same-game stack and a yards pair' },
-  { key: 'value', label: '💰 Value vs book', blurb: 'TD + TD pairs, different games, ranked by expected return at the best book, using the market check chance (half ours, half the book)' },
+  { key: 'balanced', label: '⚖️ Balanced', blurb: 'Strongest TD pairs by the model, soft matchups, hot hands, a same-game stack and a yards pair' },
+  // 2026-11-29 (user): sportsbook prices / edges hidden app-wide: 💰 Value vs book mode removed
+  // { key: 'value', label: '💰 Value vs book', blurb: 'TD + TD pairs, different games, ranked by expected return at the best book, using the market check chance (half ours, half the book)' },
   { key: 'safest', label: '🛡️ Safest', blurb: 'Highest chance both legs hit, any prop' },
   { key: 'hot', label: '🔥 Hot hands', blurb: 'At least one leg is a 🔥 hot hand (scored in his last 3 games, outside the top 25%) or on Breakout Watch' },
   { key: 'soft', label: '▲ Soft matchups', blurb: "Both legs face one of this week's softest TD defenses (top third)" },

@@ -232,10 +232,8 @@ export default function KingOfEndZone() {
                   <SortTh label="TD %" sortKeyName="p_td" {...th} />
                   <SortTh label="Long TD %" sortKeyName="longTd" {...th} />
                   <SortTh label="20+ plays / touch" sortKeyName="x20" {...th} />
-                  <SortTh label="Anytime TD" sortKeyName="bestPrice" {...th} />
                   <SortTh label="Payout if king" sortKeyName="payout" {...th} />
                   <SortTh label="Promo EV" sortKeyName="promoEv" {...th} />
-                  <SortTh label="$5 bet EV" sortKeyName="betEv" {...th} />
                 </tr>
               </thead>
               <tbody>
@@ -260,12 +258,8 @@ export default function KingOfEndZone() {
                     <td className="num">{fmtPct(r.p_td, 1)}</td>
                     <td className="num" title={r.pLong != null ? `${Math.round(r.pLong * 100)}% of his TDs project as 20+ yards` : 'Return / defensive TDs run long by nature'}>{r.longTd != null ? fmtPct(r.longTd, 1) : '—'}</td>
                     <td className="num" title="His 20+ yard runs + catches per touch (this season, blended with last season)">{r.x20 != null ? fmtPct(r.x20, 1) : '—'}</td>
-                    <td className="num nowrap" title={r.m ? booksText(r.m.book) : 'D/ST anytime TD price (when the books list it)'} onClick={(e) => e.stopPropagation()}>
-                      {r.m ? <BestPriceLink book={r.m.book} /> : r.bestPrice != null ? fmtAmerican(r.bestPrice) : '—'}
-                    </td>
                     <td className="num">{fmtUsd(r.payout)}</td>
                     <td className={`num ${r.promoEv >= 25 ? 'edge-value' : ''}`}>{r.promoEv != null ? `$${r.promoEv.toFixed(2)}` : '—'}</td>
-                    <td className={`num ${r.betEv > 0 ? 'edge-value' : ''}`} title="The $5 qualifying anytime-TD bet itself at the best price, with our TD %">{r.betEv != null ? `${r.betEv >= 0 ? '+' : '-'}$${Math.abs(r.betEv).toFixed(2)}` : '—'}</td>
                   </tr>
                 ))}
               </tbody>

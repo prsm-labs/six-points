@@ -34,10 +34,7 @@ function PickLine({ m, alt }) {
         </div>
         <div className="ladder-stats">
           <b>{fmtPct(m.p_td, 1)}</b>{' '}
-          <span title={m.book ? booksText(m.book) : 'No sportsbook price yet — banded by our fair price'}>
-            {price?.priced ? <BestPriceLink book={m.book} /> : <span className="meta-line small">fair {fmtAmerican(price?.am)}</span>}
-          </span>
-          {m.market != null && <span className="meta-line small" title={MARKET_NOTE}> · mkt {m.market}%</span>}
+          <span className="meta-line small" title="Our chance as a price (no vig)">fair {fmtAmerican(price?.am)}</span>
         </div>
       </div>
       {!alt && <GradeBadge grade={m.grade} m={m} />}
@@ -69,7 +66,7 @@ function TeamSide({ team, opp, players }) {
         </div>
       ))}
       <div className="ladder-band">
-        <div className="ladder-band-label" title="Highest market check on the team not already shown above">HM</div>
+        <div className="ladder-band-label" title="Highest TD % on the team not already shown above">HM</div>
         <div>{ladder.honorable ? <PickLine m={ladder.honorable} /> : <span className="meta-line small">—</span>}</div>
       </div>
     </div>
@@ -103,11 +100,9 @@ export default function LadderTab() {
   return (
     <div>
       <div className="note">
-        🪜 <b>Game Ladder</b> — each team's anytime-TD picks from favorite to super-deep longshot, banded by the best sportsbook
-        price ({LADDER_BANDS.map((b) => `${b.short} ${b.title.replace('Best price ', '')}`).join(' · ')}). Inside a band the pick has
-        the highest market check (mkt: half our TD %, half the book's, vig out — where we and the book disagreed, the book was
-        closer), with the next two below it. HM = highest market check left on the team.
-        No price yet = banded by our fair price. The defense line is context: the TD % already includes the opponent's TD defense.
+        🪜 <b>Game Ladder</b> — each team's anytime-TD picks from favorite to super-deep longshot, banded by our own fair price
+        ({LADDER_BANDS.map((b) => `${b.short} ${b.title.replace('Best price ', '')}`).join(' · ')}). Inside a band the pick has
+        the highest TD %, with the next two below it. HM = highest TD % left on the team. The defense line is context: the TD % already includes the opponent's TD defense.
       </div>
       <MatchupFilterNote />
       <div className="toolbar-row"><StatePicker /></div>

@@ -32,7 +32,6 @@ function Leg({ l }) {
         </div>
         <div className="meta-line small" style={{ margin: 0 }}>
           {PROPS[l.prop].emoji} {PROPS[l.prop].label} <b>{fmtPct(l.chance, 1)}</b>
-          {l.prop === 'td' && m.book && <> · <BestPriceLink book={m.book} /></>}
           {' '}· vs {m.opponent}
         </div>
       </div>
@@ -50,7 +49,6 @@ function PairCard({ pr, boost, started }) {
   if (pr.legs.every((l) => l.m.def_tier === 'soft')) why.push('both vs soft TD defenses ▲')
   if (pr.legs.some((l) => l.m.hotHand)) why.push('🔥 hot hand leg')
   if (pr.legs.some((l) => l.m.def_tier === 'tough')) why.push('⚠ a leg faces a tough defense ▼')
-  if (pr.ev != null && pr.ev > 0) why.push('book pays more than the market check price')
   const text = betText(pr.legs.map((l) => betLine(l.m, l.prop === 'td' ? 'td' : 'yds100')), { sameGame: pr.sameGame })
   const legBooks = pr.legs.map((l) => l.m.book)
   const multi = ['FD', 'DK'].map((bk) => ({ bk, link: pr.parlay && pr.legs.every((l) => l.prop === 'td') ? multiBetUrl(legBooks, bk) : null })).filter((x) => x.link?.url)
@@ -64,7 +62,7 @@ function PairCard({ pr, boost, started }) {
       {pr.legs.map((l) => <Leg key={`${l.m.player_id}-${l.prop}`} l={l} />)}
       <div className="pair-foot">
         <div><b>Both hit {fmtPct(pr.chance, 1)}</b> <span className="meta-line small">· at least one {fmtPct(atLeastOne, 0)} · exactly one {fmtPct(exactlyOne, 0)} · fair {fmtAmerican(pr.fair)}</span></div>
-        {pr.parlay && (
+        {false && pr.parlay && ( /* 2026-11-29 (user): sportsbook prices / edges hidden app-wide */
           <div className="meta-line small" style={{ margin: 0 }}>
             Book parlay {fmtAmerican(pr.parlay.american)} at {BOOK_NAMES[pr.parlay.book] || pr.parlay.book} ({pr.parlay.legs.map(fmtAmerican).join(' × ')})
             {boost > 0 && <> → boosted {fmtAmerican(toAmerican(pr.parlay.boostedDec))}</>}
@@ -136,14 +134,14 @@ function LiveBoard() {
           {lockedBoard.map((r) => (
             <div key={r.key} className={`card pair-card ${r.starRank ? 'star' : ''}`}>
               <div className="pair-head"><span className="pair-section">{r.section}</span>{r.starRank && <span className="pair-star">★{r.starRank} BEST</span>} <span className="meta-line small">🔒 locked {new Date(locked.locked_at).toLocaleString()}</span></div>
-              {r.legs.map((l) => <div key={l.player_id + l.prop} className="meta-line" style={{ margin: '4px 0' }}>{PROPS[l.prop].emoji} <b>{l.name}</b> ({l.team}) {PROPS[l.prop].label} {l.chancePct}%{l.book ? ` · ${fmtAmerican(l.book.best)} ${l.book.bestBook}` : ''}</div>)}
-              <div><b>Both hit {r.chancePct}%</b> <span className="meta-line small">fair {fmtAmerican(r.fair)}{r.parlay ? ` · book ${fmtAmerican(r.parlay.american)} ${r.parlay.book}` : ''}</span></div>
+              {r.legs.map((l) => <div key={l.player_id + l.prop} className="meta-line" style={{ margin: '4px 0' }}>{PROPS[l.prop].emoji} <b>{l.name}</b> ({l.team}) {PROPS[l.prop].label} {l.chancePct}%</div>)}
+              <div><b>Both hit {r.chancePct}%</b> <span className="meta-line small">fair {fmtAmerican(r.fair)}</span></div>
             </div>
           ))}
         </div>
       ) : (
         <div className="grid-cards">
-          {shown.length === 0 && <p className="empty-state">No pairs for this mode yet{mode === 'value' ? ' — value pairs need anytime TD prices (pulled Thursday / Saturday).' : '.'}</p>}
+          {shown.length === 0 && <p className="empty-state">No pairs for this mode yet{'.'}</p>}
           {shown.map((pr) => <PairCard key={pr.key} pr={pr} boost={boost} started={pr.legs.some((l) => started.has(l.m.team))} />)}
         </div>
       )}
