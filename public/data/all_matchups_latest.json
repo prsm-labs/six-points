@@ -258,7 +258,7 @@
         "RB3+": 0.08
       },
       "absent_reason": null,
-      "active_confirmed": true,
+      "active_confirmed": false,
       "teamGp": 10,
       "newTeam": false,
       "lastTeam": null,
@@ -755,7 +755,7 @@
         "RB3+": 0.08
       },
       "absent_reason": null,
-      "active_confirmed": true,
+      "active_confirmed": false,
       "teamGp": 10,
       "newTeam": false,
       "lastTeam": null,
@@ -4992,7 +4992,7 @@
         "RB3+": 0.08
       },
       "absent_reason": null,
-      "active_confirmed": true,
+      "active_confirmed": false,
       "teamGp": 1,
       "newTeam": false,
       "lastTeam": null,
@@ -5605,7 +5605,7 @@
         "RB3+": 0.08
       },
       "absent_reason": null,
-      "active_confirmed": true,
+      "active_confirmed": false,
       "teamGp": 3,
       "newTeam": false,
       "lastTeam": null,
@@ -10222,7 +10222,7 @@
         "RB3+": 0.08
       },
       "absent_reason": null,
-      "active_confirmed": true,
+      "active_confirmed": false,
       "teamGp": 10,
       "newTeam": true,
       "lastTeam": "PIT",
@@ -10988,7 +10988,7 @@
         "WR3": 0.138
       },
       "absent_reason": null,
-      "active_confirmed": true,
+      "active_confirmed": false,
       "teamGp": 10,
       "newTeam": false,
       "lastTeam": null,
@@ -12244,7 +12244,7 @@
         "TE3+": 0.071
       },
       "absent_reason": null,
-      "active_confirmed": true,
+      "active_confirmed": false,
       "teamGp": 10,
       "newTeam": true,
       "lastTeam": "MIA",
@@ -13113,7 +13113,7 @@
         "ypt": 3.68326
       },
       "absent_reason": null,
-      "active_confirmed": true,
+      "active_confirmed": false,
       "teamGp": 10,
       "newTeam": false,
       "lastTeam": null,
@@ -18097,7 +18097,7 @@
         "WR3": 0.138
       },
       "absent_reason": null,
-      "active_confirmed": true,
+      "active_confirmed": false,
       "teamGp": 8,
       "newTeam": false,
       "lastTeam": null,
@@ -20940,7 +20940,7 @@
         "WR3": 0.138
       },
       "absent_reason": null,
-      "active_confirmed": true,
+      "active_confirmed": false,
       "teamGp": 9,
       "newTeam": false,
       "lastTeam": null,
@@ -21825,7 +21825,7 @@
         "WR3": 0.138
       },
       "absent_reason": null,
-      "active_confirmed": true,
+      "active_confirmed": false,
       "teamGp": 2,
       "newTeam": false,
       "lastTeam": null,
@@ -23825,7 +23825,7 @@
         "WR3": 0.138
       },
       "absent_reason": null,
-      "active_confirmed": true,
+      "active_confirmed": false,
       "teamGp": 9,
       "newTeam": false,
       "lastTeam": null,
@@ -24959,7 +24959,7 @@
         "TE3+": 0.071
       },
       "absent_reason": null,
-      "active_confirmed": true,
+      "active_confirmed": false,
       "teamGp": 2,
       "newTeam": false,
       "lastTeam": null,
@@ -25084,7 +25084,7 @@
         "WR3": 0.138
       },
       "absent_reason": null,
-      "active_confirmed": true,
+      "active_confirmed": false,
       "teamGp": 8,
       "newTeam": true,
       "lastTeam": "NYJ",
@@ -25451,7 +25451,7 @@
         "WR3": 0.138
       },
       "absent_reason": null,
-      "active_confirmed": true,
+      "active_confirmed": false,
       "teamGp": 9,
       "newTeam": false,
       "lastTeam": null,
@@ -27198,7 +27198,7 @@
         "ypt": 5.91711
       },
       "absent_reason": null,
-      "active_confirmed": true,
+      "active_confirmed": false,
       "teamGp": 7,
       "newTeam": false,
       "lastTeam": null,
@@ -27826,7 +27826,7 @@
         "TE3+": 0.071
       },
       "absent_reason": null,
-      "active_confirmed": true,
+      "active_confirmed": false,
       "teamGp": 10,
       "newTeam": false,
       "lastTeam": null,
@@ -31556,7 +31556,7 @@
         "WR3": 0.138
       },
       "absent_reason": null,
-      "active_confirmed": true,
+      "active_confirmed": false,
       "teamGp": 10,
       "newTeam": false,
       "lastTeam": null,
@@ -33039,7 +33039,7 @@
         "TE3+": 0.071
       },
       "absent_reason": null,
-      "active_confirmed": true,
+      "active_confirmed": false,
       "teamGp": 9,
       "newTeam": false,
       "lastTeam": null,
@@ -33163,7 +33163,7 @@
         "RB3+": 0.08
       },
       "absent_reason": null,
-      "active_confirmed": true,
+      "active_confirmed": false,
       "teamGp": 4,
       "newTeam": true,
       "lastTeam": "PHI",
@@ -35365,7 +35365,7 @@
         "RB3+": 0.08
       },
       "absent_reason": null,
-      "active_confirmed": true,
+      "active_confirmed": false,
       "teamGp": 6,
       "newTeam": false,
       "lastTeam": null,
@@ -35489,7 +35489,7 @@
         "TE3+": 0.071
       },
       "absent_reason": null,
-      "active_confirmed": true,
+      "active_confirmed": false,
       "teamGp": 10,
       "newTeam": false,
       "lastTeam": null,
@@ -36586,7 +36586,7 @@
         "ypt": 4.8052
       },
       "absent_reason": null,
-      "active_confirmed": true,
+      "active_confirmed": false,
       "teamGp": 5,
       "newTeam": false,
       "lastTeam": null,
@@ -42028,7 +42028,7 @@
         "WR3": 0.138
       },
       "absent_reason": null,
-      "active_confirmed": true,
+      "active_confirmed": false,
       "teamGp": 6,
       "newTeam": false,
       "lastTeam": null,
@@ -44368,7 +44368,7 @@
         "TE3+": 0.071
       },
       "absent_reason": null,
-      "active_confirmed": true,
+      "active_confirmed": false,
       "teamGp": 2,
       "newTeam": false,
       "lastTeam": null,
@@ -46440,7 +46440,7 @@
         "WR3": 0.138
       },
       "absent_reason": null,
-      "active_confirmed": true,
+      "active_confirmed": false,
       "teamGp": 1,
       "newTeam": false,
       "lastTeam": null,
@@ -48985,7 +48985,7 @@
         "ypt": 5.34783
       },
       "absent_reason": null,
-      "active_confirmed": true,
+      "active_confirmed": false,
       "teamGp": 3,
       "newTeam": true,
       "lastTeam": "LV",
