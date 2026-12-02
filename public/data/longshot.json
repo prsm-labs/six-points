@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-02T16:01+00:00",
+ "generated_at": "2026-12-02T20:07+00:00",
  "season": 2026,
- "week": 12,
+ "week": 13,
  "liveFromWeek": 10,
  "rule": {
   "positions": [
@@ -48,14 +48,14 @@
  },
  "record": {
   "all": {
-   "n": 48,
-   "hits": 16,
-   "said": 0.2329
+   "n": 55,
+   "hits": 17,
+   "said": 0.2332
   },
   "live": {
-   "n": 16,
-   "hits": 4,
-   "said": 0.2444
+   "n": 23,
+   "hits": 5,
+   "said": 0.2415
   }
  },
  "weeks": [
@@ -932,7 +932,8 @@
      "pct": 0.9844,
      "rank": 2,
      "of": 64,
-     "result": null
+     "result": "miss",
+     "actual": 0
     },
     {
      "player_id": "00-0038129",
@@ -948,7 +949,8 @@
      "pct": 0.9688,
      "rank": 3,
      "of": 64,
-     "result": null
+     "result": "miss",
+     "actual": 0
     },
     {
      "player_id": "00-0033110",
@@ -964,7 +966,8 @@
      "pct": 0.9538,
      "rank": 4,
      "of": 65,
-     "result": null
+     "result": "miss",
+     "actual": 0
     },
     {
      "player_id": "00-0036244",
@@ -980,7 +983,8 @@
      "pct": 0.9231,
      "rank": 6,
      "of": 65,
-     "result": null
+     "result": "miss",
+     "actual": 0
     },
     {
      "player_id": "00-0041489",
@@ -996,7 +1000,8 @@
      "pct": 0.9107,
      "rank": 11,
      "of": 112,
-     "result": null
+     "result": "miss",
+     "actual": 0
     },
     {
      "player_id": "00-0039491",
@@ -1012,7 +1017,8 @@
      "pct": 0.9074,
      "rank": 11,
      "of": 108,
-     "result": null
+     "result": "hit",
+     "actual": 1
     },
     {
      "player_id": "00-0039410",
@@ -1028,7 +1034,8 @@
      "pct": 0.8929,
      "rank": 13,
      "of": 112,
-     "result": null
+     "result": "void",
+     "actual": null
     },
     {
      "player_id": "00-0034827",
@@ -1044,10 +1051,146 @@
      "pct": 0.8839,
      "rank": 14,
      "of": 112,
-     "result": null
+     "result": "miss",
+     "actual": 0
     }
    ],
    "updated_at": "2026-12-02T11:01-05:00"
+  },
+  {
+   "week": 13,
+   "replay": false,
+   "picks": [
+    {
+     "player_id": "00-0034960",
+     "name": "Jakobi Meyers",
+     "team": "JAX",
+     "opp": "CHI",
+     "pos": "WR",
+     "chance": 0.2971,
+     "rz3": 2.67,
+     "tch3": 8.3,
+     "gp": 3,
+     "rzSeason": 1.38,
+     "pct": 1.0,
+     "rank": 1,
+     "of": 97,
+     "result": null
+    },
+    {
+     "player_id": "00-0035229",
+     "name": "T.J. Hockenson",
+     "team": "MIN",
+     "opp": "CAR",
+     "pos": "TE",
+     "chance": 0.2455,
+     "rz3": 2.0,
+     "tch3": 6.5,
+     "gp": 2,
+     "rzSeason": 1.14,
+     "pct": 1.0,
+     "rank": 1,
+     "of": 58,
+     "result": null
+    },
+    {
+     "player_id": "00-0037005",
+     "name": "Tommy Tremble",
+     "team": "CAR",
+     "opp": "MIN",
+     "pos": "TE",
+     "chance": 0.1354,
+     "rz3": 1.33,
+     "tch3": 2.7,
+     "gp": 3,
+     "rzSeason": 0.6,
+     "pct": 0.9655,
+     "rank": 3,
+     "of": 58,
+     "result": null
+    },
+    {
+     "player_id": "00-0041523",
+     "name": "Caleb Douglas",
+     "team": "MIA",
+     "opp": "DEN",
+     "pos": "WR",
+     "chance": 0.2727,
+     "rz3": 1.67,
+     "tch3": 9.0,
+     "gp": 3,
+     "rzSeason": 0.8,
+     "pct": 0.9485,
+     "rank": 6,
+     "of": 97,
+     "result": null
+    },
+    {
+     "player_id": "00-0039410",
+     "name": "Ryan Flournoy",
+     "team": "DAL",
+     "opp": "SEA",
+     "pos": "WR",
+     "chance": 0.236,
+     "rz3": 1.5,
+     "tch3": 4.0,
+     "gp": 2,
+     "rzSeason": 1.01,
+     "pct": 0.9381,
+     "rank": 7,
+     "of": 97,
+     "result": null
+    },
+    {
+     "player_id": "00-0039491",
+     "name": "Jalen Coker",
+     "team": "CAR",
+     "opp": "MIN",
+     "pos": "WR",
+     "chance": 0.2905,
+     "rz3": 1.33,
+     "tch3": 6.3,
+     "gp": 3,
+     "rzSeason": 0.9,
+     "pct": 0.9175,
+     "rank": 9,
+     "of": 97,
+     "result": null
+    },
+    {
+     "player_id": "00-0035644",
+     "name": "Noah Fant",
+     "team": "NO",
+     "opp": "GB",
+     "pos": "TE",
+     "chance": 0.1206,
+     "rz3": 1.0,
+     "tch3": 3.3,
+     "gp": 3,
+     "rzSeason": 0.53,
+     "pct": 0.9138,
+     "rank": 6,
+     "of": 58,
+     "result": null
+    },
+    {
+     "player_id": "00-0034827",
+     "name": "DJ Moore",
+     "team": "BUF",
+     "opp": "NE",
+     "pos": "WR",
+     "chance": 0.2999,
+     "rz3": 1.33,
+     "tch3": 7.7,
+     "gp": 3,
+     "rzSeason": 1.08,
+     "pct": 0.9072,
+     "rank": 10,
+     "of": 97,
+     "result": null
+    }
+   ],
+   "updated_at": "2026-12-02T15:07-05:00"
   }
  ]
 }
