@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T20:07+00:00",
+ "generated_at": "2026-12-03T12:02+00:00",
  "season": 2026,
  "week": 13,
  "liveFromWeek": 10,
@@ -1062,22 +1062,6 @@
    "replay": false,
    "picks": [
     {
-     "player_id": "00-0034960",
-     "name": "Jakobi Meyers",
-     "team": "JAX",
-     "opp": "CHI",
-     "pos": "WR",
-     "chance": 0.2971,
-     "rz3": 2.67,
-     "tch3": 8.3,
-     "gp": 3,
-     "rzSeason": 1.38,
-     "pct": 1.0,
-     "rank": 1,
-     "of": 97,
-     "result": null
-    },
-    {
      "player_id": "00-0035229",
      "name": "T.J. Hockenson",
      "team": "MIN",
@@ -1158,22 +1142,6 @@
      "result": null
     },
     {
-     "player_id": "00-0035644",
-     "name": "Noah Fant",
-     "team": "NO",
-     "opp": "GB",
-     "pos": "TE",
-     "chance": 0.1206,
-     "rz3": 1.0,
-     "tch3": 3.3,
-     "gp": 3,
-     "rzSeason": 0.53,
-     "pct": 0.9138,
-     "rank": 6,
-     "of": 58,
-     "result": null
-    },
-    {
      "player_id": "00-0034827",
      "name": "DJ Moore",
      "team": "BUF",
@@ -1188,9 +1156,41 @@
      "rank": 10,
      "of": 97,
      "result": null
+    },
+    {
+     "player_id": "00-0033110",
+     "name": "Tyler Higbee",
+     "team": "LA",
+     "opp": "KC",
+     "pos": "TE",
+     "chance": 0.2186,
+     "rz3": 1.0,
+     "tch3": 3.5,
+     "gp": 2,
+     "rzSeason": 0.66,
+     "pct": 0.8793,
+     "rank": 8,
+     "of": 58,
+     "result": null
+    },
+    {
+     "player_id": "00-0031588",
+     "name": "Stefon Diggs",
+     "team": "WAS",
+     "opp": "TEN",
+     "pos": "WR",
+     "chance": 0.2817,
+     "rz3": 1.33,
+     "tch3": 7.7,
+     "gp": 3,
+     "rzSeason": 0.91,
+     "pct": 0.8763,
+     "rank": 13,
+     "of": 97,
+     "result": null
     }
    ],
-   "updated_at": "2026-12-02T15:07-05:00"
+   "updated_at": "2026-12-03T07:02-05:00"
   }
  ]
 }

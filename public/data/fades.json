@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T20:06+00:00",
+ "generated_at": "2026-12-03T12:02+00:00",
  "season": 2026,
  "week": 13,
  "rule": {
@@ -3779,6 +3779,51 @@
      "trackN": 527
     },
     {
+     "player_id": "00-0036020",
+     "name": "Salvon Ahmed",
+     "team": "CHI",
+     "opp": "JAX",
+     "pos": "RB",
+     "depth": "RB4",
+     "line": 41.7,
+     "est": 24.8,
+     "z": 3.39,
+     "games": [
+      25,
+      33,
+      67
+     ],
+     "why": [
+      "one big game (67) lifts his average -- 29 a game in the others"
+     ],
+     "track": 0.813,
+     "trackN": 527
+    },
+    {
+     "player_id": "00-0040236",
+     "name": "Kyle Monangai",
+     "team": "CHI",
+     "opp": "JAX",
+     "pos": "RB",
+     "depth": "RB2",
+     "line": 68.3,
+     "est": 46.9,
+     "z": 3.13,
+     "games": [
+      124,
+      58,
+      31,
+      150,
+      18,
+      29
+     ],
+     "why": [
+      "one big game (150) lifts his average -- 52 a game in the others"
+     ],
+     "track": 0.813,
+     "trackN": 527
+    },
+    {
      "player_id": "00-0040184",
      "name": "KeAndre Lambert-Smith",
      "team": "LAC",
@@ -3906,30 +3951,6 @@
      "trackN": 662
     },
     {
-     "player_id": "00-0040236",
-     "name": "Kyle Monangai",
-     "team": "CHI",
-     "opp": "JAX",
-     "pos": "RB",
-     "depth": "RB2",
-     "line": 68.3,
-     "est": 51.1,
-     "z": 2.41,
-     "games": [
-      124,
-      58,
-      31,
-      150,
-      18,
-      29
-     ],
-     "why": [
-      "one big game (150) lifts his average -- 52 a game in the others"
-     ],
-     "track": 0.715,
-     "trackN": 662
-    },
-    {
      "player_id": "00-0032775",
      "name": "Demarcus Robinson",
      "team": "SF",
@@ -3988,8 +4009,8 @@
      "pos": "WR",
      "depth": "WR4",
      "line": 25.2,
-     "est": 16.3,
-     "z": 2.2,
+     "est": 16.0,
+     "z": 2.29,
      "games": [
       1,
       22,
@@ -4000,6 +4021,29 @@
      ],
      "why": [
       "one big game (86) lifts his average -- 13 a game in the others"
+     ],
+     "track": 0.715,
+     "trackN": 662
+    },
+    {
+     "player_id": "00-0039021",
+     "name": "Roschon Johnson",
+     "team": "CHI",
+     "opp": "JAX",
+     "pos": "RB",
+     "depth": "RB3",
+     "line": 35.4,
+     "est": 24.4,
+     "z": 2.23,
+     "games": [
+      23,
+      40,
+      73,
+      13,
+      28
+     ],
+     "why": [
+      "one big game (73) lifts his average -- 26 a game in the others"
      ],
      "track": 0.715,
      "trackN": 662
@@ -4025,6 +4069,35 @@
      ],
      "why": [
       "one big game (74) lifts his average -- 32 a game in the others"
+     ],
+     "track": 0.715,
+     "trackN": 662
+    },
+    {
+     "player_id": "00-0040735",
+     "name": "Luther Burden III",
+     "team": "CHI",
+     "opp": "JAX",
+     "pos": "WR",
+     "depth": "WR1",
+     "line": 66.5,
+     "est": 51.6,
+     "z": 2.07,
+     "games": [
+      65,
+      32,
+      68,
+      74,
+      49,
+      95,
+      137,
+      56,
+      97,
+      13,
+      45
+     ],
+     "why": [
+      "one big game (137) lifts his average -- 59 a game in the others"
      ],
      "track": 0.715,
      "trackN": 662
@@ -4059,7 +4132,7 @@
      "trackN": 662
     }
    ],
-   "updated_at": "2026-12-02T15:06-05:00"
+   "updated_at": "2026-12-03T07:02-05:00"
   }
  ]
 }

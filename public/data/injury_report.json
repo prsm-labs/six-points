@@ -11854,6 +11854,57 @@
         "status": "Out",
         "injury": "Ankle"
       }
+    ],
+    "13": [
+      {
+        "team": "KC",
+        "name": "Jaylon Moore",
+        "position": "T",
+        "status": "Out",
+        "injury": "Ankle"
+      },
+      {
+        "team": "KC",
+        "name": "Trey Smith",
+        "position": "G",
+        "status": "Out",
+        "injury": "Ankle"
+      },
+      {
+        "team": "KC",
+        "name": "Joshua Ezeudu",
+        "position": "G",
+        "status": "Questionable",
+        "injury": "Foot"
+      },
+      {
+        "team": "KC",
+        "name": "Jalen Royals",
+        "position": "WR",
+        "status": "Out",
+        "injury": "Ankle"
+      },
+      {
+        "team": "KC",
+        "name": "Omarr Norman-Lott",
+        "position": "DT",
+        "status": "Out",
+        "injury": "Not injury related - personal matter"
+      },
+      {
+        "team": "KC",
+        "name": "Peter Woods",
+        "position": "DT",
+        "status": "Questionable",
+        "injury": "Neck"
+      },
+      {
+        "team": "LA",
+        "name": "Coleman Shelton",
+        "position": "C",
+        "status": "Out",
+        "injury": "Hamstring"
+      }
     ]
   }
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T20:07+00:00",
+ "generated_at": "2026-12-03T12:02+00:00",
  "season": 2026,
  "week": 13,
  "liveFromWeek": 9,
@@ -4022,61 +4022,6 @@
      "result": null
     },
     {
-     "player_id": "00-0034960",
-     "name": "Jakobi Meyers",
-     "team": "JAX",
-     "opp": "CHI",
-     "pos": "WR",
-     "chance": 0.2302,
-     "hits": 0,
-     "n": 8,
-     "own": 0.0,
-     "lift": 0.2302,
-     "est": 53.1,
-     "recent": [
-      [
-       "2026-10-11",
-       "PHI",
-       0
-      ],
-      [
-       "2026-10-18",
-       "HOU",
-       0
-      ],
-      [
-       "2026-11-01",
-       "IND",
-       0
-      ],
-      [
-       "2026-11-05",
-       "BAL",
-       0
-      ],
-      [
-       "2026-11-15",
-       "TEN",
-       0
-      ],
-      [
-       "2026-11-22",
-       "NYG",
-       0
-      ],
-      [
-       "2026-11-29",
-       "TEN",
-       0
-      ]
-     ],
-     "why": [
-      "1.4 red-zone touches a game",
-      "scored in 0 of his last 8 games"
-     ],
-     "result": null
-    },
-    {
      "player_id": "00-0036973",
      "name": "Travis Etienne",
      "team": "NO",
@@ -4138,12 +4083,12 @@
      "team": "TB",
      "opp": "LAC",
      "pos": "TE",
-     "chance": 0.2158,
+     "chance": 0.2227,
      "hits": 0,
      "n": 8,
      "own": 0.0,
-     "lift": 0.2158,
-     "est": 37.4,
+     "lift": 0.2227,
+     "est": 38.4,
      "recent": [
       [
        "2026-10-04",
@@ -4192,12 +4137,12 @@
      "team": "TB",
      "opp": "LAC",
      "pos": "WR",
-     "chance": 0.2081,
+     "chance": 0.2145,
      "hits": 0,
      "n": 8,
      "own": 0.0,
-     "lift": 0.2081,
-     "est": 37.6,
+     "lift": 0.2145,
+     "est": 39.7,
      "recent": [
       [
        "2026-10-08",
@@ -4295,129 +4240,17 @@
      "result": null
     },
     {
-     "player_id": "00-0035685",
-     "name": "David Montgomery",
-     "team": "HOU",
-     "opp": "PIT",
-     "pos": "RB",
-     "chance": 0.2796,
-     "hits": 1,
-     "n": 8,
-     "own": 0.125,
-     "lift": 0.1546,
-     "est": 61.4,
-     "recent": [
-      [
-       "2026-09-13",
-       "BUF",
-       3
-      ],
-      [
-       "2026-09-20",
-       "CIN",
-       0
-      ],
-      [
-       "2026-09-27",
-       "IND",
-       0
-      ],
-      [
-       "2026-10-04",
-       "DAL",
-       0
-      ],
-      [
-       "2026-10-11",
-       "TEN",
-       0
-      ],
-      [
-       "2026-11-19",
-       "IND",
-       0
-      ],
-      [
-       "2026-11-29",
-       "BAL",
-       0
-      ]
-     ],
-     "why": [
-      "+4.1 touches a game from teammates who are out",
-      "2.0 red-zone touches a game",
-      "touches up: 17.6 lately vs 14.1",
-      "scored in 1 of his last 8 games"
-     ],
-     "result": null
-    },
-    {
-     "player_id": "00-0039793",
-     "name": "AJ Barner",
-     "team": "SEA",
-     "opp": "DAL",
-     "pos": "TE",
-     "chance": 0.2794,
-     "hits": 1,
-     "n": 8,
-     "own": 0.125,
-     "lift": 0.1544,
-     "est": 33.2,
-     "recent": [
-      [
-       "2026-10-11",
-       "SF",
-       0
-      ],
-      [
-       "2026-10-15",
-       "DEN",
-       0
-      ],
-      [
-       "2026-10-25",
-       "KC",
-       0
-      ],
-      [
-       "2026-11-02",
-       "CHI",
-       0
-      ],
-      [
-       "2026-11-08",
-       "ARI",
-       2
-      ],
-      [
-       "2026-11-15",
-       "LV",
-       0
-      ],
-      [
-       "2026-11-29",
-       "SF",
-       0
-      ]
-     ],
-     "why": [
-      "1.1 red-zone touches a game",
-      "scored in 1 of his last 8 games"
-     ],
-     "result": null
-    },
-    {
      "player_id": "00-0039919",
      "name": "Rome Odunze",
      "team": "CHI",
      "opp": "JAX",
      "pos": "WR",
-     "chance": 0.404,
+     "chance": 0.4053,
      "hits": 2,
      "n": 8,
      "own": 0.25,
-     "lift": 0.154,
-     "est": 61.3,
+     "lift": 0.1553,
+     "est": 60.7,
      "recent": [
       [
        "2026-10-11",
@@ -4458,6 +4291,61 @@
      "why": [
       "1.0 red-zone touches a game",
       "scored in 2 of his last 8 games"
+     ],
+     "result": null
+    },
+    {
+     "player_id": "00-0039793",
+     "name": "AJ Barner",
+     "team": "SEA",
+     "opp": "DAL",
+     "pos": "TE",
+     "chance": 0.2794,
+     "hits": 1,
+     "n": 8,
+     "own": 0.125,
+     "lift": 0.1544,
+     "est": 33.0,
+     "recent": [
+      [
+       "2026-10-11",
+       "SF",
+       0
+      ],
+      [
+       "2026-10-15",
+       "DEN",
+       0
+      ],
+      [
+       "2026-10-25",
+       "KC",
+       0
+      ],
+      [
+       "2026-11-02",
+       "CHI",
+       0
+      ],
+      [
+       "2026-11-08",
+       "ARI",
+       2
+      ],
+      [
+       "2026-11-15",
+       "LV",
+       0
+      ],
+      [
+       "2026-11-29",
+       "SF",
+       0
+      ]
+     ],
+     "why": [
+      "1.1 red-zone touches a game",
+      "scored in 1 of his last 8 games"
      ],
      "result": null
     },
@@ -4514,9 +4402,119 @@
       "scored in 1 of his last 8 games"
      ],
      "result": null
+    },
+    {
+     "player_id": "00-0036963",
+     "name": "Amon-Ra St. Brown",
+     "team": "DET",
+     "opp": "ATL",
+     "pos": "WR",
+     "chance": 0.3881,
+     "hits": 2,
+     "n": 8,
+     "own": 0.25,
+     "lift": 0.1381,
+     "est": 71.1,
+     "recent": [
+      [
+       "2026-10-11",
+       "ARI",
+       0
+      ],
+      [
+       "2026-10-25",
+       "GB",
+       0
+      ],
+      [
+       "2026-11-01",
+       "MIN",
+       0
+      ],
+      [
+       "2026-11-08",
+       "MIA",
+       0
+      ],
+      [
+       "2026-11-15",
+       "NE",
+       2
+      ],
+      [
+       "2026-11-22",
+       "TB",
+       1
+      ],
+      [
+       "2026-11-26",
+       "CHI",
+       0
+      ]
+     ],
+     "why": [
+      "1.8 red-zone touches a game",
+      "scored in 2 of his last 8 games"
+     ],
+     "result": null
+    },
+    {
+     "player_id": "00-0041523",
+     "name": "Caleb Douglas",
+     "team": "MIA",
+     "opp": "DEN",
+     "pos": "WR",
+     "chance": 0.2528,
+     "hits": 1,
+     "n": 8,
+     "own": 0.125,
+     "lift": 0.1278,
+     "est": 59.9,
+     "recent": [
+      [
+       "2026-09-20",
+       "SF",
+       0
+      ],
+      [
+       "2026-10-25",
+       "NYJ",
+       2
+      ],
+      [
+       "2026-11-01",
+       "NE",
+       0
+      ],
+      [
+       "2026-11-08",
+       "DET",
+       0
+      ],
+      [
+       "2026-11-15",
+       "IND",
+       0
+      ],
+      [
+       "2026-11-22",
+       "BUF",
+       0
+      ],
+      [
+       "2026-11-29",
+       "NYJ",
+       0
+      ]
+     ],
+     "why": [
+      "+1.0 touches a game from teammates who are out",
+      "scored in 1 of his last 8 games"
+     ],
+     "result": null
     }
    ],
-   "updated_at": "2026-12-02T15:07-05:00"
+   "updated_at": "2026-12-03T07:02-05:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T20:06+00:00",
+ "generated_at": "2026-12-03T12:02+00:00",
  "season": 2026,
  "week": 13,
  "rule": {
@@ -1837,9 +1837,43 @@
      ],
      "track": 0.665,
      "trackN": 731
+    },
+    {
+     "player_id": "00-0033921",
+     "name": "Chris Godwin Jr.",
+     "team": "TB",
+     "opp": "LAC",
+     "pos": "WR",
+     "depth": "WR2",
+     "line": 26.7,
+     "est": 39.7,
+     "z": 2.07,
+     "games": [
+      43,
+      58,
+      25,
+      31,
+      40,
+      37,
+      27,
+      0,
+      28,
+      13,
+      39
+     ],
+     "last": [
+      28,
+      13,
+      39
+     ],
+     "why": [
+      "27 a game lately vs 31 on the season"
+     ],
+     "track": 0.665,
+     "trackN": 731
     }
    ],
-   "updated_at": "2026-12-02T15:06-05:00"
+   "updated_at": "2026-12-03T07:02-05:00"
   }
  ]
 }

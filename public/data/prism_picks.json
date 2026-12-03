@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T20:06+00:00",
+ "generated_at": "2026-12-03T12:02+00:00",
  "season": 2026,
  "week": 13,
  "rule": {
@@ -2274,7 +2274,7 @@
       "team": "DEN",
       "opp": "MIA",
       "pos": "RB",
-      "est": 95.2,
+      "est": 97.5,
       "depth": "RB1",
       "game": "DEN-MIA",
       "stat": "YDS",
@@ -2309,17 +2309,17 @@
       "trackN": 106
      },
      {
-      "player_id": "00-0036275",
-      "name": "D'Andre Swift",
-      "team": "CHI",
-      "opp": "JAX",
+      "player_id": "00-0033293",
+      "name": "Aaron Jones",
+      "team": "MIN",
+      "opp": "CAR",
       "pos": "RB",
-      "est": 82.9,
-      "depth": "RB1",
-      "game": "CHI-JAX",
+      "est": 62.9,
+      "depth": "RB2",
+      "game": "CAR-MIN",
       "stat": "YDS",
-      "line": 80,
-      "label": "80+ scrimmage yards",
+      "line": 60,
+      "label": "60+ scrimmage yards",
       "chance": 0.4115,
       "last": [
        8,
@@ -2334,13 +2334,13 @@
       "team": "CHI",
       "opp": "JAX",
       "pos": "WR",
-      "est": 61.3,
+      "est": 60.7,
       "depth": "WR2",
       "game": "CHI-JAX",
       "stat": "TD",
       "line": 1,
       "label": "Anytime TD",
-      "chance": 0.3752,
+      "chance": 0.3759,
       "last": [
        8,
        2
@@ -2371,26 +2371,6 @@
     ],
     "long": [
      {
-      "player_id": "00-0034960",
-      "name": "Jakobi Meyers",
-      "team": "JAX",
-      "opp": "CHI",
-      "pos": "WR",
-      "est": 53.1,
-      "depth": "WR2",
-      "game": "CHI-JAX",
-      "stat": "TD",
-      "line": 1,
-      "label": "Anytime TD",
-      "chance": 0.2349,
-      "last": [
-       8,
-       0
-      ],
-      "track": 0.282,
-      "trackN": 151
-     },
-     {
       "player_id": "00-0036973",
       "name": "Travis Etienne",
       "team": "NO",
@@ -2411,12 +2391,32 @@
       "trackN": 151
      },
      {
+      "player_id": "00-0038129",
+      "name": "Cade Otton",
+      "team": "TB",
+      "opp": "LAC",
+      "pos": "TE",
+      "est": 38.4,
+      "depth": "TE1",
+      "game": "LAC-TB",
+      "stat": "TD",
+      "line": 1,
+      "label": "Anytime TD",
+      "chance": 0.2269,
+      "last": [
+       8,
+       0
+      ],
+      "track": 0.28,
+      "trackN": 151
+     },
+     {
       "player_id": "00-0033921",
       "name": "Chris Godwin Jr.",
       "team": "TB",
       "opp": "LAC",
       "pos": "WR",
-      "est": 37.6,
+      "est": 39.7,
       "depth": "WR2",
       "game": "LAC-TB",
       "stat": "YDS",
@@ -2472,7 +2472,7 @@
      }
     ]
    },
-   "updated_at": "2026-12-02T15:06-05:00"
+   "updated_at": "2026-12-03T07:02-05:00"
   }
  ]
 }
