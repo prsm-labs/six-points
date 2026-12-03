@@ -1,0 +1,635 @@
+{
+ "_meta": {
+  "season": 2026,
+  "week": 13,
+  "market": "player_anytime_td",
+  "source": "The Odds API (region us)",
+  "fetches": [
+   {
+    "at": "2026-12-03T16:02:11+00:00",
+    "games": [
+     "KC@LA"
+    ],
+    "creditsLeft": 487
+   }
+  ],
+  "updated": "2026-12-03T16:02:11+00:00",
+  "creditsLeft": 487
+ },
+ "games": {
+  "KC@LA": {
+   "fetchedAt": "2026-12-03T16:02:11+00:00",
+   "eventId": "06e52a676b516186989e3b181a37c8a7",
+   "players": 24,
+   "books": [
+    "BOL",
+    "BOV",
+    "BR",
+    "DK",
+    "FD",
+    "MGM"
+   ]
+  }
+ },
+ "players": {
+  "00-0039738": {
+   "name": "Blake Corum",
+   "team": "LA",
+   "game": "KC@LA",
+   "books": {
+    "DK": -120,
+    "FD": -120,
+    "BOL": -125,
+    "BR": -118,
+    "BOV": -122,
+    "MGM": -118
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA393900236%232387462902_13L88808Q11373713880Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629804761&selectionId=41027852",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028824903?coupon={pickType}|4438400051|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44078-4815379-8054033&type=Single"
+   },
+   "best": -118,
+   "bestBook": "BR",
+   "bestImplied": 54.1,
+   "medianImplied": 54.5,
+   "fetchedAt": "2026-12-03T16:02:11+00:00"
+  },
+  "00-0038134": {
+   "name": "Kenneth Walker III",
+   "team": "KC",
+   "game": "KC@LA",
+   "books": {
+    "DK": -120,
+    "FD": -120,
+    "BOL": -125,
+    "BR": -130,
+    "BOV": -122,
+    "MGM": -125
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA393900236%232387462915_13L88808Q11336808573Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629804761&selectionId=40845134",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028824903?coupon={pickType}|4438385408|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44078-4815339-8053907&type=Single"
+   },
+   "best": -120,
+   "bestBook": "DK",
+   "bestImplied": 54.5,
+   "medianImplied": 55.3,
+   "fetchedAt": "2026-12-03T16:02:11+00:00"
+  },
+  "00-0037840": {
+   "name": "Kyren Williams",
+   "team": "LA",
+   "game": "KC@LA",
+   "books": {
+    "DK": 140,
+    "FD": 140,
+    "BOL": 140,
+    "BR": 155,
+    "BOV": 140,
+    "MGM": 135
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA393900236%232387462901_13L88808Q12008738677Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629804761&selectionId=37101838",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028824903?coupon={pickType}|4438385492|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44078-4815414-8054113&type=Single"
+   },
+   "best": 155,
+   "bestBook": "BR",
+   "bestImplied": 39.2,
+   "medianImplied": 41.7,
+   "fetchedAt": "2026-12-03T16:02:11+00:00"
+  },
+  "00-0030506": {
+   "name": "Travis Kelce",
+   "team": "KC",
+   "game": "KC@LA",
+   "books": {
+    "DK": 235,
+    "FD": 230,
+    "BOL": 220,
+    "BR": 200,
+    "BOV": 235,
+    "MGM": 200
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA393900236%232387462916_13L88808Q1-511040682Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629804761&selectionId=8874189",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028824903?coupon={pickType}|4438385406|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44078-4815351-8053931&type=Single"
+   },
+   "best": 235,
+   "bestBook": "DK",
+   "bestImplied": 29.9,
+   "medianImplied": 30.8,
+   "fetchedAt": "2026-12-03T16:02:11+00:00"
+  },
+  "00-0039067": {
+   "name": "Rashee Rice",
+   "team": "KC",
+   "game": "KC@LA",
+   "books": {
+    "DK": 275,
+    "FD": 260,
+    "BOL": 240,
+    "BR": 230,
+    "BOV": 275,
+    "MGM": 250
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA393900236%232387462914_13L88808Q11138393391Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629804761&selectionId=48515653",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028824903?coupon={pickType}|4438385412|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44078-4815410-8054105&type=Single"
+   },
+   "best": 275,
+   "bestBook": "DK",
+   "bestImplied": 26.7,
+   "medianImplied": 28.2,
+   "fetchedAt": "2026-12-03T16:02:11+00:00"
+  },
+  "00-0041013": {
+   "name": "Emmett Johnson",
+   "team": "KC",
+   "game": "KC@LA",
+   "books": {
+    "DK": 310,
+    "FD": 330,
+    "BOL": 290,
+    "BR": 245,
+    "BOV": 310,
+    "MGM": 290
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA393900236%232387462913_13L88808Q1641834418Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629804761&selectionId=95394193",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028824903?coupon={pickType}|4438385504|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44078-4815367-8053961&type=Single"
+   },
+   "best": 330,
+   "bestBook": "FD",
+   "bestImplied": 23.3,
+   "medianImplied": 25.0,
+   "fetchedAt": "2026-12-03T16:02:11+00:00"
+  },
+  "00-0038997": {
+   "name": "Josh Downs",
+   "team": "KC",
+   "game": "KC@LA",
+   "books": {
+    "DK": 320,
+    "FD": 310,
+    "BOL": 290,
+    "BR": 275,
+    "BOV": 320,
+    "MGM": 320
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA393900236%232387462917_13L88808Q1-883785420Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629804761&selectionId=42198383",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028824903?coupon={pickType}|4438385484|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44078-4815345-8053919&type=Single"
+   },
+   "best": 320,
+   "bestBook": "DK",
+   "bestImplied": 23.8,
+   "medianImplied": 24.1,
+   "fetchedAt": "2026-12-03T16:02:11+00:00"
+  },
+  "00-0040590": {
+   "name": "Konata Mumpfield",
+   "team": "LA",
+   "game": "KC@LA",
+   "books": {
+    "DK": 350,
+    "FD": 340,
+    "BOL": 300,
+    "BR": 320,
+    "BOV": 350,
+    "MGM": 310
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA393900236%232387462903_13L88808Q1-1508640754Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629804761&selectionId=48035472",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028824903?coupon={pickType}|4438400059|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44078-4815401-8054073&type=Single"
+   },
+   "best": 350,
+   "bestBook": "DK",
+   "bestImplied": 22.2,
+   "medianImplied": 23.3,
+   "fetchedAt": "2026-12-03T16:02:11+00:00"
+  },
+  "00-0033110": {
+   "name": "Tyler Higbee",
+   "team": "LA",
+   "game": "KC@LA",
+   "books": {
+    "DK": 360,
+    "FD": 370,
+    "BOL": 350,
+    "BR": 275,
+    "BOV": 360,
+    "MGM": 360
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA393900236%232387462904_13L88808Q1244078380Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629804761&selectionId=11757871",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028824903?coupon={pickType}|4438385444|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44078-4815365-8053957&type=Single"
+   },
+   "best": 370,
+   "bestBook": "FD",
+   "bestImplied": 21.3,
+   "medianImplied": 21.7,
+   "fetchedAt": "2026-12-03T16:02:11+00:00"
+  },
+  "00-0036244": {
+   "name": "Colby Parkinson",
+   "team": "LA",
+   "game": "KC@LA",
+   "books": {
+    "DK": 425,
+    "FD": 420,
+    "BOL": 400,
+    "BR": 400,
+    "BOV": 420,
+    "MGM": 290
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA393900236%232387462905_13L88808Q1691932532Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629804761&selectionId=16552739",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028824903?coupon={pickType}|4438400049|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44078-4815361-8053951&type=Single"
+   },
+   "best": 425,
+   "bestBook": "DK",
+   "bestImplied": 19.0,
+   "medianImplied": 19.6,
+   "fetchedAt": "2026-12-03T16:02:11+00:00"
+  },
+  "00-0039894": {
+   "name": "Xavier Worthy",
+   "team": "KC",
+   "game": "KC@LA",
+   "books": {
+    "DK": 550,
+    "FD": 500,
+    "BOL": 450,
+    "BR": 500,
+    "BOV": 525,
+    "MGM": 500
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA393900236%232387462918_13L88808Q1439564023Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629804761&selectionId=42323715",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028824903?coupon={pickType}|4438385480|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44078-4815385-8054041&type=Single"
+   },
+   "best": 550,
+   "bestBook": "DK",
+   "bestImplied": 15.4,
+   "medianImplied": 16.7,
+   "fetchedAt": "2026-12-03T16:02:11+00:00"
+  },
+  "00-0038359": {
+   "name": "Xavier Smith",
+   "team": "LA",
+   "game": "KC@LA",
+   "books": {
+    "DK": 750,
+    "FD": 800,
+    "BOL": 700,
+    "BR": 850,
+    "BOV": 725,
+    "MGM": 650
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA393900236%232387462907_13L88808Q1-1604380439Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629804761&selectionId=74160169",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028824903?coupon={pickType}|4438385491|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44078-4815403-8054077&type=Single"
+   },
+   "best": 850,
+   "bestBook": "BR",
+   "bestImplied": 10.5,
+   "medianImplied": 11.9,
+   "fetchedAt": "2026-12-03T16:02:11+00:00"
+  },
+  "00-0041399": {
+   "name": "CJ Daniels",
+   "team": "LA",
+   "game": "KC@LA",
+   "books": {
+    "DK": 750,
+    "FD": 700,
+    "BOL": 650,
+    "BR": 650,
+    "BOV": 725,
+    "MGM": 775
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA393900236%232387462908_13L88808Q1-410687165Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629804761&selectionId=72056135",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028824903?coupon={pickType}|4438400053|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44078-4815382-8054035&type=Single"
+   },
+   "best": 775,
+   "bestBook": "MGM",
+   "bestImplied": 11.4,
+   "medianImplied": 12.3,
+   "fetchedAt": "2026-12-03T16:02:11+00:00"
+  },
+  "00-0033873": {
+   "name": "Patrick Mahomes",
+   "team": "KC",
+   "game": "KC@LA",
+   "books": {
+    "DK": 750,
+    "FD": 750,
+    "BOL": 650,
+    "BR": 650,
+    "BOV": 725,
+    "MGM": 650
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA393900236%232387462920_13L88808Q1282414671Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629804761&selectionId=11054744",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028824903?coupon={pickType}|4438385414|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44078-4815393-8054057&type=Single"
+   },
+   "best": 750,
+   "bestBook": "DK",
+   "bestImplied": 11.8,
+   "medianImplied": 12.7,
+   "fetchedAt": "2026-12-03T16:02:11+00:00"
+  },
+  "00-0036637": {
+   "name": "Noah Gray",
+   "team": "KC",
+   "game": "KC@LA",
+   "books": {
+    "DK": 850,
+    "FD": 850,
+    "BOL": 800,
+    "BR": 750,
+    "BOV": 825,
+    "MGM": 700
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA393900236%232387462921_13L88808Q1-1856213575Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629804761&selectionId=40853570",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028824903?coupon={pickType}|4438400057|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44078-4815390-8054051&type=Single"
+   },
+   "best": 850,
+   "bestBook": "DK",
+   "bestImplied": 10.5,
+   "medianImplied": 11.0,
+   "fetchedAt": "2026-12-03T16:02:11+00:00"
+  },
+  "00-0040890": {
+   "name": "Cyrus Allen",
+   "team": "KC",
+   "game": "KC@LA",
+   "books": {
+    "DK": 950,
+    "FD": 1000,
+    "BOL": 900,
+    "BR": 600,
+    "BOV": 900,
+    "MGM": 600
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA393900236%232387462922_13L88808Q1-1195662886Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629804761&selectionId=49786792",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028824903?coupon={pickType}|4438385478|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44078-4815371-8053969&type=Single"
+   },
+   "best": 1000,
+   "bestBook": "FD",
+   "bestImplied": 9.1,
+   "medianImplied": 10.0,
+   "fetchedAt": "2026-12-03T16:02:11+00:00"
+  },
+  "00-0036849": {
+   "name": "Tutu Atwell",
+   "team": "LA",
+   "game": "KC@LA",
+   "books": {
+    "DK": 1200,
+    "FD": 1200,
+    "BOL": 900,
+    "BR": 700,
+    "BOV": 1200,
+    "MGM": 1000
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA393900236%232387462906_13L88808Q1-1276590114Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629804761&selectionId=39581737",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028824903?coupon={pickType}|4438385420|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44078-4815377-8053997&type=Single"
+   },
+   "best": 1200,
+   "bestBook": "DK",
+   "bestImplied": 7.7,
+   "medianImplied": 8.4,
+   "fetchedAt": "2026-12-03T16:02:11+00:00"
+  },
+  "00-0041510": {
+   "name": "Max Klare",
+   "team": "LA",
+   "game": "KC@LA",
+   "books": {
+    "DK": 1200,
+    "FD": 1300,
+    "BOL": 1100,
+    "BR": 850,
+    "BOV": 1200,
+    "MGM": 1050
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA393900236%232387462910_13L88808Q1-1777326053Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629804761&selectionId=60011346",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028824903?coupon={pickType}|4438385496|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44078-4815342-8053913&type=Single"
+   },
+   "best": 1300,
+   "bestBook": "FD",
+   "bestImplied": 7.1,
+   "medianImplied": 8.0,
+   "fetchedAt": "2026-12-03T16:02:11+00:00"
+  },
+  "00-0040298": {
+   "name": "Andrew Armstrong",
+   "team": "KC",
+   "game": "KC@LA",
+   "books": {
+    "DK": 2000,
+    "FD": 2200,
+    "BOL": 1700,
+    "BR": 1500,
+    "BOV": 2000,
+    "MGM": 2000
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA393900236%232387462924_13L88808Q1-985183007Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629804761&selectionId=60529865",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028824903?coupon={pickType}|4438385476|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44078-4817952-8059260&type=Single"
+   },
+   "best": 2200,
+   "bestBook": "FD",
+   "bestImplied": 4.3,
+   "medianImplied": 4.8,
+   "fetchedAt": "2026-12-03T16:02:11+00:00"
+  },
+  "00-0026498": {
+   "name": "Matthew Stafford",
+   "team": "LA",
+   "game": "KC@LA",
+   "books": {
+    "DK": 2200,
+    "FD": 2000,
+    "BOL": 1900,
+    "BR": 2000,
+    "BOV": 2200,
+    "MGM": 1750
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA393900236%232387462909_13L88808Q1-1571700727Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629804761&selectionId=3640880",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028824903?coupon={pickType}|4438400043|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44078-4815344-8053917&type=Single"
+   },
+   "best": 2200,
+   "bestBook": "DK",
+   "bestImplied": 4.3,
+   "medianImplied": 4.8,
+   "fetchedAt": "2026-12-03T16:02:11+00:00"
+  },
+  "00-0037557": {
+   "name": "Ronnie Rivers",
+   "team": "LA",
+   "game": "KC@LA",
+   "books": {
+    "DK": 2500,
+    "FD": 2700,
+    "BOL": 2400,
+    "BR": 2900,
+    "BOV": 2500,
+    "MGM": 1650
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA393900236%232387462912_13L88808Q11406903477Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629804761&selectionId=16530983",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028824903?coupon={pickType}|4438385410|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44078-4815350-8053929&type=Single"
+   },
+   "best": 2900,
+   "bestBook": "BR",
+   "bestImplied": 3.3,
+   "medianImplied": 3.8,
+   "fetchedAt": "2026-12-03T16:02:11+00:00"
+  },
+  "00-0040081": {
+   "name": "Jake Briningstool",
+   "team": "KC",
+   "game": "KC@LA",
+   "books": {
+    "DK": 3000,
+    "FD": 2700,
+    "BOL": 2400,
+    "BR": 2200,
+    "BOV": 2800,
+    "MGM": 1500
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA393900236%232387462926_13L88808Q1-135444907Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629804761&selectionId=42197293",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028824903?coupon={pickType}|4438385501|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44078-4815374-8053975&type=Single"
+   },
+   "best": 3000,
+   "bestBook": "DK",
+   "bestImplied": 3.2,
+   "medianImplied": 3.8,
+   "fetchedAt": "2026-12-03T16:02:11+00:00"
+  },
+  "00-0040597": {
+   "name": "Brennan Presley",
+   "team": "LA",
+   "game": "KC@LA",
+   "books": {
+    "DK": 3000,
+    "FD": 2700,
+    "BOL": 2400,
+    "BR": 2800,
+    "BOV": 2800,
+    "MGM": 2800
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA393900236%232387637499_13L88808Q1-1466289Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629804761&selectionId=42225573",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028824903?coupon={pickType}|4438400044|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44078-4815375-8053977&type=Single"
+   },
+   "best": 3000,
+   "bestBook": "DK",
+   "bestImplied": 3.2,
+   "medianImplied": 3.4,
+   "fetchedAt": "2026-12-03T16:02:11+00:00"
+  },
+  "00-0040959": {
+   "name": "Jaydn Ott",
+   "team": "KC",
+   "game": "KC@LA",
+   "books": {
+    "DK": 3500,
+    "FD": 4500,
+    "BOL": 3400,
+    "BR": 2200,
+    "BOV": 3300,
+    "MGM": 3300
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA393900236%232387462919_13L88808Q1-991926771Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629804761&selectionId=58495723",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028824903?coupon={pickType}|4438400055|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44078-4815380-8054031&type=Single"
+   },
+   "best": 4500,
+   "bestBook": "FD",
+   "bestImplied": 2.2,
+   "medianImplied": 2.9,
+   "fetchedAt": "2026-12-03T16:02:11+00:00"
+  }
+ },
+ "unmatched": [
+  {
+   "game": "KC@LA",
+   "name": "Jack Stoll"
+  },
+  {
+   "game": "KC@LA",
+   "name": "John FitzPatrick"
+  }
+ ],
+ "dst": {
+  "KC": {
+   "DK": 550,
+   "FD": 900,
+   "MGM": 525
+  },
+  "LA": {
+   "DK": 600,
+   "FD": 700,
+   "BOV": 600,
+   "MGM": 500
+  }
+ }
+}
