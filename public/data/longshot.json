@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T16:02+00:00",
+ "generated_at": "2026-12-03T20:07+00:00",
  "season": 2026,
  "week": 13,
  "liveFromWeek": 10,
@@ -1078,22 +1078,6 @@
      "result": null
     },
     {
-     "player_id": "00-0037005",
-     "name": "Tommy Tremble",
-     "team": "CAR",
-     "opp": "MIN",
-     "pos": "TE",
-     "chance": 0.1354,
-     "rz3": 1.33,
-     "tch3": 2.7,
-     "gp": 3,
-     "rzSeason": 0.6,
-     "pct": 0.9655,
-     "rank": 3,
-     "of": 58,
-     "result": null
-    },
-    {
      "player_id": "00-0041523",
      "name": "Caleb Douglas",
      "team": "MIA",
@@ -1188,9 +1172,25 @@
      "rank": 13,
      "of": 97,
      "result": null
+    },
+    {
+     "player_id": "00-0039067",
+     "name": "Rashee Rice",
+     "team": "KC",
+     "opp": "LA",
+     "pos": "WR",
+     "chance": 0.189,
+     "rz3": 1.33,
+     "tch3": 5.7,
+     "gp": 3,
+     "rzSeason": 1.77,
+     "pct": 0.866,
+     "rank": 14,
+     "of": 97,
+     "result": null
     }
    ],
-   "updated_at": "2026-12-03T11:02-05:00"
+   "updated_at": "2026-12-03T15:07-05:00"
   }
  ]
 }
