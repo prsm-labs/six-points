@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T12:02+00:00",
+ "generated_at": "2026-12-04T16:02+00:00",
  "season": 2026,
  "week": 13,
  "liveFromWeek": 9,
@@ -4464,12 +4464,12 @@
      "team": "MIA",
      "opp": "DEN",
      "pos": "WR",
-     "chance": 0.2528,
+     "chance": 0.255,
      "hits": 1,
      "n": 8,
      "own": 0.125,
-     "lift": 0.1278,
-     "est": 59.9,
+     "lift": 0.13,
+     "est": 60.4,
      "recent": [
       [
        "2026-09-20",
@@ -4508,13 +4508,13 @@
       ]
      ],
      "why": [
-      "+1.0 touches a game from teammates who are out",
+      "+1.1 touches a game from teammates who are out",
       "scored in 1 of his last 8 games"
      ],
      "result": null
     }
    ],
-   "updated_at": "2026-12-04T07:02-05:00"
+   "updated_at": "2026-12-04T11:02-05:00"
   }
  ]
 }
