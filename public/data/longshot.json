@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T16:02+00:00",
+ "generated_at": "2026-12-04T20:07+00:00",
  "season": 2026,
  "week": 13,
  "liveFromWeek": 10,
@@ -1078,6 +1078,22 @@
      "result": null
     },
     {
+     "player_id": "00-0037005",
+     "name": "Tommy Tremble",
+     "team": "CAR",
+     "opp": "MIN",
+     "pos": "TE",
+     "chance": 0.1354,
+     "rz3": 1.33,
+     "tch3": 2.7,
+     "gp": 3,
+     "rzSeason": 0.6,
+     "pct": 0.9655,
+     "rank": 3,
+     "of": 58,
+     "result": null
+    },
+    {
      "player_id": "00-0041523",
      "name": "Caleb Douglas",
      "team": "MIA",
@@ -1088,9 +1104,9 @@
      "tch3": 9.0,
      "gp": 3,
      "rzSeason": 0.8,
-     "pct": 0.9485,
+     "pct": 0.9474,
      "rank": 6,
-     "of": 97,
+     "of": 95,
      "result": null
     },
     {
@@ -1099,14 +1115,14 @@
      "team": "DAL",
      "opp": "SEA",
      "pos": "WR",
-     "chance": 0.236,
+     "chance": 0.239,
      "rz3": 1.5,
      "tch3": 4.0,
      "gp": 2,
      "rzSeason": 1.01,
-     "pct": 0.9381,
+     "pct": 0.9368,
      "rank": 7,
-     "of": 97,
+     "of": 95,
      "result": null
     },
     {
@@ -1120,9 +1136,9 @@
      "tch3": 6.3,
      "gp": 3,
      "rzSeason": 0.9,
-     "pct": 0.9175,
+     "pct": 0.9158,
      "rank": 9,
-     "of": 97,
+     "of": 95,
      "result": null
     },
     {
@@ -1136,9 +1152,9 @@
      "tch3": 7.7,
      "gp": 3,
      "rzSeason": 1.08,
-     "pct": 0.9072,
+     "pct": 0.9053,
      "rank": 10,
-     "of": 97,
+     "of": 95,
      "result": null
     },
     {
@@ -1158,22 +1174,6 @@
      "result": null
     },
     {
-     "player_id": "00-0031588",
-     "name": "Stefon Diggs",
-     "team": "WAS",
-     "opp": "TEN",
-     "pos": "WR",
-     "chance": 0.2817,
-     "rz3": 1.33,
-     "tch3": 7.7,
-     "gp": 3,
-     "rzSeason": 0.91,
-     "pct": 0.8763,
-     "rank": 13,
-     "of": 97,
-     "result": null
-    },
-    {
      "player_id": "00-0039067",
      "name": "Rashee Rice",
      "team": "KC",
@@ -1190,7 +1190,7 @@
      "result": null
     }
    ],
-   "updated_at": "2026-12-04T11:02-05:00"
+   "updated_at": "2026-12-04T15:07-05:00"
   }
  ]
 }

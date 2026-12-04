@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T16:02+00:00",
+ "generated_at": "2026-12-04T20:06+00:00",
  "season": 2026,
  "week": 13,
  "rule": {
@@ -2281,6 +2281,26 @@
    "tiers": {
     "mid": [
      {
+      "player_id": "00-0037263",
+      "name": "Tyler Allgeier",
+      "team": "ARI",
+      "opp": "PHI",
+      "pos": "RB",
+      "est": 68.3,
+      "depth": "RB1",
+      "game": "ARI-PHI",
+      "stat": "YDS",
+      "line": 55,
+      "label": "55+ scrimmage yards",
+      "chance": 0.4746,
+      "last": [
+       8,
+       2
+      ],
+      "track": 0.53,
+      "trackN": 91
+     },
+     {
       "player_id": "00-0041496",
       "name": "Jonah Coleman",
       "team": "DEN",
@@ -2298,26 +2318,6 @@
        2
       ],
       "track": 0.461,
-      "trackN": 106
-     },
-     {
-      "player_id": "00-0037263",
-      "name": "Tyler Allgeier",
-      "team": "ARI",
-      "opp": "PHI",
-      "pos": "RB",
-      "est": 53.7,
-      "depth": "RB1",
-      "game": "ARI-PHI",
-      "stat": "YDS",
-      "line": 50,
-      "label": "50+ scrimmage yards",
-      "chance": 0.4258,
-      "last": [
-       8,
-       2
-      ],
-      "track": 0.454,
       "trackN": 106
      },
      {
@@ -2484,7 +2484,7 @@
      }
     ]
    },
-   "updated_at": "2026-12-04T11:02-05:00"
+   "updated_at": "2026-12-04T15:06-05:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T16:02+00:00",
+ "generated_at": "2026-12-04T20:06+00:00",
  "season": 2026,
  "week": 13,
  "rule": {
@@ -1735,6 +1735,42 @@
      "trackN": 380
     },
     {
+     "player_id": "00-0037263",
+     "name": "Tyler Allgeier",
+     "team": "ARI",
+     "opp": "PHI",
+     "pos": "RB",
+     "depth": "RB1",
+     "line": 44.3,
+     "est": 68.3,
+     "z": 2.9,
+     "games": [
+      70,
+      19,
+      9,
+      49,
+      16,
+      48,
+      49,
+      191,
+      46,
+      14,
+      23,
+      96
+     ],
+     "last": [
+      14,
+      23,
+      96
+     ],
+     "why": [
+      "role up: +15 yds (teammates out / snaps)",
+      "44 a game lately vs 52 on the season"
+     ],
+     "track": 0.665,
+     "trackN": 731
+    },
+    {
      "player_id": "00-0037840",
      "name": "Kyren Williams",
      "team": "LA",
@@ -1810,8 +1846,8 @@
      "pos": "TE",
      "depth": "TE1",
      "line": 54.0,
-     "est": 73.8,
-     "z": 2.3,
+     "est": 75.3,
+     "z": 2.45,
      "games": [
       95,
       41,
@@ -1832,7 +1868,7 @@
       67
      ],
      "why": [
-      "role up: +17 yds (teammates out / snaps)",
+      "role up: +19 yds (teammates out / snaps)",
       "54 a game lately vs 63 on the season"
      ],
      "track": 0.665,
@@ -1873,7 +1909,7 @@
      "trackN": 731
     }
    ],
-   "updated_at": "2026-12-04T11:02-05:00"
+   "updated_at": "2026-12-04T15:06-05:00"
   }
  ]
 }

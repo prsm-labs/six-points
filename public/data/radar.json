@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T16:02+00:00",
+ "generated_at": "2026-12-04T20:07+00:00",
  "season": 2026,
  "week": 13,
  "liveFromWeek": 9,
@@ -4191,11 +4191,11 @@
      "team": "ATL",
      "opp": "DET",
      "pos": "WR",
-     "chance": 0.2951,
+     "chance": 0.2943,
      "hits": 1,
      "n": 8,
      "own": 0.125,
-     "lift": 0.1701,
+     "lift": 0.1693,
      "est": 80.8,
      "recent": [
       [
@@ -4235,6 +4235,7 @@
       ]
      ],
      "why": [
+      "+1.6 touches a game from teammates who are out",
       "scored in 1 of his last 8 games"
      ],
      "result": null
@@ -4514,7 +4515,7 @@
      "result": null
     }
    ],
-   "updated_at": "2026-12-04T11:02-05:00"
+   "updated_at": "2026-12-04T15:07-05:00"
   }
  ]
 }

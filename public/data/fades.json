@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T16:02+00:00",
+ "generated_at": "2026-12-04T20:06+00:00",
  "season": 2026,
  "week": 13,
  "rule": {
@@ -3824,27 +3824,6 @@
      "trackN": 527
     },
     {
-     "player_id": "00-0040184",
-     "name": "KeAndre Lambert-Smith",
-     "team": "LAC",
-     "opp": "TB",
-     "pos": "WR",
-     "depth": "WR5",
-     "line": 35.3,
-     "est": 21.3,
-     "z": 3.04,
-     "games": [
-      32,
-      50,
-      24
-     ],
-     "why": [
-      "his usage (2.6 touches a game) projects below what he's averaged"
-     ],
-     "track": 0.813,
-     "trackN": 527
-    },
-    {
      "player_id": "00-0038933",
      "name": "Dalton Kincaid",
      "team": "BUF",
@@ -3946,6 +3925,27 @@
      ],
      "why": [
       "his usage (10.7 touches a game) projects below what he's averaged"
+     ],
+     "track": 0.715,
+     "trackN": 662
+    },
+    {
+     "player_id": "00-0040184",
+     "name": "KeAndre Lambert-Smith",
+     "team": "LAC",
+     "opp": "TB",
+     "pos": "WR",
+     "depth": "WR5",
+     "line": 35.3,
+     "est": 23.1,
+     "z": 2.55,
+     "games": [
+      32,
+      50,
+      24
+     ],
+     "why": [
+      "his usage (2.6 touches a game) projects below what he's averaged"
      ],
      "track": 0.715,
      "trackN": 662
@@ -4132,7 +4132,7 @@
      "trackN": 662
     }
    ],
-   "updated_at": "2026-12-04T11:02-05:00"
+   "updated_at": "2026-12-04T15:06-05:00"
   }
  ]
 }
