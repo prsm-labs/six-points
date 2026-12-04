@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T00:07+00:00",
+ "generated_at": "2026-12-04T12:02+00:00",
  "season": 2026,
  "week": 13,
  "rule": {
@@ -2254,16 +2254,28 @@
    "picks": [],
    "nextGame": {
     "teams": [
-     "KC",
-     "LA"
+     "ATL",
+     "CHI",
+     "CIN",
+     "CLE",
+     "DET",
+     "GB",
+     "JAX",
+     "LAC",
+     "NO",
+     "NYG",
+     "SF",
+     "TB",
+     "TEN",
+     "WAS"
     ],
-    "kickoff": "2026-12-03T20:15:00-05:00",
-    "label": "KC @ LA",
+    "kickoff": "2026-12-06T13:00:00-05:00",
+    "label": "DET @ ATL",
     "closest": {
-     "name": "Tyler Higbee",
-     "team": "LA",
-     "label": "25+ scrimmage yards",
-     "chance": 0.6098
+     "name": "Cade Otton",
+     "team": "TB",
+     "label": "30+ scrimmage yards",
+     "chance": 0.5758
     }
    },
    "tiers": {
@@ -2472,7 +2484,7 @@
      }
     ]
    },
-   "updated_at": "2026-12-03T19:07-05:00"
+   "updated_at": "2026-12-04T07:02-05:00"
   }
  ]
 }
