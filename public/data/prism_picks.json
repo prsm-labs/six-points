@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T20:06+00:00",
+ "generated_at": "2026-12-05T00:07+00:00",
  "season": 2026,
  "week": 13,
  "rule": {
@@ -2272,10 +2272,10 @@
     "kickoff": "2026-12-06T13:00:00-05:00",
     "label": "DET @ ATL",
     "closest": {
-     "name": "Cade Otton",
-     "team": "TB",
-     "label": "30+ scrimmage yards",
-     "chance": 0.5758
+     "name": "Devin Singletary",
+     "team": "NYG",
+     "label": "35+ scrimmage yards",
+     "chance": 0.6936
     }
    },
    "tiers": {
@@ -2301,6 +2301,26 @@
       "trackN": 91
      },
      {
+      "player_id": "00-0035250",
+      "name": "Devin Singletary",
+      "team": "NYG",
+      "opp": "SF",
+      "pos": "RB",
+      "est": 66.7,
+      "depth": "RB2",
+      "game": "NYG-SF",
+      "stat": "YDS",
+      "line": 50,
+      "label": "50+ scrimmage yards",
+      "chance": 0.4596,
+      "last": [
+       8,
+       1
+      ],
+      "track": 0.525,
+      "trackN": 91
+     },
+     {
       "player_id": "00-0041496",
       "name": "Jonah Coleman",
       "team": "DEN",
@@ -2318,26 +2338,6 @@
        2
       ],
       "track": 0.461,
-      "trackN": 106
-     },
-     {
-      "player_id": "00-0033293",
-      "name": "Aaron Jones",
-      "team": "MIN",
-      "opp": "CAR",
-      "pos": "RB",
-      "est": 62.9,
-      "depth": "RB2",
-      "game": "CAR-MIN",
-      "stat": "YDS",
-      "line": 60,
-      "label": "60+ scrimmage yards",
-      "chance": 0.4115,
-      "last": [
-       8,
-       2
-      ],
-      "track": 0.45,
       "trackN": 106
      },
      {
@@ -2484,7 +2484,7 @@
      }
     ]
    },
-   "updated_at": "2026-12-04T15:06-05:00"
+   "updated_at": "2026-12-04T19:07-05:00"
   }
  ]
 }

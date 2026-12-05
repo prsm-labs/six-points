@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T20:06+00:00",
+ "generated_at": "2026-12-05T00:07+00:00",
  "season": 2026,
  "week": 13,
  "rule": {
@@ -1875,6 +1875,38 @@
      "trackN": 731
     },
     {
+     "player_id": "00-0034844",
+     "name": "Saquon Barkley",
+     "team": "PHI",
+     "opp": "ARI",
+     "pos": "RB",
+     "depth": "RB1",
+     "line": 34.7,
+     "est": 49.3,
+     "z": 2.08,
+     "games": [
+      80,
+      20,
+      80,
+      10,
+      71,
+      54,
+      22,
+      75,
+      7
+     ],
+     "last": [
+      22,
+      75,
+      7
+     ],
+     "why": [
+      "35 a game lately vs 47 on the season"
+     ],
+     "track": 0.665,
+     "trackN": 731
+    },
+    {
      "player_id": "00-0033921",
      "name": "Chris Godwin Jr.",
      "team": "TB",
@@ -1909,7 +1941,7 @@
      "trackN": 731
     }
    ],
-   "updated_at": "2026-12-04T15:06-05:00"
+   "updated_at": "2026-12-04T19:07-05:00"
   }
  ]
 }
