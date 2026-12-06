@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T16:01+00:00",
+ "generated_at": "2026-12-06T16:51+00:00",
  "season": 2026,
  "week": 13,
  "rule": {
@@ -3758,6 +3758,35 @@
    "source": "live",
    "fades": [
     {
+     "player_id": "00-0038124",
+     "name": "Christian Watson",
+     "team": "GB",
+     "opp": "NO",
+     "pos": "WR",
+     "depth": "WR1",
+     "line": 89.2,
+     "est": 52.0,
+     "z": 5.16,
+     "games": [
+      147,
+      41,
+      96,
+      47,
+      143,
+      64,
+      57,
+      113,
+      171,
+      37,
+      65
+     ],
+     "why": [
+      "one big game (171) lifts his average -- 81 a game in the others"
+     ],
+     "track": 0.813,
+     "trackN": 527
+    },
+    {
      "player_id": "00-0040782",
      "name": "Isaiah Bond",
      "team": "CLE",
@@ -3779,6 +3808,63 @@
      "trackN": 527
     },
     {
+     "player_id": "00-0041037",
+     "name": "Denzel Boston",
+     "team": "CLE",
+     "opp": "CIN",
+     "pos": "WR",
+     "depth": "WR1",
+     "line": 52.3,
+     "est": 31.9,
+     "z": 3.61,
+     "games": [
+      59,
+      95,
+      41,
+      89,
+      46,
+      15,
+      27,
+      37,
+      98,
+      16
+     ],
+     "why": [
+      "one big game (98) lifts his average -- 47 a game in the others"
+     ],
+     "track": 0.813,
+     "trackN": 527
+    },
+    {
+     "player_id": "00-0040667",
+     "name": "Matthew Golden",
+     "team": "GB",
+     "opp": "NO",
+     "pos": "WR",
+     "depth": "WR2",
+     "line": 81.6,
+     "est": 55.7,
+     "z": 3.48,
+     "games": [
+      95,
+      58,
+      100,
+      27,
+      123,
+      104,
+      39,
+      79,
+      164,
+      70,
+      39
+     ],
+     "why": [
+      "one big game (164) lifts his average -- 73 a game in the others"
+     ],
+     "track": 0.813,
+     "trackN": 527
+    },
+    {
      "player_id": "00-0036020",
      "name": "Salvon Ahmed",
      "team": "CHI",
@@ -3795,6 +3881,32 @@
      ],
      "why": [
       "one big game (67) lifts his average -- 29 a game in the others"
+     ],
+     "track": 0.813,
+     "trackN": 527
+    },
+    {
+     "player_id": "00-0031408",
+     "name": "Mike Evans",
+     "team": "SF",
+     "opp": "NYG",
+     "pos": "WR",
+     "depth": "WR1",
+     "line": 71.0,
+     "est": 48.5,
+     "z": 3.23,
+     "games": [
+      49,
+      54,
+      34,
+      76,
+      113,
+      94,
+      109,
+      39
+     ],
+     "why": [
+      "his usage (7.7 touches a game) projects below what he's averaged"
      ],
      "track": 0.813,
      "trackN": 527
@@ -3897,6 +4009,35 @@
      ],
      "why": [
       "LA takes away 6 yds for his role"
+     ],
+     "track": 0.715,
+     "trackN": 662
+    },
+    {
+     "player_id": "00-0039337",
+     "name": "Malik Nabers",
+     "team": "NYG",
+     "opp": "SF",
+     "pos": "WR",
+     "depth": "WR1",
+     "line": 74.9,
+     "est": 55.4,
+     "z": 2.62,
+     "games": [
+      69,
+      1,
+      26,
+      112,
+      121,
+      165,
+      111,
+      43,
+      44,
+      55,
+      77
+     ],
+     "why": [
+      "one big game (165) lifts his average -- 66 a game in the others"
      ],
      "track": 0.715,
      "trackN": 662
@@ -4112,7 +4253,7 @@
      "trackN": 662
     }
    ],
-   "updated_at": "2026-12-06T11:01-05:00"
+   "updated_at": "2026-12-06T11:51-05:00"
   }
  ]
 }
