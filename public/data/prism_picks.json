@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T16:51+00:00",
+ "generated_at": "2026-12-06T20:06+00:00",
  "season": 2026,
  "week": 13,
  "rule": {
@@ -2254,28 +2254,18 @@
    "picks": [],
    "nextGame": {
     "teams": [
-     "ATL",
-     "CHI",
-     "CIN",
-     "CLE",
-     "DET",
-     "GB",
-     "JAX",
-     "LAC",
-     "NO",
-     "NYG",
-     "SF",
-     "TB",
-     "TEN",
-     "WAS"
+     "ARI",
+     "DEN",
+     "MIA",
+     "PHI"
     ],
-    "kickoff": "2026-12-06T13:00:00-05:00",
-    "label": "DET @ ATL",
+    "kickoff": "2026-12-06T16:05:00-05:00",
+    "label": "PHI @ ARI",
     "closest": {
-     "name": "Devin Singletary",
-     "team": "NYG",
-     "label": "35+ scrimmage yards",
-     "chance": 0.6936
+     "name": "Tyler Allgeier",
+     "team": "ARI",
+     "label": "50+ scrimmage yards",
+     "chance": 0.5652
     }
    },
    "tiers": {
@@ -2448,19 +2438,19 @@
       "team": "MIN",
       "opp": "CAR",
       "pos": "WR",
-      "est": 68.4,
+      "est": 71.3,
       "depth": "WR1",
       "game": "CAR-MIN",
       "stat": "YDS",
       "line": 90,
       "label": "90+ scrimmage yards",
-      "chance": 0.1834,
+      "chance": 0.214,
       "last": [
        8,
        0
       ],
-      "track": 0.191,
-      "trackN": 73
+      "track": 0.277,
+      "trackN": 151
      },
      {
       "player_id": "00-0039738",
@@ -2484,7 +2474,7 @@
      }
     ]
    },
-   "updated_at": "2026-12-06T11:51-05:00"
+   "updated_at": "2026-12-06T15:06-05:00"
   }
  ]
 }
