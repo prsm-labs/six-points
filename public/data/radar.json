@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T16:02+00:00",
+ "generated_at": "2026-12-06T12:02+00:00",
  "season": 2026,
  "week": 13,
  "liveFromWeek": 9,
@@ -4469,12 +4469,12 @@
      "team": "SEA",
      "opp": "DAL",
      "pos": "TE",
-     "chance": 0.2794,
+     "chance": 0.2787,
      "hits": 1,
      "n": 8,
      "own": 0.125,
-     "lift": 0.1544,
-     "est": 33.0,
+     "lift": 0.1537,
+     "est": 33.5,
      "recent": [
       [
        "2026-10-11",
@@ -4519,7 +4519,7 @@
      "result": null
     }
    ],
-   "updated_at": "2026-12-05T11:02-05:00"
+   "updated_at": "2026-12-06T07:02-05:00"
   }
  ]
 }
