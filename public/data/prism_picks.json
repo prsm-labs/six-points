@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-08T00:05+00:00",
+ "generated_at": "2026-12-08T12:02+00:00",
  "season": 2026,
- "week": 13,
+ "week": 14,
  "rule": {
   "floor": 0.7,
   "last_max": 0.75,
@@ -148,8 +148,8 @@
     ]
    },
    "live": {
-    "n": 35,
-    "hits": 16,
+    "n": 40,
+    "hits": 19,
     "void": 0
    }
   },
@@ -224,8 +224,8 @@
     ]
    },
    "live": {
-    "n": 35,
-    "hits": 5,
+    "n": 40,
+    "hits": 6,
     "void": 0
    }
   }
@@ -2286,7 +2286,9 @@
        2
       ],
       "track": 0.53,
-      "trackN": 91
+      "trackN": 91,
+      "actual": 148,
+      "result": "hit"
      },
      {
       "player_id": "00-0035250",
@@ -2306,7 +2308,9 @@
        1
       ],
       "track": 0.525,
-      "trackN": 91
+      "trackN": 91,
+      "actual": 32,
+      "result": "miss"
      },
      {
       "player_id": "00-0041496",
@@ -2326,7 +2330,9 @@
        2
       ],
       "track": 0.461,
-      "trackN": 106
+      "trackN": 106,
+      "actual": 93,
+      "result": "hit"
      },
      {
       "player_id": "00-0039919",
@@ -2346,7 +2352,9 @@
        2
       ],
       "track": 0.391,
-      "trackN": 73
+      "trackN": 73,
+      "actual": 2,
+      "result": "hit"
      },
      {
       "player_id": "00-0036963",
@@ -2366,7 +2374,9 @@
        2
       ],
       "track": 0.387,
-      "trackN": 73
+      "trackN": 73,
+      "actual": 0,
+      "result": "miss"
      }
     ],
     "long": [
@@ -2388,7 +2398,9 @@
        0
       ],
       "track": 0.281,
-      "trackN": 151
+      "trackN": 151,
+      "actual": 0,
+      "result": "miss"
      },
      {
       "player_id": "00-0038129",
@@ -2408,7 +2420,9 @@
        0
       ],
       "track": 0.28,
-      "trackN": 151
+      "trackN": 151,
+      "actual": 0,
+      "result": "miss"
      },
      {
       "player_id": "00-0033921",
@@ -2428,7 +2442,9 @@
        0
       ],
       "track": 0.277,
-      "trackN": 151
+      "trackN": 151,
+      "actual": 34,
+      "result": "miss"
      },
      {
       "player_id": "00-0036322",
@@ -2448,7 +2464,9 @@
        0
       ],
       "track": 0.277,
-      "trackN": 151
+      "trackN": 151,
+      "actual": 219,
+      "result": "hit"
      },
      {
       "player_id": "00-0039738",
@@ -2468,11 +2486,239 @@
        0
       ],
       "track": 0.115,
-      "trackN": 45
+      "trackN": 45,
+      "actual": 0,
+      "result": "miss"
      }
     ]
    },
    "updated_at": "2026-12-07T19:05-05:00"
+  },
+  {
+   "week": 14,
+   "source": "live",
+   "picks": [],
+   "nextGame": {
+    "teams": [
+     "MIN",
+     "NE"
+    ],
+    "kickoff": "2026-12-10T20:15:00-05:00",
+    "label": "MIN @ NE",
+    "closest": {
+     "name": "Aaron Jones",
+     "team": "MIN",
+     "label": "50+ scrimmage yards",
+     "chance": 0.5284
+    }
+   },
+   "tiers": {
+    "mid": [
+     {
+      "player_id": "00-0035685",
+      "name": "David Montgomery",
+      "team": "HOU",
+      "opp": "WAS",
+      "pos": "RB",
+      "est": 58.5,
+      "depth": "RB1",
+      "game": "HOU-WAS",
+      "stat": "YDS",
+      "line": 50,
+      "label": "50+ scrimmage yards",
+      "chance": 0.4476,
+      "last": [
+       8,
+       2
+      ],
+      "track": 0.465,
+      "trackN": 107
+     },
+     {
+      "player_id": "00-0040122",
+      "name": "Ashton Jeanty",
+      "team": "LV",
+      "opp": "LAC",
+      "pos": "RB",
+      "est": 83.9,
+      "depth": "RB1",
+      "game": "LAC-LV",
+      "stat": "YDS",
+      "line": 80,
+      "label": "80+ scrimmage yards",
+      "chance": 0.4115,
+      "last": [
+       8,
+       2
+      ],
+      "track": 0.455,
+      "trackN": 107
+     },
+     {
+      "player_id": "00-0036322",
+      "name": "Justin Jefferson",
+      "team": "MIN",
+      "opp": "NE",
+      "pos": "WR",
+      "est": 80.0,
+      "depth": "WR1",
+      "game": "MIN-NE",
+      "stat": "YDS",
+      "line": 75,
+      "label": "75+ scrimmage yards",
+      "chance": 0.4115,
+      "last": [
+       8,
+       2
+      ],
+      "track": 0.455,
+      "trackN": 107
+     },
+     {
+      "player_id": "00-0036963",
+      "name": "Amon-Ra St. Brown",
+      "team": "DET",
+      "opp": "TEN",
+      "pos": "WR",
+      "est": 71.6,
+      "depth": "WR1",
+      "game": "DET-TEN",
+      "stat": "TD",
+      "line": 1,
+      "label": "Anytime TD",
+      "chance": 0.3514,
+      "last": [
+       8,
+       2
+      ],
+      "track": 0.385,
+      "trackN": 75
+     },
+     {
+      "player_id": "00-0039065",
+      "name": "Sam LaPorta",
+      "team": "DET",
+      "opp": "TEN",
+      "pos": "TE",
+      "est": 45.3,
+      "depth": "TE1",
+      "game": "DET-TEN",
+      "stat": "TD",
+      "line": 1,
+      "label": "Anytime TD",
+      "chance": 0.3514,
+      "last": [
+       8,
+       2
+      ],
+      "track": 0.385,
+      "trackN": 75
+     }
+    ],
+    "long": [
+     {
+      "player_id": "00-0034960",
+      "name": "Jakobi Meyers",
+      "team": "JAX",
+      "opp": "PIT",
+      "pos": "WR",
+      "est": 60.0,
+      "depth": "WR2",
+      "game": "JAX-PIT",
+      "stat": "TD",
+      "line": 1,
+      "label": "Anytime TD",
+      "chance": 0.2346,
+      "last": [
+       8,
+       0
+      ],
+      "track": 0.282,
+      "trackN": 155
+     },
+     {
+      "player_id": "00-0038129",
+      "name": "Cade Otton",
+      "team": "TB",
+      "opp": "BAL",
+      "pos": "TE",
+      "est": 37.6,
+      "depth": "TE1",
+      "game": "BAL-TB",
+      "stat": "TD",
+      "line": 1,
+      "label": "Anytime TD",
+      "chance": 0.225,
+      "last": [
+       8,
+       0
+      ],
+      "track": 0.279,
+      "trackN": 155
+     },
+     {
+      "player_id": "00-0037525",
+      "name": "Jordan Mason",
+      "team": "MIN",
+      "opp": "NE",
+      "pos": "RB",
+      "est": 52.9,
+      "depth": "RB1",
+      "game": "MIN-NE",
+      "stat": "YDS",
+      "line": 70,
+      "label": "70+ scrimmage yards",
+      "chance": 0.1834,
+      "last": [
+       8,
+       0
+      ],
+      "track": 0.19,
+      "trackN": 73
+     },
+     {
+      "player_id": "00-0041523",
+      "name": "Caleb Douglas",
+      "team": "MIA",
+      "opp": "CHI",
+      "pos": "WR",
+      "est": 55.4,
+      "depth": "WR1",
+      "game": "CHI-MIA",
+      "stat": "YDS",
+      "line": 75,
+      "label": "75+ scrimmage yards",
+      "chance": 0.1834,
+      "last": [
+       8,
+       0
+      ],
+      "track": 0.19,
+      "trackN": 73
+     },
+     {
+      "player_id": "00-0038542",
+      "name": "Bijan Robinson",
+      "team": "ATL",
+      "opp": "CLE",
+      "pos": "RB",
+      "est": 115.0,
+      "depth": "RB1",
+      "game": "ATL-CLE",
+      "stat": "TD2",
+      "line": 2,
+      "label": "2+ TDs",
+      "chance": 0.129,
+      "last": [
+       8,
+       0
+      ],
+      "track": 0.128,
+      "trackN": 46
+     }
+    ]
+   },
+   "updated_at": "2026-12-08T07:02-05:00"
   }
  ]
 }

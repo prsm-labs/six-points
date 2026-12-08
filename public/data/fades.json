@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-08T00:05+00:00",
+ "generated_at": "2026-12-08T12:02+00:00",
  "season": 2026,
- "week": 13,
+ "week": 14,
  "rule": {
   "z": 2.0,
   "min_games": 3,
@@ -57,9 +57,9 @@
   "naive": "last 3 games 125%+ of season avg -> 56% under it"
  },
  "live": {
-  "n": 122,
-  "hits": 80,
-  "void": 21
+  "n": 141,
+  "hits": 95,
+  "void": 25
  },
  "weeks": [
   {
@@ -3778,7 +3778,9 @@
       "one big game (105) lifts his average -- 39 a game in the others"
      ],
      "track": 0.813,
-     "trackN": 527
+     "trackN": 527,
+     "actual": 25,
+     "result": "hit"
     },
     {
      "player_id": "00-0038124",
@@ -3807,7 +3809,9 @@
       "one big game (171) lifts his average -- 81 a game in the others"
      ],
      "track": 0.813,
-     "trackN": 527
+     "trackN": 527,
+     "actual": 103,
+     "result": "miss"
     },
     {
      "player_id": "00-0040782",
@@ -3828,7 +3832,9 @@
       "one big game (74) lifts his average -- 6 a game in the others"
      ],
      "track": 0.813,
-     "trackN": 527
+     "trackN": 527,
+     "result": "void",
+     "actual": null
     },
     {
      "player_id": "00-0041037",
@@ -3856,7 +3862,9 @@
       "one big game (98) lifts his average -- 47 a game in the others"
      ],
      "track": 0.813,
-     "trackN": 527
+     "trackN": 527,
+     "actual": 19,
+     "result": "hit"
     },
     {
      "player_id": "00-0040667",
@@ -3885,7 +3893,9 @@
       "one big game (164) lifts his average -- 73 a game in the others"
      ],
      "track": 0.813,
-     "trackN": 527
+     "trackN": 527,
+     "actual": 136,
+     "result": "miss"
     },
     {
      "player_id": "00-0036020",
@@ -3906,7 +3916,9 @@
       "one big game (67) lifts his average -- 29 a game in the others"
      ],
      "track": 0.813,
-     "trackN": 527
+     "trackN": 527,
+     "result": "void",
+     "actual": null
     },
     {
      "player_id": "00-0031408",
@@ -3932,7 +3944,9 @@
       "his usage (7.7 touches a game) projects below what he's averaged"
      ],
      "track": 0.813,
-     "trackN": 527
+     "trackN": 527,
+     "actual": 54,
+     "result": "hit"
     },
     {
      "player_id": "00-0040236",
@@ -3956,7 +3970,9 @@
       "one big game (150) lifts his average -- 52 a game in the others"
      ],
      "track": 0.813,
-     "trackN": 527
+     "trackN": 527,
+     "actual": 68,
+     "result": "hit"
     },
     {
      "player_id": "00-0040172",
@@ -3980,7 +3996,9 @@
       "one big game (86) lifts his average -- 41 a game in the others"
      ],
      "track": 0.715,
-     "trackN": 662
+     "trackN": 662,
+     "actual": 39,
+     "result": "hit"
     },
     {
      "player_id": "00-0038933",
@@ -4008,7 +4026,9 @@
       "one big game (130) lifts his average -- 41 a game in the others"
      ],
      "track": 0.715,
-     "trackN": 662
+     "trackN": 662,
+     "actual": 41,
+     "result": "hit"
     },
     {
      "player_id": "00-0038134",
@@ -4034,7 +4054,9 @@
       "LA takes away 6 yds for his role"
      ],
      "track": 0.715,
-     "trackN": 662
+     "trackN": 662,
+     "actual": 100,
+     "result": "hit"
     },
     {
      "player_id": "00-0039337",
@@ -4063,7 +4085,9 @@
       "one big game (165) lifts his average -- 66 a game in the others"
      ],
      "track": 0.715,
-     "trackN": 662
+     "trackN": 662,
+     "actual": 27,
+     "result": "hit"
     },
     {
      "player_id": "00-0038543",
@@ -4092,7 +4116,9 @@
       "his usage (10.7 touches a game) projects below what he's averaged"
      ],
      "track": 0.715,
-     "trackN": 662
+     "trackN": 662,
+     "actual": 32,
+     "result": "hit"
     },
     {
      "player_id": "00-0040184",
@@ -4113,7 +4139,9 @@
       "his usage (2.6 touches a game) projects below what he's averaged"
      ],
      "track": 0.715,
-     "trackN": 662
+     "trackN": 662,
+     "result": "void",
+     "actual": null
     },
     {
      "player_id": "00-0039849",
@@ -4139,7 +4167,9 @@
       "one big game (63) lifts his average -- 21 a game in the others"
      ],
      "track": 0.715,
-     "trackN": 662
+     "trackN": 662,
+     "actual": 48,
+     "result": "miss"
     },
     {
      "player_id": "00-0037228",
@@ -4169,7 +4199,9 @@
       "one big game (188) lifts his average -- 93 a game in the others"
      ],
      "track": 0.715,
-     "trackN": 662
+     "trackN": 662,
+     "actual": 87,
+     "result": "hit"
     },
     {
      "player_id": "00-0041051",
@@ -4193,7 +4225,9 @@
       "one big game (86) lifts his average -- 13 a game in the others"
      ],
      "track": 0.715,
-     "trackN": 662
+     "trackN": 662,
+     "actual": 39,
+     "result": "miss"
     },
     {
      "player_id": "00-0039021",
@@ -4216,7 +4250,9 @@
       "one big game (73) lifts his average -- 26 a game in the others"
      ],
      "track": 0.715,
-     "trackN": 662
+     "trackN": 662,
+     "result": "void",
+     "actual": null
     },
     {
      "player_id": "00-0039739",
@@ -4241,7 +4277,9 @@
       "one big game (74) lifts his average -- 32 a game in the others"
      ],
      "track": 0.715,
-     "trackN": 662
+     "trackN": 662,
+     "actual": 31,
+     "result": "hit"
     },
     {
      "player_id": "00-0036894",
@@ -4270,7 +4308,9 @@
       "one big game (46) lifts his average -- 27 a game in the others"
      ],
      "track": 0.715,
-     "trackN": 662
+     "trackN": 662,
+     "actual": 28,
+     "result": "hit"
     },
     {
      "player_id": "00-0036912",
@@ -4294,7 +4334,9 @@
       "one big game (200) lifts his average -- 70 a game in the others"
      ],
      "track": 0.715,
-     "trackN": 662
+     "trackN": 662,
+     "actual": 60,
+     "result": "hit"
     },
     {
      "player_id": "00-0040735",
@@ -4323,7 +4365,9 @@
       "one big game (137) lifts his average -- 59 a game in the others"
      ],
      "track": 0.715,
-     "trackN": 662
+     "trackN": 662,
+     "actual": 35,
+     "result": "hit"
     },
     {
      "player_id": "00-0040785",
@@ -4352,10 +4396,441 @@
       "one big game (82) lifts his average -- 20 a game in the others"
      ],
      "track": 0.715,
-     "trackN": 662
+     "trackN": 662,
+     "actual": 14,
+     "result": "hit"
     }
    ],
    "updated_at": "2026-12-07T19:05-05:00"
+  },
+  {
+   "week": 14,
+   "source": "live",
+   "fades": [
+    {
+     "player_id": "00-0039816",
+     "name": "Anthony Gould",
+     "team": "IND",
+     "opp": "PHI",
+     "pos": "WR",
+     "depth": "WR2",
+     "line": 38.2,
+     "est": 18.9,
+     "z": 4.45,
+     "games": [
+      16,
+      28,
+      48,
+      61
+     ],
+     "why": [
+      "his usage (1.4 touches a game) projects below what he's averaged"
+     ],
+     "track": 0.811,
+     "trackN": 533
+    },
+    {
+     "player_id": "00-0040782",
+     "name": "Isaiah Bond",
+     "team": "CLE",
+     "opp": "ATL",
+     "pos": "WR",
+     "depth": "WR6",
+     "line": 28.7,
+     "est": 14.1,
+     "z": 3.88,
+     "games": [
+      10,
+      2,
+      74
+     ],
+     "why": [
+      "one big game (74) lifts his average -- 6 a game in the others"
+     ],
+     "track": 0.811,
+     "trackN": 533
+    },
+    {
+     "player_id": "00-0038543",
+     "name": "Jaxon Smith-Njigba",
+     "team": "SEA",
+     "opp": "NYG",
+     "pos": "WR",
+     "depth": "WR1",
+     "line": 117.2,
+     "est": 82.5,
+     "z": 3.82,
+     "games": [
+      122,
+      155,
+      128,
+      76,
+      118,
+      134,
+      163,
+      118,
+      51,
+      171,
+      138,
+      32
+     ],
+     "why": [
+      "his usage (10.2 touches a game) projects below what he's averaged"
+     ],
+     "track": 0.811,
+     "trackN": 533
+    },
+    {
+     "player_id": "00-0040184",
+     "name": "KeAndre Lambert-Smith",
+     "team": "LAC",
+     "opp": "LV",
+     "pos": "WR",
+     "depth": "WR4",
+     "line": 35.3,
+     "est": 20.3,
+     "z": 3.34,
+     "games": [
+      32,
+      50,
+      24
+     ],
+     "why": [
+      "his usage (2.6 touches a game) projects below what he's averaged"
+     ],
+     "track": 0.811,
+     "trackN": 533
+    },
+    {
+     "player_id": "00-0036020",
+     "name": "Salvon Ahmed",
+     "team": "CHI",
+     "opp": "MIA",
+     "pos": "RB",
+     "depth": "RB3",
+     "line": 41.7,
+     "est": 25.7,
+     "z": 3.15,
+     "games": [
+      25,
+      33,
+      67
+     ],
+     "why": [
+      "one big game (67) lifts his average -- 29 a game in the others"
+     ],
+     "track": 0.811,
+     "trackN": 533
+    },
+    {
+     "player_id": "00-0039798",
+     "name": "Isaiah Davis",
+     "team": "NYJ",
+     "opp": "DEN",
+     "pos": "RB",
+     "depth": "RB3",
+     "line": 28.0,
+     "est": 16.0,
+     "z": 3.0,
+     "games": [
+      17,
+      26,
+      54,
+      15
+     ],
+     "why": [
+      "one big game (54) lifts his average -- 19 a game in the others"
+     ],
+     "track": 0.811,
+     "trackN": 533
+    },
+    {
+     "player_id": "00-0041051",
+     "name": "Zavion Thomas",
+     "team": "CHI",
+     "opp": "MIA",
+     "pos": "WR",
+     "depth": "WR4",
+     "line": 27.1,
+     "est": 15.7,
+     "z": 2.89,
+     "games": [
+      1,
+      22,
+      25,
+      4,
+      13,
+      86,
+      39
+     ],
+     "why": [
+      "one big game (86) lifts his average -- 17 a game in the others"
+     ],
+     "track": 0.717,
+     "trackN": 675
+    },
+    {
+     "player_id": "00-0040172",
+     "name": "Jordan Watkins",
+     "team": "SF",
+     "opp": "LA",
+     "pos": "WR",
+     "depth": "WR4",
+     "line": 47.3,
+     "est": 31.2,
+     "z": 2.88,
+     "games": [
+      60,
+      22,
+      56,
+      86,
+      49,
+      19,
+      39
+     ],
+     "why": [
+      "one big game (86) lifts his average -- 41 a game in the others"
+     ],
+     "track": 0.717,
+     "trackN": 675
+    },
+    {
+     "player_id": "00-0040887",
+     "name": "Josh Cuevas",
+     "team": "BAL",
+     "opp": "TB",
+     "pos": "TE",
+     "depth": "TE3",
+     "line": 25.6,
+     "est": 14.8,
+     "z": 2.8,
+     "games": [
+      14,
+      26,
+      44,
+      35,
+      15,
+      37,
+      8
+     ],
+     "why": [
+      "one big game (44) lifts his average -- 22 a game in the others"
+     ],
+     "track": 0.717,
+     "trackN": 675
+    },
+    {
+     "player_id": "00-0038124",
+     "name": "Christian Watson",
+     "team": "GB",
+     "opp": "BUF",
+     "pos": "WR",
+     "depth": "WR1",
+     "line": 90.3,
+     "est": 67.5,
+     "z": 2.78,
+     "games": [
+      147,
+      41,
+      96,
+      47,
+      143,
+      64,
+      57,
+      113,
+      171,
+      37,
+      65,
+      103
+     ],
+     "why": [
+      "one big game (171) lifts his average -- 83 a game in the others"
+     ],
+     "track": 0.717,
+     "trackN": 675
+    },
+    {
+     "player_id": "00-0032775",
+     "name": "Demarcus Robinson",
+     "team": "SF",
+     "opp": "LA",
+     "pos": "WR",
+     "depth": "WR5",
+     "line": 35.3,
+     "est": 23.0,
+     "z": 2.57,
+     "games": [
+      50,
+      34,
+      22
+     ],
+     "why": [
+      "his usage (2.8 touches a game) projects below what he's averaged"
+     ],
+     "track": 0.717,
+     "trackN": 675
+    },
+    {
+     "player_id": "00-0039739",
+     "name": "Roman Wilson",
+     "team": "PIT",
+     "opp": "JAX",
+     "pos": "WR",
+     "depth": "WR5",
+     "line": 37.4,
+     "est": 25.5,
+     "z": 2.35,
+     "games": [
+      26,
+      28,
+      60,
+      74,
+      0,
+      43,
+      37,
+      31
+     ],
+     "why": [
+      "one big game (74) lifts his average -- 32 a game in the others"
+     ],
+     "track": 0.717,
+     "trackN": 675
+    },
+    {
+     "player_id": "00-0040236",
+     "name": "Kyle Monangai",
+     "team": "CHI",
+     "opp": "MIA",
+     "pos": "RB",
+     "depth": "RB2",
+     "line": 68.3,
+     "est": 51.6,
+     "z": 2.32,
+     "games": [
+      124,
+      58,
+      31,
+      150,
+      18,
+      29,
+      68
+     ],
+     "why": [
+      "one big game (150) lifts his average -- 55 a game in the others"
+     ],
+     "track": 0.717,
+     "trackN": 675
+    },
+    {
+     "player_id": "00-0038977",
+     "name": "Tank Dell",
+     "team": "HOU",
+     "opp": "WAS",
+     "pos": "WR",
+     "depth": "WR5",
+     "line": 47.8,
+     "est": 34.4,
+     "z": 2.29,
+     "games": [
+      45,
+      105,
+      21,
+      27,
+      64,
+      25
+     ],
+     "why": [
+      "one big game (105) lifts his average -- 36 a game in the others"
+     ],
+     "track": 0.717,
+     "trackN": 675
+    },
+    {
+     "player_id": "00-0040735",
+     "name": "Luther Burden III",
+     "team": "CHI",
+     "opp": "MIA",
+     "pos": "WR",
+     "depth": "WR2",
+     "line": 63.8,
+     "est": 48.1,
+     "z": 2.27,
+     "games": [
+      65,
+      32,
+      68,
+      74,
+      49,
+      95,
+      137,
+      56,
+      97,
+      13,
+      45,
+      35
+     ],
+     "why": [
+      "one big game (137) lifts his average -- 57 a game in the others"
+     ],
+     "track": 0.717,
+     "trackN": 675
+    },
+    {
+     "player_id": "00-0040237",
+     "name": "Tez Johnson",
+     "team": "TB",
+     "opp": "BAL",
+     "pos": "WR",
+     "depth": "WR5",
+     "line": 27.7,
+     "est": 18.8,
+     "z": 2.06,
+     "games": [
+      -4,
+      49,
+      8,
+      27,
+      64,
+      7,
+      47,
+      76,
+      17,
+      23,
+      -9
+     ],
+     "why": [
+      "one big game (76) lifts his average -- 23 a game in the others"
+     ],
+     "track": 0.717,
+     "trackN": 675
+    },
+    {
+     "player_id": "00-0037816",
+     "name": "Romeo Doubs",
+     "team": "NE",
+     "opp": "MIN",
+     "pos": "WR",
+     "depth": "WR1",
+     "line": 41.4,
+     "est": 30.3,
+     "z": 2.02,
+     "games": [
+      0,
+      96,
+      49,
+      58,
+      16,
+      42,
+      29
+     ],
+     "why": [
+      "one big game (96) lifts his average -- 32 a game in the others"
+     ],
+     "track": 0.717,
+     "trackN": 675
+    }
+   ],
+   "updated_at": "2026-12-08T07:02-05:00"
   }
  ]
 }

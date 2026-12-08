@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-08T00:05+00:00",
+ "generated_at": "2026-12-08T12:02+00:00",
  "season": 2026,
- "week": 13,
+ "week": 14,
  "rule": {
   "z": 2.0,
   "window": 3,
@@ -59,8 +59,8 @@
   "naive": "last 3 <= 75% of his season, no model -> 69% above"
  },
  "live": {
-  "n": 48,
-  "hits": 41,
+  "n": 55,
+  "hits": 47,
   "void": 0
  },
  "weeks": [
@@ -1732,7 +1732,9 @@
       "39 a game lately vs 101 on the season"
      ],
      "track": 0.778,
-     "trackN": 380
+     "trackN": 380,
+     "actual": 87,
+     "result": "hit"
     },
     {
      "player_id": "00-0037263",
@@ -1768,7 +1770,9 @@
       "44 a game lately vs 52 on the season"
      ],
      "track": 0.665,
-     "trackN": 731
+     "trackN": 731,
+     "actual": 148,
+     "result": "hit"
     },
     {
      "player_id": "00-0037840",
@@ -1802,7 +1806,9 @@
       "53 a game lately vs 86 on the season"
      ],
      "track": 0.665,
-     "trackN": 731
+     "trackN": 731,
+     "actual": 15,
+     "result": "miss"
     },
     {
      "player_id": "00-0038597",
@@ -1836,7 +1842,9 @@
       "50 a game lately vs 68 on the season"
      ],
      "track": 0.665,
-     "trackN": 731
+     "trackN": 731,
+     "actual": 63,
+     "result": "hit"
     },
     {
      "player_id": "00-0037744",
@@ -1872,7 +1880,9 @@
       "54 a game lately vs 63 on the season"
      ],
      "track": 0.665,
-     "trackN": 731
+     "trackN": 731,
+     "actual": 64,
+     "result": "hit"
     },
     {
      "player_id": "00-0034844",
@@ -1904,7 +1914,9 @@
       "35 a game lately vs 47 on the season"
      ],
      "track": 0.665,
-     "trackN": 731
+     "trackN": 731,
+     "actual": 108,
+     "result": "hit"
     },
     {
      "player_id": "00-0033921",
@@ -1938,10 +1950,220 @@
       "27 a game lately vs 31 on the season"
      ],
      "track": 0.665,
-     "trackN": 731
+     "trackN": 731,
+     "actual": 34,
+     "result": "hit"
     }
    ],
    "updated_at": "2026-12-07T19:05-05:00"
+  },
+  {
+   "week": 14,
+   "source": "live",
+   "picks": [
+    {
+     "player_id": "00-0037228",
+     "name": "Jaylen Warren",
+     "team": "PIT",
+     "opp": "JAX",
+     "pos": "RB",
+     "depth": "RB1",
+     "line": 54.0,
+     "est": 83.7,
+     "z": 3.25,
+     "games": [
+      73,
+      77,
+      176,
+      126,
+      188,
+      78,
+      137,
+      143,
+      41,
+      29,
+      46,
+      87
+     ],
+     "last": [
+      29,
+      46,
+      87
+     ],
+     "why": [
+      "54 a game lately vs 100 on the season"
+     ],
+     "track": 0.779,
+     "trackN": 381
+    },
+    {
+     "player_id": "00-0040128",
+     "name": "Tyler Warren",
+     "team": "IND",
+     "opp": "PHI",
+     "pos": "TE",
+     "depth": "TE1",
+     "line": 29.7,
+     "est": 49.8,
+     "z": 2.85,
+     "games": [
+      13,
+      24,
+      57,
+      41,
+      84,
+      18,
+      44,
+      4,
+      22,
+      63
+     ],
+     "last": [
+      4,
+      22,
+      63
+     ],
+     "why": [
+      "role up: +10 yds (teammates out / snaps)",
+      "30 a game lately vs 37 on the season"
+     ],
+     "track": 0.666,
+     "trackN": 737
+    },
+    {
+     "player_id": "00-0038597",
+     "name": "Chase Brown",
+     "team": "CIN",
+     "opp": "KC",
+     "pos": "RB",
+     "depth": "RB1",
+     "line": 43.0,
+     "est": 65.9,
+     "z": 2.82,
+     "games": [
+      78,
+      82,
+      69,
+      81,
+      60,
+      58,
+      101,
+      75,
+      83,
+      36,
+      30,
+      63
+     ],
+     "last": [
+      36,
+      30,
+      63
+     ],
+     "why": [
+      "43 a game lately vs 68 on the season"
+     ],
+     "track": 0.666,
+     "trackN": 737
+    },
+    {
+     "player_id": "00-0038563",
+     "name": "Tre Tucker",
+     "team": "LV",
+     "opp": "LAC",
+     "pos": "WR",
+     "depth": "WR1",
+     "line": 27.7,
+     "est": 45.3,
+     "z": 2.62,
+     "games": [
+      27,
+      119,
+      43,
+      44,
+      35,
+      97,
+      103,
+      0,
+      55,
+      9,
+      50,
+      24
+     ],
+     "last": [
+      9,
+      50,
+      24
+     ],
+     "why": [
+      "28 a game lately vs 50 on the season"
+     ],
+     "track": 0.666,
+     "trackN": 737
+    },
+    {
+     "player_id": "00-0040735",
+     "name": "Luther Burden III",
+     "team": "CHI",
+     "opp": "MIA",
+     "pos": "WR",
+     "depth": "WR2",
+     "line": 31.0,
+     "est": 48.1,
+     "z": 2.47,
+     "games": [
+      65,
+      32,
+      68,
+      74,
+      49,
+      95,
+      137,
+      56,
+      97,
+      13,
+      45,
+      35
+     ],
+     "last": [
+      13,
+      45,
+      35
+     ],
+     "why": [
+      "31 a game lately vs 64 on the season"
+     ],
+     "track": 0.666,
+     "trackN": 737
+    },
+    {
+     "player_id": "00-0035700",
+     "name": "Josh Jacobs",
+     "team": "GB",
+     "opp": "BUF",
+     "pos": "RB",
+     "depth": "RB1",
+     "line": 44.7,
+     "est": 63.1,
+     "z": 2.32,
+     "games": [
+      91,
+      52,
+      5,
+      77
+     ],
+     "last": [
+      52,
+      5,
+      77
+     ],
+     "why": [
+      "45 a game lately vs 56 on the season"
+     ],
+     "track": 0.666,
+     "trackN": 737
+    }
+   ],
+   "updated_at": "2026-12-08T07:02-05:00"
   }
  ]
 }

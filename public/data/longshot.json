@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-08T00:06+00:00",
+ "generated_at": "2026-12-08T12:02+00:00",
  "season": 2026,
- "week": 13,
+ "week": 14,
  "liveFromWeek": 10,
  "rule": {
   "positions": [
@@ -48,14 +48,14 @@
  },
  "record": {
   "all": {
-   "n": 55,
+   "n": 63,
    "hits": 17,
-   "said": 0.2332
+   "said": 0.2336
   },
   "live": {
-   "n": 23,
+   "n": 31,
    "hits": 5,
-   "said": 0.2415
+   "said": 0.2403
   }
  },
  "weeks": [
@@ -1075,7 +1075,8 @@
      "pct": 1.0,
      "rank": 1,
      "of": 55,
-     "result": null
+     "result": "miss",
+     "actual": 0
     },
     {
      "player_id": "00-0037005",
@@ -1091,7 +1092,8 @@
      "pct": 0.9636,
      "rank": 3,
      "of": 55,
-     "result": null
+     "result": "miss",
+     "actual": 0
     },
     {
      "player_id": "00-0041523",
@@ -1107,7 +1109,8 @@
      "pct": 0.9551,
      "rank": 5,
      "of": 89,
-     "result": null
+     "result": "miss",
+     "actual": 0
     },
     {
      "player_id": "00-0039410",
@@ -1123,7 +1126,8 @@
      "pct": 0.9451,
      "rank": 6,
      "of": 91,
-     "result": null
+     "result": "miss",
+     "actual": 0
     },
     {
      "player_id": "00-0039491",
@@ -1139,7 +1143,8 @@
      "pct": 0.9326,
      "rank": 7,
      "of": 89,
-     "result": null
+     "result": "miss",
+     "actual": 0
     },
     {
      "player_id": "00-0033110",
@@ -1155,7 +1160,8 @@
      "pct": 0.8793,
      "rank": 8,
      "of": 58,
-     "result": null
+     "result": "miss",
+     "actual": 0
     },
     {
      "player_id": "00-0039067",
@@ -1171,7 +1177,8 @@
      "pct": 0.866,
      "rank": 14,
      "of": 97,
-     "result": null
+     "result": "miss",
+     "actual": 0
     },
     {
      "player_id": "00-0033555",
@@ -1187,10 +1194,146 @@
      "pct": 0.7978,
      "rank": 19,
      "of": 89,
-     "result": null
+     "result": "miss",
+     "actual": 0
     }
    ],
    "updated_at": "2026-12-07T19:06-05:00"
+  },
+  {
+   "week": 14,
+   "replay": false,
+   "picks": [
+    {
+     "player_id": "00-0034960",
+     "name": "Jakobi Meyers",
+     "team": "JAX",
+     "opp": "PIT",
+     "pos": "WR",
+     "chance": 0.2968,
+     "rz3": 3.0,
+     "tch3": 11.0,
+     "gp": 3,
+     "rzSeason": 1.42,
+     "pct": 1.0,
+     "rank": 1,
+     "of": 103,
+     "result": null
+    },
+    {
+     "player_id": "00-0036407",
+     "name": "Jerry Jeudy",
+     "team": "CLE",
+     "opp": "ATL",
+     "pos": "WR",
+     "chance": 0.2194,
+     "rz3": 2.0,
+     "tch3": 5.0,
+     "gp": 2,
+     "rzSeason": 0.49,
+     "pct": 0.9806,
+     "rank": 3,
+     "of": 103,
+     "result": null
+    },
+    {
+     "player_id": "00-0035644",
+     "name": "Noah Fant",
+     "team": "NO",
+     "opp": "CAR",
+     "pos": "TE",
+     "chance": 0.172,
+     "rz3": 1.33,
+     "tch3": 4.3,
+     "gp": 3,
+     "rzSeason": 0.55,
+     "pct": 0.9636,
+     "rank": 3,
+     "of": 55,
+     "result": null
+    },
+    {
+     "player_id": "00-0031408",
+     "name": "Mike Evans",
+     "team": "SF",
+     "opp": "LA",
+     "pos": "WR",
+     "chance": 0.2695,
+     "rz3": 1.67,
+     "tch3": 7.0,
+     "gp": 3,
+     "rzSeason": 1.55,
+     "pct": 0.9417,
+     "rank": 7,
+     "of": 103,
+     "result": null
+    },
+    {
+     "player_id": "00-0041523",
+     "name": "Caleb Douglas",
+     "team": "MIA",
+     "opp": "CHI",
+     "pos": "WR",
+     "chance": 0.2312,
+     "rz3": 1.67,
+     "tch3": 8.3,
+     "gp": 3,
+     "rzSeason": 0.74,
+     "pct": 0.932,
+     "rank": 8,
+     "of": 103,
+     "result": null
+    },
+    {
+     "player_id": "00-0036894",
+     "name": "Pat Freiermuth",
+     "team": "PIT",
+     "opp": "JAX",
+     "pos": "TE",
+     "chance": 0.1864,
+     "rz3": 1.33,
+     "tch3": 4.3,
+     "gp": 3,
+     "rzSeason": 0.8,
+     "pct": 0.9273,
+     "rank": 5,
+     "of": 55,
+     "result": null
+    },
+    {
+     "player_id": "00-0035229",
+     "name": "T.J. Hockenson",
+     "team": "MIN",
+     "opp": "NE",
+     "pos": "TE",
+     "chance": 0.2281,
+     "rz3": 1.33,
+     "tch3": 5.7,
+     "gp": 3,
+     "rzSeason": 1.06,
+     "pct": 0.9091,
+     "rank": 6,
+     "of": 55,
+     "result": null
+    },
+    {
+     "player_id": "00-0041489",
+     "name": "Germie Bernard",
+     "team": "PIT",
+     "opp": "JAX",
+     "pos": "WR",
+     "chance": 0.1711,
+     "rz3": 1.33,
+     "tch3": 5.0,
+     "gp": 3,
+     "rzSeason": 0.89,
+     "pct": 0.9029,
+     "rank": 11,
+     "of": 103,
+     "result": null
+    }
+   ],
+   "updated_at": "2026-12-08T07:02-05:00"
   }
  ]
 }
