@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T12:02+00:00",
+ "generated_at": "2026-12-09T22:40+00:00",
  "season": 2026,
  "week": 14,
  "rule": {
@@ -4415,8 +4415,8 @@
      "pos": "WR",
      "depth": "WR2",
      "line": 38.2,
-     "est": 18.9,
-     "z": 4.45,
+     "est": 19.5,
+     "z": 4.25,
      "games": [
       16,
       28,
@@ -4509,8 +4509,8 @@
      "pos": "RB",
      "depth": "RB3",
      "line": 41.7,
-     "est": 25.7,
-     "z": 3.15,
+     "est": 25.8,
+     "z": 3.12,
      "games": [
       25,
       33,
@@ -4543,31 +4543,6 @@
      ],
      "track": 0.811,
      "trackN": 533
-    },
-    {
-     "player_id": "00-0041051",
-     "name": "Zavion Thomas",
-     "team": "CHI",
-     "opp": "MIA",
-     "pos": "WR",
-     "depth": "WR4",
-     "line": 27.1,
-     "est": 15.7,
-     "z": 2.89,
-     "games": [
-      1,
-      22,
-      25,
-      4,
-      13,
-      86,
-      39
-     ],
-     "why": [
-      "one big game (86) lifts his average -- 17 a game in the others"
-     ],
-     "track": 0.717,
-     "trackN": 675
     },
     {
      "player_id": "00-0040172",
@@ -4620,31 +4595,26 @@
      "trackN": 675
     },
     {
-     "player_id": "00-0038124",
-     "name": "Christian Watson",
-     "team": "GB",
-     "opp": "BUF",
+     "player_id": "00-0041051",
+     "name": "Zavion Thomas",
+     "team": "CHI",
+     "opp": "MIA",
      "pos": "WR",
-     "depth": "WR1",
-     "line": 90.3,
-     "est": 67.5,
-     "z": 2.78,
+     "depth": "WR4",
+     "line": 27.1,
+     "est": 16.0,
+     "z": 2.79,
      "games": [
-      147,
-      41,
-      96,
-      47,
-      143,
-      64,
-      57,
-      113,
-      171,
-      37,
-      65,
-      103
+      1,
+      22,
+      25,
+      4,
+      13,
+      86,
+      39
      ],
      "why": [
-      "one big game (171) lifts his average -- 83 a game in the others"
+      "one big game (86) lifts his average -- 17 a game in the others"
      ],
      "track": 0.717,
      "trackN": 675
@@ -4704,8 +4674,8 @@
      "pos": "RB",
      "depth": "RB2",
      "line": 68.3,
-     "est": 51.6,
-     "z": 2.32,
+     "est": 51.7,
+     "z": 2.31,
      "games": [
       124,
       58,
@@ -4722,25 +4692,29 @@
      "trackN": 675
     },
     {
-     "player_id": "00-0038977",
-     "name": "Tank Dell",
-     "team": "HOU",
-     "opp": "WAS",
-     "pos": "WR",
-     "depth": "WR5",
-     "line": 47.8,
-     "est": 34.4,
-     "z": 2.29,
+     "player_id": "00-0036158",
+     "name": "J.K. Dobbins",
+     "team": "JAX",
+     "opp": "PIT",
+     "pos": "RB",
+     "depth": "RB2",
+     "line": 35.5,
+     "est": 24.5,
+     "z": 2.22,
      "games": [
-      45,
-      105,
-      21,
-      27,
-      64,
-      25
+      36,
+      36,
+      53,
+      52,
+      74,
+      46,
+      23,
+      13,
+      22,
+      0
      ],
      "why": [
-      "one big game (105) lifts his average -- 36 a game in the others"
+      "one big game (74) lifts his average -- 31 a game in the others"
      ],
      "track": 0.717,
      "trackN": 675
@@ -4753,8 +4727,8 @@
      "pos": "WR",
      "depth": "WR2",
      "line": 63.8,
-     "est": 48.1,
-     "z": 2.27,
+     "est": 48.8,
+     "z": 2.15,
      "games": [
       65,
       32,
@@ -4830,7 +4804,7 @@
      "trackN": 675
     }
    ],
-   "updated_at": "2026-12-08T07:02-05:00"
+   "updated_at": "2026-12-09T17:40-05:00"
   }
  ]
 }

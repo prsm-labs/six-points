@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T12:02+00:00",
+ "generated_at": "2026-12-09T22:40+00:00",
  "season": 2026,
  "week": 14,
  "liveFromWeek": 9,
@@ -4537,6 +4537,62 @@
    "replay": false,
    "picks": [
     {
+     "player_id": "00-0040583",
+     "name": "Woody Marks",
+     "team": "HOU",
+     "opp": "WAS",
+     "pos": "RB",
+     "chance": 0.408,
+     "hits": 1,
+     "n": 8,
+     "own": 0.125,
+     "lift": 0.283,
+     "est": 84.6,
+     "recent": [
+      [
+       "2026-10-11",
+       "TEN",
+       0
+      ],
+      [
+       "2026-10-18",
+       "JAX",
+       0
+      ],
+      [
+       "2026-10-25",
+       "NYG",
+       0
+      ],
+      [
+       "2026-11-08",
+       "LAC",
+       0
+      ],
+      [
+       "2026-11-15",
+       "CLE",
+       0
+      ],
+      [
+       "2026-11-29",
+       "BAL",
+       0
+      ],
+      [
+       "2026-12-06",
+       "PIT",
+       0
+      ]
+     ],
+     "why": [
+      "+9.7 touches a game from teammates who are out",
+      "2.3 red-zone touches a game",
+      "scored in 1 of his last 8 games"
+     ],
+     "result": null
+    },
+    {
      "player_id": "00-0036973",
      "name": "Travis Etienne",
      "team": "NO",
@@ -4588,63 +4644,6 @@
      "why": [
       "+4.3 touches a game from teammates who are out",
       "3.1 red-zone touches a game",
-      "scored in 0 of his last 8 games"
-     ],
-     "result": null
-    },
-    {
-     "player_id": "00-0034960",
-     "name": "Jakobi Meyers",
-     "team": "JAX",
-     "opp": "PIT",
-     "pos": "WR",
-     "chance": 0.2299,
-     "hits": 0,
-     "n": 8,
-     "own": 0.0,
-     "lift": 0.2299,
-     "est": 60.0,
-     "recent": [
-      [
-       "2026-10-18",
-       "HOU",
-       0
-      ],
-      [
-       "2026-11-01",
-       "IND",
-       0
-      ],
-      [
-       "2026-11-05",
-       "BAL",
-       0
-      ],
-      [
-       "2026-11-15",
-       "TEN",
-       0
-      ],
-      [
-       "2026-11-22",
-       "NYG",
-       0
-      ],
-      [
-       "2026-11-29",
-       "TEN",
-       0
-      ],
-      [
-       "2026-12-06",
-       "CHI",
-       0
-      ]
-     ],
-     "why": [
-      "+6.3 touches a game from teammates who are out",
-      "1.4 red-zone touches a game",
-      "touches up: 8.9 lately vs 6.7",
       "scored in 0 of his last 8 games"
      ],
      "result": null
@@ -4753,65 +4752,7 @@
       ]
      ],
      "why": [
-      "+1.5 touches a game from teammates who are out",
       "2.0 red-zone touches a game",
-      "scored in 1 of his last 8 games"
-     ],
-     "result": null
-    },
-    {
-     "player_id": "00-0035685",
-     "name": "David Montgomery",
-     "team": "HOU",
-     "opp": "WAS",
-     "pos": "RB",
-     "chance": 0.2761,
-     "hits": 1,
-     "n": 8,
-     "own": 0.125,
-     "lift": 0.1511,
-     "est": 58.5,
-     "recent": [
-      [
-       "2026-09-20",
-       "CIN",
-       0
-      ],
-      [
-       "2026-09-27",
-       "IND",
-       0
-      ],
-      [
-       "2026-10-04",
-       "DAL",
-       0
-      ],
-      [
-       "2026-10-11",
-       "TEN",
-       0
-      ],
-      [
-       "2026-11-19",
-       "IND",
-       0
-      ],
-      [
-       "2026-11-29",
-       "BAL",
-       0
-      ],
-      [
-       "2026-12-06",
-       "PIT",
-       0
-      ]
-     ],
-     "why": [
-      "+4.2 touches a game from teammates who are out",
-      "2.0 red-zone touches a game",
-      "touches up: 16.6 lately vs 13.9",
       "scored in 1 of his last 8 games"
      ],
      "result": null
@@ -4871,73 +4812,17 @@
      "result": null
     },
     {
-     "player_id": "00-0040583",
-     "name": "Woody Marks",
-     "team": "HOU",
-     "opp": "WAS",
-     "pos": "RB",
-     "chance": 0.2638,
-     "hits": 1,
-     "n": 8,
-     "own": 0.125,
-     "lift": 0.1388,
-     "est": 59.3,
-     "recent": [
-      [
-       "2026-10-11",
-       "TEN",
-       0
-      ],
-      [
-       "2026-10-18",
-       "JAX",
-       0
-      ],
-      [
-       "2026-10-25",
-       "NYG",
-       0
-      ],
-      [
-       "2026-11-08",
-       "LAC",
-       0
-      ],
-      [
-       "2026-11-15",
-       "CLE",
-       0
-      ],
-      [
-       "2026-11-29",
-       "BAL",
-       0
-      ],
-      [
-       "2026-12-06",
-       "PIT",
-       0
-      ]
-     ],
-     "why": [
-      "+3.6 touches a game from teammates who are out",
-      "2.3 red-zone touches a game",
-      "scored in 1 of his last 8 games"
-     ],
-     "result": null
-    },
-    {
      "player_id": "00-0041042",
      "name": "Malachi Fields",
      "team": "NYG",
      "opp": "SEA",
      "pos": "WR",
-     "chance": 0.2579,
+     "chance": 0.2556,
      "hits": 1,
      "n": 8,
      "own": 0.125,
-     "lift": 0.1329,
-     "est": 50.4,
+     "lift": 0.1306,
+     "est": 50.2,
      "recent": [
       [
        "2026-10-18",
@@ -4986,12 +4871,12 @@
      "team": "IND",
      "opp": "PHI",
      "pos": "TE",
-     "chance": 0.2521,
+     "chance": 0.2545,
      "hits": 1,
      "n": 8,
      "own": 0.125,
-     "lift": 0.1271,
-     "est": 49.8,
+     "lift": 0.1295,
+     "est": 47.4,
      "recent": [
       [
        "2026-10-04",
@@ -5030,7 +4915,6 @@
       ]
      ],
      "why": [
-      "+5.7 touches a game from teammates who are out",
       "scored in 1 of his last 8 games"
      ],
      "result": null
@@ -5089,9 +4973,118 @@
       "scored in 2 of his last 8 games"
      ],
      "result": null
+    },
+    {
+     "player_id": "00-0037238",
+     "name": "Drake London",
+     "team": "ATL",
+     "opp": "CLE",
+     "pos": "WR",
+     "chance": 0.3653,
+     "hits": 2,
+     "n": 8,
+     "own": 0.25,
+     "lift": 0.1153,
+     "est": 79.1,
+     "recent": [
+      [
+       "2026-10-18",
+       "CHI",
+       0
+      ],
+      [
+       "2026-10-25",
+       "SF",
+       1
+      ],
+      [
+       "2026-11-01",
+       "TB",
+       0
+      ],
+      [
+       "2026-11-08",
+       "CIN",
+       0
+      ],
+      [
+       "2026-11-15",
+       "KC",
+       0
+      ],
+      [
+       "2026-11-29",
+       "MIN",
+       0
+      ],
+      [
+       "2026-12-06",
+       "DET",
+       1
+      ]
+     ],
+     "why": [
+      "scored in 2 of his last 8 games"
+     ],
+     "result": null
+    },
+    {
+     "player_id": "00-0039065",
+     "name": "Sam LaPorta",
+     "team": "DET",
+     "opp": "TEN",
+     "pos": "TE",
+     "chance": 0.3653,
+     "hits": 2,
+     "n": 8,
+     "own": 0.25,
+     "lift": 0.1153,
+     "est": 45.3,
+     "recent": [
+      [
+       "2026-10-25",
+       "GB",
+       0
+      ],
+      [
+       "2026-11-01",
+       "MIN",
+       0
+      ],
+      [
+       "2026-11-08",
+       "MIA",
+       0
+      ],
+      [
+       "2026-11-15",
+       "NE",
+       0
+      ],
+      [
+       "2026-11-22",
+       "TB",
+       0
+      ],
+      [
+       "2026-11-26",
+       "CHI",
+       1
+      ],
+      [
+       "2026-12-06",
+       "ATL",
+       0
+      ]
+     ],
+     "why": [
+      "1.0 red-zone touches a game",
+      "scored in 2 of his last 8 games"
+     ],
+     "result": null
     }
    ],
-   "updated_at": "2026-12-08T07:02-05:00"
+   "updated_at": "2026-12-09T17:40-05:00"
   }
  ]
 }

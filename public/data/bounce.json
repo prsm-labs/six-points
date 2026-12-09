@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T12:02+00:00",
+ "generated_at": "2026-12-09T22:40+00:00",
  "season": 2026,
  "week": 14,
  "rule": {
@@ -1997,35 +1997,36 @@
      "trackN": 381
     },
     {
-     "player_id": "00-0040128",
-     "name": "Tyler Warren",
-     "team": "IND",
-     "opp": "PHI",
-     "pos": "TE",
-     "depth": "TE1",
-     "line": 29.7,
-     "est": 49.8,
-     "z": 2.85,
+     "player_id": "00-0040583",
+     "name": "Woody Marks",
+     "team": "HOU",
+     "opp": "WAS",
+     "pos": "RB",
+     "depth": "RB1",
+     "line": 57.3,
+     "est": 84.6,
+     "z": 2.96,
      "games": [
-      13,
-      24,
-      57,
-      41,
-      84,
-      18,
-      44,
-      4,
+      40,
+      35,
+      21,
       22,
-      63
+      85,
+      81,
+      81,
+      74,
+      65,
+      48,
+      59
      ],
      "last": [
-      4,
-      22,
-      63
+      65,
+      48,
+      59
      ],
      "why": [
-      "role up: +10 yds (teammates out / snaps)",
-      "30 a game lately vs 37 on the season"
+      "role up: +25 yds (teammates out / snaps)",
+      "57 a game lately vs 56 on the season"
      ],
      "track": 0.666,
      "trackN": 737
@@ -2101,6 +2102,40 @@
      "trackN": 737
     },
     {
+     "player_id": "00-0040128",
+     "name": "Tyler Warren",
+     "team": "IND",
+     "opp": "PHI",
+     "pos": "TE",
+     "depth": "TE1",
+     "line": 29.7,
+     "est": 47.4,
+     "z": 2.58,
+     "games": [
+      13,
+      24,
+      57,
+      41,
+      84,
+      18,
+      44,
+      4,
+      22,
+      63
+     ],
+     "last": [
+      4,
+      22,
+      63
+     ],
+     "why": [
+      "role up: +8 yds (teammates out / snaps)",
+      "30 a game lately vs 37 on the season"
+     ],
+     "track": 0.666,
+     "trackN": 737
+    },
+    {
      "player_id": "00-0040735",
      "name": "Luther Burden III",
      "team": "CHI",
@@ -2108,8 +2143,8 @@
      "pos": "WR",
      "depth": "WR2",
      "line": 31.0,
-     "est": 48.1,
-     "z": 2.47,
+     "est": 48.8,
+     "z": 2.55,
      "games": [
       65,
       32,
@@ -2134,36 +2169,9 @@
      ],
      "track": 0.666,
      "trackN": 737
-    },
-    {
-     "player_id": "00-0035700",
-     "name": "Josh Jacobs",
-     "team": "GB",
-     "opp": "BUF",
-     "pos": "RB",
-     "depth": "RB1",
-     "line": 44.7,
-     "est": 63.1,
-     "z": 2.32,
-     "games": [
-      91,
-      52,
-      5,
-      77
-     ],
-     "last": [
-      52,
-      5,
-      77
-     ],
-     "why": [
-      "45 a game lately vs 56 on the season"
-     ],
-     "track": 0.666,
-     "trackN": 737
     }
    ],
-   "updated_at": "2026-12-08T07:02-05:00"
+   "updated_at": "2026-12-09T17:40-05:00"
   }
  ]
 }
