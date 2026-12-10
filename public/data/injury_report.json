@@ -12976,6 +12976,43 @@
         "status": "Out",
         "injury": "Knee"
       }
+    ],
+    "14": [
+      {
+        "team": "MIN",
+        "name": "Andrew Van Ginkel",
+        "position": "LB",
+        "status": "Out",
+        "injury": "Shoulder"
+      },
+      {
+        "team": "MIN",
+        "name": "Blake Cashman",
+        "position": "LB",
+        "status": "Questionable",
+        "injury": "Back"
+      },
+      {
+        "team": "MIN",
+        "name": "Isaiah Rodgers",
+        "position": "CB",
+        "status": "Out",
+        "injury": "Thigh"
+      },
+      {
+        "team": "MIN",
+        "name": "Myles Price",
+        "position": "WR",
+        "status": "Out",
+        "injury": "Groin"
+      },
+      {
+        "team": "NE",
+        "name": "Drake Maye",
+        "position": "QB",
+        "status": "Out",
+        "injury": "Fibula"
+      }
     ]
   }
 }

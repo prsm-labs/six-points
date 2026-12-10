@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T22:40+00:00",
+ "generated_at": "2026-12-10T12:02+00:00",
  "season": 2026,
  "week": 14,
  "rule": {
@@ -4408,6 +4408,28 @@
    "source": "live",
    "fades": [
     {
+     "player_id": "00-0041511",
+     "name": "Omar Cooper Jr.",
+     "team": "NYJ",
+     "opp": "DEN",
+     "pos": "WR",
+     "depth": "WR3",
+     "line": 76.5,
+     "est": 47.1,
+     "z": 4.28,
+     "games": [
+      30,
+      103,
+      115,
+      58
+     ],
+     "why": [
+      "his usage (5.1 touches a game) projects below what he's averaged"
+     ],
+     "track": 0.811,
+     "trackN": 533
+    },
+    {
      "player_id": "00-0039816",
      "name": "Anthony Gould",
      "team": "IND",
@@ -4804,7 +4826,7 @@
      "trackN": 675
     }
    ],
-   "updated_at": "2026-12-09T17:40-05:00"
+   "updated_at": "2026-12-10T07:02-05:00"
   }
  ]
 }
