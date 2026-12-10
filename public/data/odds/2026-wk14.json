@@ -1,0 +1,673 @@
+{
+ "_meta": {
+  "season": 2026,
+  "week": 14,
+  "market": "player_anytime_td",
+  "source": "The Odds API (region us)",
+  "fetches": [
+   {
+    "at": "2026-12-10T16:02:20+00:00",
+    "games": [
+     "MIN@NE"
+    ],
+    "creditsLeft": 426
+   }
+  ],
+  "updated": "2026-12-10T16:02:20+00:00",
+  "creditsLeft": 426
+ },
+ "games": {
+  "MIN@NE": {
+   "fetchedAt": "2026-12-10T16:02:20+00:00",
+   "eventId": "01548e41e7ba5318bb25c9bc2a32f73d",
+   "players": 26,
+   "books": [
+    "BOL",
+    "BOV",
+    "BR",
+    "DK",
+    "FD",
+    "MGM"
+   ]
+  }
+ },
+ "players": {
+  "00-0036875": {
+   "name": "Rhamondre Stevenson",
+   "team": "NE",
+   "game": "MIN@NE",
+   "books": {
+    "DK": -105,
+    "FD": -105,
+    "BOL": -111,
+    "BR": -103,
+    "MGM": 100,
+    "BOV": -110
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395931190%232396730321_13L88808Q1-1828996474Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631856820&selectionId=26919640",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028824945?coupon={pickType}|4447768111|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44065-4922495-8282711&type=Single"
+   },
+   "best": 100,
+   "bestBook": "MGM",
+   "bestImplied": 50.0,
+   "medianImplied": 51.2,
+   "fetchedAt": "2026-12-10T16:02:20+00:00"
+  },
+  "00-0036322": {
+   "name": "Justin Jefferson",
+   "team": "MIN",
+   "game": "MIN@NE",
+   "books": {
+    "DK": 115,
+    "FD": 115,
+    "BOL": 110,
+    "BR": 130,
+    "MGM": 125,
+    "BOV": 115
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395931190%232396730336_13L88808Q11777736040Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631856820&selectionId=26809167",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028824945?coupon={pickType}|4447802126|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44065-4922494-8282709&type=Single"
+   },
+   "best": 130,
+   "bestBook": "BR",
+   "bestImplied": 43.5,
+   "medianImplied": 46.5,
+   "fetchedAt": "2026-12-10T16:02:20+00:00"
+  },
+  "00-0033293": {
+   "name": "Aaron Jones",
+   "team": "MIN",
+   "game": "MIN@NE",
+   "books": {
+    "DK": 145,
+    "FD": 145,
+    "BOL": 140,
+    "BR": 133,
+    "MGM": 140,
+    "BOV": 145
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395931190%232396730338_13L88808Q12135347711Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631856820&selectionId=14786686",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028824945?coupon={pickType}|4447802114|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44065-4922505-8282743&type=Single"
+   },
+   "best": 145,
+   "bestBook": "DK",
+   "bestImplied": 40.8,
+   "medianImplied": 41.2,
+   "fetchedAt": "2026-12-10T16:02:20+00:00"
+  },
+  "00-0037525": {
+   "name": "Jordan Mason",
+   "team": "MIN",
+   "game": "MIN@NE",
+   "books": {
+    "DK": 195,
+    "FD": 190,
+    "BOL": 170,
+    "BR": 155,
+    "MGM": 175,
+    "BOV": 195
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395931190%232396730337_13L88808Q1-1925670364Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631856820&selectionId=48532076",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028824945?coupon={pickType}|4447808132|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44065-4922501-8282737&type=Single"
+   },
+   "best": 195,
+   "bestBook": "DK",
+   "bestImplied": 33.9,
+   "medianImplied": 35.4,
+   "fetchedAt": "2026-12-10T16:02:20+00:00"
+  },
+  "00-0035229": {
+   "name": "T.J. Hockenson",
+   "team": "MIN",
+   "game": "MIN@NE",
+   "books": {
+    "DK": 270,
+    "FD": 260,
+    "BOL": 250,
+    "BR": 245,
+    "MGM": 260,
+    "BOV": 270
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395931190%232396730340_13L88808Q1122147185Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631856820&selectionId=25935770",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028824945?coupon={pickType}|4447808298|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44065-4922479-8282638&type=Single"
+   },
+   "best": 270,
+   "bestBook": "DK",
+   "bestImplied": 27.0,
+   "medianImplied": 27.8,
+   "fetchedAt": "2026-12-10T16:02:20+00:00"
+  },
+  "00-0038994": {
+   "name": "Jordan Addison",
+   "team": "MIN",
+   "game": "MIN@NE",
+   "books": {
+    "DK": 295,
+    "FD": 290,
+    "BOL": 290,
+    "BR": 295,
+    "MGM": 290,
+    "BOV": 295
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395931190%232396730339_13L88808Q11309235065Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631856820&selectionId=38093934",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028824945?coupon={pickType}|4447808276|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44065-4922468-8282610&type=Single"
+   },
+   "best": 295,
+   "bestBook": "DK",
+   "bestImplied": 25.3,
+   "medianImplied": 25.5,
+   "fetchedAt": "2026-12-10T16:02:20+00:00"
+  },
+  "00-0033090": {
+   "name": "Hunter Henry",
+   "team": "NE",
+   "game": "MIN@NE",
+   "books": {
+    "DK": 450,
+    "FD": 430,
+    "BOL": 350,
+    "BR": 460,
+    "MGM": 475,
+    "BOV": 440
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395931190%232396730326_13L88808Q1-1762786291Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631856820&selectionId=11151036",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028824945?coupon={pickType}|4447802110|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44065-4922462-8282604&type=Single"
+   },
+   "best": 475,
+   "bestBook": "MGM",
+   "bestImplied": 17.4,
+   "medianImplied": 18.4,
+   "fetchedAt": "2026-12-10T16:02:20+00:00"
+  },
+  "00-0033555": {
+   "name": "Mack Hollins",
+   "team": "NE",
+   "game": "MIN@NE",
+   "books": {
+    "DK": 500,
+    "FD": 500,
+    "BOL": 450,
+    "BR": 390,
+    "MGM": 475,
+    "BOV": 500
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395931190%232396730323_13L88808Q1950577073Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631856820&selectionId=14153656",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028824945?coupon={pickType}|4447753537|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44065-4922531-8282797&type=Single"
+   },
+   "best": 500,
+   "bestBook": "DK",
+   "bestImplied": 16.7,
+   "medianImplied": 17.0,
+   "fetchedAt": "2026-12-10T16:02:20+00:00"
+  },
+  "00-0041395": {
+   "name": "Eli Raridon",
+   "team": "NE",
+   "game": "MIN@NE",
+   "books": {
+    "DK": 500,
+    "FD": 500,
+    "BOL": 450,
+    "BR": 550,
+    "MGM": 525,
+    "BOV": 500
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395931190%232396730329_13L88808Q1-39347883Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631856820&selectionId=95394736",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028824945?coupon={pickType}|4447753539|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44065-4922472-8282628&type=Single"
+   },
+   "best": 550,
+   "bestBook": "BR",
+   "bestImplied": 15.4,
+   "medianImplied": 16.7,
+   "fetchedAt": "2026-12-10T16:02:20+00:00"
+  },
+  "00-0040556": {
+   "name": "Corey Kiner",
+   "team": "NE",
+   "game": "MIN@NE",
+   "books": {
+    "DK": 650,
+    "FD": 800,
+    "BOL": 650,
+    "BR": 600,
+    "MGM": 650,
+    "BOV": 625
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395931190%232396730322_13L88808Q1-1553366467Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631856820&selectionId=48142643",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028824945?coupon={pickType}|4447802112|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44065-4922509-8282753&type=Single"
+   },
+   "best": 800,
+   "bestBook": "FD",
+   "bestImplied": 11.1,
+   "medianImplied": 13.3,
+   "fetchedAt": "2026-12-10T16:02:20+00:00"
+  },
+  "00-0037816": {
+   "name": "Romeo Doubs",
+   "team": "NE",
+   "game": "MIN@NE",
+   "books": {
+    "DK": 650,
+    "FD": 650,
+    "BOL": 500,
+    "BR": 390,
+    "MGM": 600,
+    "BOV": 625
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395931190%232396730324_13L88808Q1-349638135Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631856820&selectionId=38093944",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028824945?coupon={pickType}|4447808134|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44065-4922512-8282759&type=Single"
+   },
+   "best": 650,
+   "bestBook": "DK",
+   "bestImplied": 13.3,
+   "medianImplied": 14.0,
+   "fetchedAt": "2026-12-10T16:02:20+00:00"
+  },
+  "00-0038621": {
+   "name": "DeMario Douglas",
+   "team": "NE",
+   "game": "MIN@NE",
+   "books": {
+    "DK": 650,
+    "FD": 600,
+    "BOL": 550,
+    "BR": 600,
+    "MGM": 600,
+    "BOV": 625
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395931190%232396730325_13L88808Q1-205213128Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631856820&selectionId=51144401",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028824945?coupon={pickType}|4447802106|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44065-4922467-8282612&type=Single"
+   },
+   "best": 650,
+   "bestBook": "DK",
+   "bestImplied": 13.3,
+   "medianImplied": 14.3,
+   "fetchedAt": "2026-12-10T16:02:20+00:00"
+  },
+  "00-0038476": {
+   "name": "Tommy DeVito",
+   "team": "NE",
+   "game": "MIN@NE",
+   "books": {
+    "DK": 700,
+    "FD": 650,
+    "BOL": 650,
+    "BR": 600,
+    "MGM": 700,
+    "BOV": 700
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395931190%232396730327_13L88808Q1-598174076Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631856820&selectionId=48315121",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028824945?coupon={pickType}|4447753532|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44065-4922473-8282624&type=Single"
+   },
+   "best": 700,
+   "bestBook": "DK",
+   "bestImplied": 12.5,
+   "medianImplied": 12.9,
+   "fetchedAt": "2026-12-10T16:02:20+00:00"
+  },
+  "00-0040154": {
+   "name": "Tai Felton",
+   "team": "MIN",
+   "game": "MIN@NE",
+   "books": {
+    "DK": 850,
+    "FD": 900,
+    "BOL": 600,
+    "BR": 575,
+    "MGM": 775,
+    "BOV": 825
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395931190%232396730341_13L88808Q1-381740593Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631856820&selectionId=48515043",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028824945?coupon={pickType}|4447802094|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44065-4926941-8291339&type=Single"
+   },
+   "best": 900,
+   "bestBook": "FD",
+   "bestImplied": 10.0,
+   "medianImplied": 11.1,
+   "fetchedAt": "2026-12-10T16:02:20+00:00"
+  },
+  "00-0035891": {
+   "name": "Cody White",
+   "team": "MIN",
+   "game": "MIN@NE",
+   "books": {
+    "DK": 950,
+    "FD": 1000,
+    "BOL": 700,
+    "BR": 1100,
+    "MGM": 950,
+    "BOV": 900
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395931190%232396730344_13L88808Q11805711602Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631856820&selectionId=16555258",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028824945?coupon={pickType}|4447802108|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44065-4922465-8282616&type=Single"
+   },
+   "best": 1100,
+   "bestBook": "BR",
+   "bestImplied": 8.3,
+   "medianImplied": 9.5,
+   "fetchedAt": "2026-12-10T16:02:20+00:00"
+  },
+  "00-0040215": {
+   "name": "Gavin Bartholomew",
+   "team": "MIN",
+   "game": "MIN@NE",
+   "books": {
+    "DK": 950,
+    "FD": 900,
+    "BOL": 900,
+    "BR": 1050,
+    "MGM": 950,
+    "BOV": 900
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395931190%232396730345_13L88808Q1-1841072915Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631856820&selectionId=42208000",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028824945?coupon={pickType}|4447753542|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44065-4922477-8282630&type=Single"
+   },
+   "best": 1050,
+   "bestBook": "BR",
+   "bestImplied": 8.7,
+   "medianImplied": 9.8,
+   "fetchedAt": "2026-12-10T16:02:20+00:00"
+  },
+  "00-0040131": {
+   "name": "Kyle Williams",
+   "team": "NE",
+   "game": "MIN@NE",
+   "books": {
+    "DK": 1400,
+    "FD": 1400,
+    "BOL": 1100,
+    "BR": 1300,
+    "MGM": 1150,
+    "BOV": 1400
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395931190%232396730328_13L88808Q11958986630Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631856820&selectionId=7717045",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028824945?coupon={pickType}|4447802092|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44065-4922510-8282755&type=Single"
+   },
+   "best": 1400,
+   "bestBook": "DK",
+   "bestImplied": 6.7,
+   "medianImplied": 6.9,
+   "fetchedAt": "2026-12-10T16:02:20+00:00"
+  },
+  "00-0029604": {
+   "name": "Kirk Cousins",
+   "team": "MIN",
+   "game": "MIN@NE",
+   "books": {
+    "DK": 1400,
+    "FD": 1300,
+    "BOL": 1100,
+    "BR": 900,
+    "MGM": 1200,
+    "BOV": 1400
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395931190%232396730347_13L88808Q1877705888Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631856820&selectionId=8870930",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028824945?coupon={pickType}|4447753606|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44065-4922527-8282789&type=Single"
+   },
+   "best": 1400,
+   "bestBook": "DK",
+   "bestImplied": 6.7,
+   "medianImplied": 7.4,
+   "fetchedAt": "2026-12-10T16:02:20+00:00"
+  },
+  "00-0040509": {
+   "name": "Ben Yurosek",
+   "team": "MIN",
+   "game": "MIN@NE",
+   "books": {
+    "DK": 2000,
+    "FD": 1900,
+    "BOL": 1700,
+    "BR": 1400,
+    "MGM": 1900,
+    "BOV": 2000
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395931190%232396730343_13L88808Q1288715514Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631856820&selectionId=78488507",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028824945?coupon={pickType}|4447768114|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44065-4922486-8282682&type=Single"
+   },
+   "best": 2000,
+   "bestBook": "DK",
+   "bestImplied": 4.8,
+   "medianImplied": 5.0,
+   "fetchedAt": "2026-12-10T16:02:20+00:00"
+  },
+  "00-0040568": {
+   "name": "Lan Larison",
+   "team": "NE",
+   "game": "MIN@NE",
+   "books": {
+    "DK": 2200,
+    "FD": 2500,
+    "BOL": 1900,
+    "BR": 1900,
+    "MGM": 2200,
+    "BOV": 2200
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395931190%232396730332_13L88808Q1-1380862881Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631856820&selectionId=102667310",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028824945?coupon={pickType}|4447808122|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44065-4922488-8282676&type=Single"
+   },
+   "best": 2500,
+   "bestBook": "FD",
+   "bestImplied": 3.8,
+   "medianImplied": 4.3,
+   "fetchedAt": "2026-12-10T16:02:20+00:00"
+  },
+  "00-0040563": {
+   "name": "Efton Chism III",
+   "team": "NE",
+   "game": "MIN@NE",
+   "books": {
+    "DK": 2500,
+    "FD": 2500,
+    "BOL": 1700,
+    "BR": 1500,
+    "MGM": 2000,
+    "BOV": 2500
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395931190%232396730330_13L88808Q1-2056923875Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631856820&selectionId=88247252",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028824945?coupon={pickType}|4447768108|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44065-4922504-8282741&type=Single"
+   },
+   "best": 2500,
+   "bestBook": "DK",
+   "bestImplied": 3.8,
+   "medianImplied": 4.3,
+   "fetchedAt": "2026-12-10T16:02:20+00:00"
+  },
+  "00-0038564": {
+   "name": "Cameron Latu",
+   "team": "NE",
+   "game": "MIN@NE",
+   "books": {
+    "DK": 3500,
+    "FD": 4000,
+    "BOL": 3400,
+    "BR": 3300,
+    "MGM": 3500,
+    "BOV": 3300
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395931190%232396730333_13L88808Q11182691913Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631856820&selectionId=42200800",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028824945?coupon={pickType}|4447753586|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44065-4922526-8282787&type=Single"
+   },
+   "best": 4000,
+   "bestBook": "FD",
+   "bestImplied": 2.4,
+   "medianImplied": 2.8,
+   "fetchedAt": "2026-12-10T16:02:20+00:00"
+  },
+  "00-0036425": {
+   "name": "DeeJay Dallas",
+   "team": "MIN",
+   "game": "MIN@NE",
+   "books": {
+    "DK": 3500,
+    "FD": 2700,
+    "BOL": 2400,
+    "BR": 1700,
+    "MGM": 2800,
+    "BOV": 3300
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395931190%232396730342_13L88808Q1944424391Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631856820&selectionId=16593182",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028824945?coupon={pickType}|4447753546|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44065-4922496-8282713&type=Single"
+   },
+   "best": 3500,
+   "bestBook": "DK",
+   "bestImplied": 2.8,
+   "medianImplied": 3.5,
+   "fetchedAt": "2026-12-10T16:02:20+00:00"
+  },
+  "00-0041081": {
+   "name": "Max Bredeson",
+   "team": "MIN",
+   "game": "MIN@NE",
+   "books": {
+    "DK": 3500,
+    "FD": 3500,
+    "BOL": 2400,
+    "BR": 1700,
+    "MGM": 3000,
+    "BOV": 3300
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395931190%232396730346_13L88808Q1972110427Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631856820&selectionId=95394195",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028824945?coupon={pickType}|4447753544|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44065-4922520-8282775&type=Single"
+   },
+   "best": 3500,
+   "bestBook": "DK",
+   "bestImplied": 2.8,
+   "medianImplied": 3.1,
+   "fetchedAt": "2026-12-10T16:02:20+00:00"
+  },
+  "00-0039710": {
+   "name": "Jeshaun Jones",
+   "team": "MIN",
+   "game": "MIN@NE",
+   "books": {
+    "DK": 5000,
+    "FD": 5000,
+    "BOL": 3400,
+    "BR": 1900,
+    "BOV": 5000
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395931190%232396895924_13L88808Q1-248443820Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631856820&selectionId=48515045",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028824945?coupon={pickType}|4447753534|{wagerAmount}"
+   },
+   "best": 5000,
+   "bestBook": "DK",
+   "bestImplied": 2.0,
+   "medianImplied": 2.0,
+   "fetchedAt": "2026-12-10T16:02:20+00:00"
+  },
+  "00-0036187": {
+   "name": "Reggie Gilliam",
+   "team": "NE",
+   "game": "MIN@NE",
+   "books": {
+    "DK": 5500,
+    "FD": 5500,
+    "BOL": 3400,
+    "BR": 2400,
+    "MGM": 4000,
+    "BOV": 5000
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA395931190%232396730334_13L88808Q1590386545Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631856820&selectionId=36056629",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028824945?coupon={pickType}|4447768110|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44065-4922499-8282733&type=Single"
+   },
+   "best": 5500,
+   "bestBook": "DK",
+   "bestImplied": 1.8,
+   "medianImplied": 2.2,
+   "fetchedAt": "2026-12-10T16:02:20+00:00"
+  }
+ },
+ "unmatched": [],
+ "dst": {
+  "MIN": {
+   "DK": 550,
+   "FD": 650,
+   "MGM": 475,
+   "BOV": 525
+  },
+  "NE": {
+   "DK": 650,
+   "FD": 900,
+   "MGM": 450,
+   "BOV": 625
+  }
+ }
+}
