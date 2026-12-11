@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T00:07+00:00",
+ "generated_at": "2026-12-11T12:03+00:00",
  "season": 2026,
  "week": 14,
  "rule": {
@@ -2500,40 +2500,36 @@
    "picks": [],
    "nextGame": {
     "teams": [
-     "MIN",
-     "NE"
+     "ATL",
+     "BAL",
+     "CAR",
+     "CHI",
+     "CIN",
+     "CLE",
+     "DEN",
+     "DET",
+     "HOU",
+     "IND",
+     "KC",
+     "MIA",
+     "NO",
+     "NYJ",
+     "PHI",
+     "TB",
+     "TEN",
+     "WAS"
     ],
-    "kickoff": "2026-12-10T20:15:00-05:00",
-    "label": "MIN @ NE",
+    "kickoff": "2026-12-13T13:00:00-05:00",
+    "label": "TB @ BAL",
     "closest": {
-     "name": "Aaron Jones",
-     "team": "MIN",
-     "label": "50+ scrimmage yards",
-     "chance": 0.5284
+     "name": "Devaughn Vele",
+     "team": "NO",
+     "label": "30+ scrimmage yards",
+     "chance": 0.5795
     }
    },
    "tiers": {
     "mid": [
-     {
-      "player_id": "00-0040122",
-      "name": "Ashton Jeanty",
-      "team": "LV",
-      "opp": "LAC",
-      "pos": "RB",
-      "est": 83.9,
-      "depth": "RB1",
-      "game": "LAC-LV",
-      "stat": "YDS",
-      "line": 80,
-      "label": "80+ scrimmage yards",
-      "chance": 0.4115,
-      "last": [
-       8,
-       2
-      ],
-      "track": 0.455,
-      "trackN": 107
-     },
      {
       "player_id": "00-0036322",
       "name": "Justin Jefferson",
@@ -2566,6 +2562,26 @@
       "stat": "YDS",
       "line": 60,
       "label": "60+ scrimmage yards",
+      "chance": 0.4115,
+      "last": [
+       8,
+       2
+      ],
+      "track": 0.455,
+      "trackN": 107
+     },
+     {
+      "player_id": "00-0040122",
+      "name": "Ashton Jeanty",
+      "team": "LV",
+      "opp": "LAC",
+      "pos": "RB",
+      "est": 83.9,
+      "depth": "RB1",
+      "game": "LAC-LV",
+      "stat": "YDS",
+      "line": 80,
+      "label": "80+ scrimmage yards",
       "chance": 0.4115,
       "last": [
        8,
@@ -2718,7 +2734,7 @@
      }
     ]
    },
-   "updated_at": "2026-12-10T19:07-05:00"
+   "updated_at": "2026-12-11T07:03-05:00"
   }
  ]
 }
