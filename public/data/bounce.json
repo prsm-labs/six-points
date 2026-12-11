@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T16:02+00:00",
+ "generated_at": "2026-12-11T20:07+00:00",
  "season": 2026,
  "week": 14,
  "rule": {
@@ -1962,6 +1962,36 @@
    "source": "live",
    "picks": [
     {
+     "player_id": "00-0040162",
+     "name": "Dylan Sampson",
+     "team": "CLE",
+     "opp": "ATL",
+     "pos": "RB",
+     "depth": "RB2",
+     "line": 33.0,
+     "est": 63.9,
+     "z": 3.87,
+     "games": [
+      77,
+      69,
+      48,
+      37,
+      31,
+      31
+     ],
+     "last": [
+      37,
+      31,
+      31
+     ],
+     "why": [
+      "role up: +20 yds (teammates out / snaps)",
+      "33 a game lately vs 49 on the season"
+     ],
+     "track": 0.779,
+     "trackN": 381
+    },
+    {
      "player_id": "00-0037228",
      "name": "Jaylen Warren",
      "team": "PIT",
@@ -1995,6 +2025,40 @@
      ],
      "track": 0.779,
      "trackN": 381
+    },
+    {
+     "player_id": "00-0040128",
+     "name": "Tyler Warren",
+     "team": "IND",
+     "opp": "PHI",
+     "pos": "TE",
+     "depth": "TE1",
+     "line": 29.7,
+     "est": 51.0,
+     "z": 2.99,
+     "games": [
+      13,
+      24,
+      57,
+      41,
+      84,
+      18,
+      44,
+      4,
+      22,
+      63
+     ],
+     "last": [
+      4,
+      22,
+      63
+     ],
+     "why": [
+      "role up: +12 yds (teammates out / snaps)",
+      "30 a game lately vs 37 on the season"
+     ],
+     "track": 0.666,
+     "trackN": 737
     },
     {
      "player_id": "00-0040583",
@@ -2102,40 +2166,6 @@
      "trackN": 737
     },
     {
-     "player_id": "00-0040128",
-     "name": "Tyler Warren",
-     "team": "IND",
-     "opp": "PHI",
-     "pos": "TE",
-     "depth": "TE1",
-     "line": 29.7,
-     "est": 47.4,
-     "z": 2.58,
-     "games": [
-      13,
-      24,
-      57,
-      41,
-      84,
-      18,
-      44,
-      4,
-      22,
-      63
-     ],
-     "last": [
-      4,
-      22,
-      63
-     ],
-     "why": [
-      "role up: +8 yds (teammates out / snaps)",
-      "30 a game lately vs 37 on the season"
-     ],
-     "track": 0.666,
-     "trackN": 737
-    },
-    {
      "player_id": "00-0040735",
      "name": "Luther Burden III",
      "team": "CHI",
@@ -2171,7 +2201,7 @@
      "trackN": 737
     }
    ],
-   "updated_at": "2026-12-11T11:02-05:00"
+   "updated_at": "2026-12-11T15:07-05:00"
   }
  ]
 }

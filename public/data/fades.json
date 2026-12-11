@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T16:02+00:00",
+ "generated_at": "2026-12-11T20:07+00:00",
  "season": 2026,
  "week": 14,
  "rule": {
@@ -4437,8 +4437,8 @@
      "pos": "WR",
      "depth": "WR2",
      "line": 38.2,
-     "est": 19.5,
-     "z": 4.25,
+     "est": 19.6,
+     "z": 4.21,
      "games": [
       16,
       28,
@@ -4447,27 +4447,6 @@
      ],
      "why": [
       "his usage (1.4 touches a game) projects below what he's averaged"
-     ],
-     "track": 0.811,
-     "trackN": 533
-    },
-    {
-     "player_id": "00-0040782",
-     "name": "Isaiah Bond",
-     "team": "CLE",
-     "opp": "ATL",
-     "pos": "WR",
-     "depth": "WR6",
-     "line": 28.7,
-     "est": 14.1,
-     "z": 3.88,
-     "games": [
-      10,
-      2,
-      74
-     ],
-     "why": [
-      "one big game (74) lifts his average -- 6 a game in the others"
      ],
      "track": 0.811,
      "trackN": 533
@@ -4526,6 +4505,27 @@
      ],
      "why": [
       "one big game (157) lifts his average -- 79 a game in the others"
+     ],
+     "track": 0.811,
+     "trackN": 533
+    },
+    {
+     "player_id": "00-0040782",
+     "name": "Isaiah Bond",
+     "team": "CLE",
+     "opp": "ATL",
+     "pos": "WR",
+     "depth": "WR6",
+     "line": 28.7,
+     "est": 15.0,
+     "z": 3.53,
+     "games": [
+      10,
+      2,
+      74
+     ],
+     "why": [
+      "one big game (74) lifts his average -- 6 a game in the others"
      ],
      "track": 0.811,
      "trackN": 533
@@ -4829,7 +4829,7 @@
      "trackN": 675
     }
    ],
-   "updated_at": "2026-12-11T11:02-05:00"
+   "updated_at": "2026-12-11T15:07-05:00"
   }
  ]
 }

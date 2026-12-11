@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T16:02+00:00",
+ "generated_at": "2026-12-11T20:07+00:00",
  "season": 2026,
  "week": 14,
  "liveFromWeek": 9,
@@ -4642,7 +4642,7 @@
       ]
      ],
      "why": [
-      "+4.4 touches a game from teammates who are out",
+      "+5.8 touches a game from teammates who are out",
       "3.1 red-zone touches a game",
       "scored in 0 of his last 8 games"
      ],
@@ -4758,6 +4758,61 @@
      "result": null
     },
     {
+     "player_id": "00-0040162",
+     "name": "Dylan Sampson",
+     "team": "CLE",
+     "opp": "ATL",
+     "pos": "RB",
+     "chance": 0.3094,
+     "hits": 1,
+     "n": 8,
+     "own": 0.125,
+     "lift": 0.1844,
+     "est": 63.9,
+     "recent": [
+      [
+       "2025",
+       "",
+       0
+      ],
+      [
+       "2026-10-25",
+       "TEN",
+       0
+      ],
+      [
+       "2026-11-01",
+       "PIT",
+       0
+      ],
+      [
+       "2026-11-08",
+       "NO",
+       0
+      ],
+      [
+       "2026-11-15",
+       "HOU",
+       0
+      ],
+      [
+       "2026-11-29",
+       "LV",
+       0
+      ],
+      [
+       "2026-12-06",
+       "CIN",
+       1
+      ]
+     ],
+     "why": [
+      "+7.5 touches a game from teammates who are out",
+      "scored in 1 of his last 8 games"
+     ],
+     "result": null
+    },
+    {
      "player_id": "00-0037239",
      "name": "Chris Olave",
      "team": "NO",
@@ -4803,6 +4858,61 @@
       [
        "2026-12-06",
        "GB",
+       0
+      ]
+     ],
+     "why": [
+      "+1.7 touches a game from teammates who are out",
+      "scored in 1 of his last 8 games"
+     ],
+     "result": null
+    },
+    {
+     "player_id": "00-0040128",
+     "name": "Tyler Warren",
+     "team": "IND",
+     "opp": "PHI",
+     "pos": "TE",
+     "chance": 0.2559,
+     "hits": 1,
+     "n": 8,
+     "own": 0.125,
+     "lift": 0.1309,
+     "est": 51.0,
+     "recent": [
+      [
+       "2026-10-04",
+       "WAS",
+       0
+      ],
+      [
+       "2026-10-11",
+       "PIT",
+       1
+      ],
+      [
+       "2026-11-01",
+       "JAX",
+       0
+      ],
+      [
+       "2026-11-08",
+       "DAL",
+       0
+      ],
+      [
+       "2026-11-15",
+       "MIA",
+       0
+      ],
+      [
+       "2026-11-19",
+       "HOU",
+       0
+      ],
+      [
+       "2026-11-29",
+       "NYG",
        0
       ]
      ],
@@ -4857,60 +4967,6 @@
       [
        "2026-12-06",
        "SF",
-       0
-      ]
-     ],
-     "why": [
-      "scored in 1 of his last 8 games"
-     ],
-     "result": null
-    },
-    {
-     "player_id": "00-0040128",
-     "name": "Tyler Warren",
-     "team": "IND",
-     "opp": "PHI",
-     "pos": "TE",
-     "chance": 0.2545,
-     "hits": 1,
-     "n": 8,
-     "own": 0.125,
-     "lift": 0.1295,
-     "est": 47.4,
-     "recent": [
-      [
-       "2026-10-04",
-       "WAS",
-       0
-      ],
-      [
-       "2026-10-11",
-       "PIT",
-       1
-      ],
-      [
-       "2026-11-01",
-       "JAX",
-       0
-      ],
-      [
-       "2026-11-08",
-       "DAL",
-       0
-      ],
-      [
-       "2026-11-15",
-       "MIA",
-       0
-      ],
-      [
-       "2026-11-19",
-       "HOU",
-       0
-      ],
-      [
-       "2026-11-29",
-       "NYG",
        0
       ]
      ],
@@ -5027,63 +5083,9 @@
       "scored in 2 of his last 8 games"
      ],
      "result": null
-    },
-    {
-     "player_id": "00-0037238",
-     "name": "Drake London",
-     "team": "ATL",
-     "opp": "CLE",
-     "pos": "WR",
-     "chance": 0.3653,
-     "hits": 2,
-     "n": 8,
-     "own": 0.25,
-     "lift": 0.1153,
-     "est": 79.1,
-     "recent": [
-      [
-       "2026-10-18",
-       "CHI",
-       0
-      ],
-      [
-       "2026-10-25",
-       "SF",
-       1
-      ],
-      [
-       "2026-11-01",
-       "TB",
-       0
-      ],
-      [
-       "2026-11-08",
-       "CIN",
-       0
-      ],
-      [
-       "2026-11-15",
-       "KC",
-       0
-      ],
-      [
-       "2026-11-29",
-       "MIN",
-       0
-      ],
-      [
-       "2026-12-06",
-       "DET",
-       1
-      ]
-     ],
-     "why": [
-      "scored in 2 of his last 8 games"
-     ],
-     "result": null
     }
    ],
-   "updated_at": "2026-12-11T11:02-05:00"
+   "updated_at": "2026-12-11T15:07-05:00"
   }
  ]
 }

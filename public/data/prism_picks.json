@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T16:02+00:00",
+ "generated_at": "2026-12-11T20:07+00:00",
  "season": 2026,
  "week": 14,
  "rule": {
@@ -2531,6 +2531,26 @@
    "tiers": {
     "mid": [
      {
+      "player_id": "00-0040162",
+      "name": "Dylan Sampson",
+      "team": "CLE",
+      "opp": "ATL",
+      "pos": "RB",
+      "est": 63.9,
+      "depth": "RB2",
+      "game": "ATL-CLE",
+      "stat": "YDS",
+      "line": 55,
+      "label": "55+ scrimmage yards",
+      "chance": 0.4476,
+      "last": [
+       8,
+       2
+      ],
+      "track": 0.465,
+      "trackN": 107
+     },
+     {
       "player_id": "00-0036322",
       "name": "Justin Jefferson",
       "team": "MIN",
@@ -2562,26 +2582,6 @@
       "stat": "YDS",
       "line": 60,
       "label": "60+ scrimmage yards",
-      "chance": 0.4115,
-      "last": [
-       8,
-       2
-      ],
-      "track": 0.455,
-      "trackN": 107
-     },
-     {
-      "player_id": "00-0040122",
-      "name": "Ashton Jeanty",
-      "team": "LV",
-      "opp": "LAC",
-      "pos": "RB",
-      "est": 83.9,
-      "depth": "RB1",
-      "game": "LAC-LV",
-      "stat": "YDS",
-      "line": 80,
-      "label": "80+ scrimmage yards",
       "chance": 0.4115,
       "last": [
        8,
@@ -2718,13 +2718,13 @@
       "team": "ATL",
       "opp": "CLE",
       "pos": "RB",
-      "est": 115.0,
+      "est": 115.5,
       "depth": "RB1",
       "game": "ATL-CLE",
       "stat": "TD2",
       "line": 2,
       "label": "2+ TDs",
-      "chance": 0.129,
+      "chance": 0.1288,
       "last": [
        8,
        0
@@ -2734,7 +2734,7 @@
      }
     ]
    },
-   "updated_at": "2026-12-11T11:02-05:00"
+   "updated_at": "2026-12-11T15:07-05:00"
   }
  ]
 }
