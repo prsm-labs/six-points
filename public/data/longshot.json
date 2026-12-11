@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T20:07+00:00",
+ "generated_at": "2026-12-11T00:07+00:00",
  "season": 2026,
  "week": 14,
  "liveFromWeek": 10,
@@ -1231,9 +1231,9 @@
      "tch3": 8.3,
      "gp": 3,
      "rzSeason": 0.74,
-     "pct": 0.9327,
+     "pct": 0.9314,
      "rank": 8,
-     "of": 104,
+     "of": 102,
      "result": null
     },
     {
@@ -1269,6 +1269,22 @@
      "result": null
     },
     {
+     "player_id": "00-0038935",
+     "name": "Brenton Strange",
+     "team": "JAX",
+     "opp": "PIT",
+     "pos": "TE",
+     "chance": 0.2598,
+     "rz3": 1.0,
+     "tch3": 4.0,
+     "gp": 2,
+     "rzSeason": 0.66,
+     "pct": 0.8947,
+     "rank": 7,
+     "of": 57,
+     "result": null
+    },
+    {
      "player_id": "00-0041489",
      "name": "Germie Bernard",
      "team": "PIT",
@@ -1279,9 +1295,9 @@
      "tch3": 5.0,
      "gp": 3,
      "rzSeason": 0.89,
-     "pct": 0.8942,
+     "pct": 0.8922,
      "rank": 12,
-     "of": 104,
+     "of": 102,
      "result": null
     },
     {
@@ -1295,9 +1311,9 @@
      "tch3": 6.0,
      "gp": 3,
      "rzSeason": 1.64,
-     "pct": 0.8846,
+     "pct": 0.8824,
      "rank": 13,
-     "of": 104,
+     "of": 102,
      "result": null
     },
     {
@@ -1315,25 +1331,9 @@
      "rank": 8,
      "of": 57,
      "result": null
-    },
-    {
-     "player_id": "00-0038619",
-     "name": "Andrei Iosivas",
-     "team": "CIN",
-     "opp": "KC",
-     "pos": "WR",
-     "chance": 0.136,
-     "rz3": 1.0,
-     "tch3": 4.5,
-     "gp": 2,
-     "rzSeason": 0.55,
-     "pct": 0.8462,
-     "rank": 17,
-     "of": 104,
-     "result": null
     }
    ],
-   "updated_at": "2026-12-10T15:07-05:00"
+   "updated_at": "2026-12-10T19:07-05:00"
   }
  ]
 }

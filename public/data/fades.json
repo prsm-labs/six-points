@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T20:07+00:00",
+ "generated_at": "2026-12-11T00:07+00:00",
  "season": 2026,
  "week": 14,
  "rule": {
@@ -4503,6 +4503,34 @@
      "trackN": 533
     },
     {
+     "player_id": "00-0036410",
+     "name": "Tee Higgins",
+     "team": "CIN",
+     "opp": "KC",
+     "pos": "WR",
+     "depth": "WR2",
+     "line": 86.7,
+     "est": 58.5,
+     "z": 3.69,
+     "games": [
+      59,
+      95,
+      90,
+      157,
+      22,
+      148,
+      155,
+      32,
+      66,
+      43
+     ],
+     "why": [
+      "one big game (157) lifts his average -- 79 a game in the others"
+     ],
+     "track": 0.811,
+     "trackN": 533
+    },
+    {
      "player_id": "00-0040184",
      "name": "KeAndre Lambert-Smith",
      "team": "LAC",
@@ -4799,34 +4827,9 @@
      ],
      "track": 0.717,
      "trackN": 675
-    },
-    {
-     "player_id": "00-0037816",
-     "name": "Romeo Doubs",
-     "team": "NE",
-     "opp": "MIN",
-     "pos": "WR",
-     "depth": "WR1",
-     "line": 41.4,
-     "est": 30.3,
-     "z": 2.02,
-     "games": [
-      0,
-      96,
-      49,
-      58,
-      16,
-      42,
-      29
-     ],
-     "why": [
-      "one big game (96) lifts his average -- 32 a game in the others"
-     ],
-     "track": 0.717,
-     "trackN": 675
     }
    ],
-   "updated_at": "2026-12-10T15:07-05:00"
+   "updated_at": "2026-12-10T19:07-05:00"
   }
  ]
 }

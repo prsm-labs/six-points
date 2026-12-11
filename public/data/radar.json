@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T20:07+00:00",
+ "generated_at": "2026-12-11T00:07+00:00",
  "season": 2026,
  "week": 14,
  "liveFromWeek": 9,
@@ -4642,7 +4642,7 @@
       ]
      ],
      "why": [
-      "+4.3 touches a game from teammates who are out",
+      "+4.4 touches a game from teammates who are out",
       "3.1 red-zone touches a game",
       "scored in 0 of his last 8 games"
      ],
@@ -4920,6 +4920,60 @@
      "result": null
     },
     {
+     "player_id": "00-0038935",
+     "name": "Brenton Strange",
+     "team": "JAX",
+     "opp": "PIT",
+     "pos": "TE",
+     "chance": 0.2419,
+     "hits": 1,
+     "n": 8,
+     "own": 0.125,
+     "lift": 0.1169,
+     "est": 35.3,
+     "recent": [
+      [
+       "2026-10-11",
+       "PHI",
+       0
+      ],
+      [
+       "2026-10-18",
+       "HOU",
+       0
+      ],
+      [
+       "2026-11-01",
+       "IND",
+       0
+      ],
+      [
+       "2026-11-05",
+       "BAL",
+       0
+      ],
+      [
+       "2026-11-15",
+       "TEN",
+       1
+      ],
+      [
+       "2026-11-22",
+       "NYG",
+       0
+      ],
+      [
+       "2026-11-29",
+       "TEN",
+       0
+      ]
+     ],
+     "why": [
+      "scored in 1 of his last 8 games"
+     ],
+     "result": null
+    },
+    {
      "player_id": "00-0036963",
      "name": "Amon-Ra St. Brown",
      "team": "DET",
@@ -5027,64 +5081,9 @@
       "scored in 2 of his last 8 games"
      ],
      "result": null
-    },
-    {
-     "player_id": "00-0039065",
-     "name": "Sam LaPorta",
-     "team": "DET",
-     "opp": "TEN",
-     "pos": "TE",
-     "chance": 0.3653,
-     "hits": 2,
-     "n": 8,
-     "own": 0.25,
-     "lift": 0.1153,
-     "est": 45.3,
-     "recent": [
-      [
-       "2026-10-25",
-       "GB",
-       0
-      ],
-      [
-       "2026-11-01",
-       "MIN",
-       0
-      ],
-      [
-       "2026-11-08",
-       "MIA",
-       0
-      ],
-      [
-       "2026-11-15",
-       "NE",
-       0
-      ],
-      [
-       "2026-11-22",
-       "TB",
-       0
-      ],
-      [
-       "2026-11-26",
-       "CHI",
-       1
-      ],
-      [
-       "2026-12-06",
-       "ATL",
-       0
-      ]
-     ],
-     "why": [
-      "1.0 red-zone touches a game",
-      "scored in 2 of his last 8 games"
-     ],
-     "result": null
     }
    ],
-   "updated_at": "2026-12-10T15:07-05:00"
+   "updated_at": "2026-12-10T19:07-05:00"
   }
  ]
 }
