@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T20:07+00:00",
+ "generated_at": "2026-12-12T00:07+00:00",
  "season": 2026,
  "week": 14,
  "liveFromWeek": 10,
@@ -1205,6 +1205,22 @@
    "replay": false,
    "picks": [
     {
+     "player_id": "00-0036407",
+     "name": "Jerry Jeudy",
+     "team": "CLE",
+     "opp": "ATL",
+     "pos": "WR",
+     "chance": 0.2172,
+     "rz3": 2.0,
+     "tch3": 5.0,
+     "gp": 2,
+     "rzSeason": 0.49,
+     "pct": 0.9804,
+     "rank": 3,
+     "of": 102,
+     "result": null
+    },
+    {
      "player_id": "00-0035644",
      "name": "Noah Fant",
      "team": "NO",
@@ -1215,9 +1231,9 @@
      "tch3": 4.3,
      "gp": 3,
      "rzSeason": 0.55,
-     "pct": 0.9649,
+     "pct": 0.9636,
      "rank": 3,
-     "of": 57,
+     "of": 55,
      "result": null
     },
     {
@@ -1247,9 +1263,9 @@
      "tch3": 4.3,
      "gp": 3,
      "rzSeason": 0.8,
-     "pct": 0.9298,
+     "pct": 0.9273,
      "rank": 5,
-     "of": 57,
+     "of": 55,
      "result": null
     },
     {
@@ -1265,22 +1281,6 @@
      "rzSeason": 1.06,
      "pct": 0.9123,
      "rank": 6,
-     "of": 57,
-     "result": null
-    },
-    {
-     "player_id": "00-0038935",
-     "name": "Brenton Strange",
-     "team": "JAX",
-     "opp": "PIT",
-     "pos": "TE",
-     "chance": 0.2598,
-     "rz3": 1.0,
-     "tch3": 4.0,
-     "gp": 2,
-     "rzSeason": 0.66,
-     "pct": 0.8947,
-     "rank": 7,
      "of": 57,
      "result": null
     },
@@ -1301,6 +1301,22 @@
      "result": null
     },
     {
+     "player_id": "00-0038935",
+     "name": "Brenton Strange",
+     "team": "JAX",
+     "opp": "PIT",
+     "pos": "TE",
+     "chance": 0.2598,
+     "rz3": 1.0,
+     "tch3": 4.0,
+     "gp": 2,
+     "rzSeason": 0.66,
+     "pct": 0.8909,
+     "rank": 7,
+     "of": 55,
+     "result": null
+    },
+    {
      "player_id": "00-0039067",
      "name": "Rashee Rice",
      "team": "KC",
@@ -1315,25 +1331,9 @@
      "rank": 13,
      "of": 102,
      "result": null
-    },
-    {
-     "player_id": "00-0035689",
-     "name": "Dawson Knox",
-     "team": "BUF",
-     "opp": "GB",
-     "pos": "TE",
-     "chance": 0.1993,
-     "rz3": 1.0,
-     "tch3": 2.3,
-     "gp": 3,
-     "rzSeason": 0.71,
-     "pct": 0.8772,
-     "rank": 8,
-     "of": 57,
-     "result": null
     }
    ],
-   "updated_at": "2026-12-11T15:07-05:00"
+   "updated_at": "2026-12-11T19:07-05:00"
   }
  ]
 }
