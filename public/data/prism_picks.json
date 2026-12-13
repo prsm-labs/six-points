@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T16:52+00:00",
+ "generated_at": "2026-12-13T20:06+00:00",
  "season": 2026,
  "week": 14,
  "rule": {
@@ -2520,32 +2520,16 @@
    ],
    "nextGame": {
     "teams": [
-     "ATL",
-     "BAL",
-     "CAR",
-     "CHI",
-     "CIN",
-     "CLE",
-     "DEN",
-     "DET",
-     "HOU",
-     "IND",
-     "KC",
-     "MIA",
-     "NO",
-     "NYJ",
-     "PHI",
-     "TB",
-     "TEN",
-     "WAS"
+     "LAC",
+     "LV"
     ],
-    "kickoff": "2026-12-13T13:00:00-05:00",
-    "label": "TB @ BAL",
+    "kickoff": "2026-12-13T16:05:00-05:00",
+    "label": "LAC @ LV",
     "closest": {
-     "name": "Sione Vaki",
-     "team": "DET",
+     "name": "Keaton Mitchell",
+     "team": "LAC",
      "label": "25+ scrimmage yards",
-     "chance": 0.8851
+     "chance": 0.545
     }
    },
    "tiers": {
@@ -2754,7 +2738,7 @@
      }
     ]
    },
-   "updated_at": "2026-12-13T11:52-05:00"
+   "updated_at": "2026-12-13T15:06-05:00"
   }
  ]
 }

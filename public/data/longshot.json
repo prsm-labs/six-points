@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T16:52+00:00",
+ "generated_at": "2026-12-13T20:06+00:00",
  "season": 2026,
  "week": 14,
  "liveFromWeek": 10,
@@ -1217,7 +1217,7 @@
      "rzSeason": 1.42,
      "pct": 1.0,
      "rank": 1,
-     "of": 100,
+     "of": 99,
      "result": null
     },
     {
@@ -1285,6 +1285,22 @@
      "result": null
     },
     {
+     "player_id": "00-0035719",
+     "name": "Deebo Samuel Sr.",
+     "team": "SF",
+     "opp": "LA",
+     "pos": "WR",
+     "chance": 0.2525,
+     "rz3": 1.5,
+     "tch3": 9.5,
+     "gp": 2,
+     "rzSeason": 1.2,
+     "pct": 0.9192,
+     "rank": 9,
+     "of": 99,
+     "result": null
+    },
+    {
      "player_id": "00-0035229",
      "name": "T.J. Hockenson",
      "team": "MIN",
@@ -1298,22 +1314,6 @@
      "pct": 0.9123,
      "rank": 6,
      "of": 57,
-     "result": null
-    },
-    {
-     "player_id": "00-0041489",
-     "name": "Germie Bernard",
-     "team": "PIT",
-     "opp": "JAX",
-     "pos": "WR",
-     "chance": 0.1711,
-     "rz3": 1.33,
-     "tch3": 5.0,
-     "gp": 3,
-     "rzSeason": 0.89,
-     "pct": 0.89,
-     "rank": 12,
-     "of": 100,
      "result": null
     },
     {
@@ -1333,7 +1333,7 @@
      "result": null
     }
    ],
-   "updated_at": "2026-12-13T11:52-05:00"
+   "updated_at": "2026-12-13T15:06-05:00"
   }
  ]
 }

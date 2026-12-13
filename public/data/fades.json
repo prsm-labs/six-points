@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T16:52+00:00",
+ "generated_at": "2026-12-13T20:06+00:00",
  "season": 2026,
  "week": 14,
  "rule": {
@@ -4534,27 +4534,6 @@
      "trackN": 533
     },
     {
-     "player_id": "00-0040184",
-     "name": "KeAndre Lambert-Smith",
-     "team": "LAC",
-     "opp": "LV",
-     "pos": "WR",
-     "depth": "WR4",
-     "line": 35.3,
-     "est": 20.3,
-     "z": 3.34,
-     "games": [
-      32,
-      50,
-      24
-     ],
-     "why": [
-      "his usage (2.6 touches a game) projects below what he's averaged"
-     ],
-     "track": 0.811,
-     "trackN": 533
-    },
-    {
      "player_id": "00-0036020",
      "name": "Salvon Ahmed",
      "team": "CHI",
@@ -4618,6 +4597,32 @@
      ],
      "why": [
       "one big game (86) lifts his average -- 41 a game in the others"
+     ],
+     "track": 0.717,
+     "trackN": 675
+    },
+    {
+     "player_id": "00-0035719",
+     "name": "Deebo Samuel Sr.",
+     "team": "SF",
+     "opp": "LA",
+     "pos": "WR",
+     "depth": "WR2",
+     "line": 58.6,
+     "est": 40.6,
+     "z": 2.83,
+     "games": [
+      60,
+      35,
+      14,
+      70,
+      25,
+      109,
+      47,
+      109
+     ],
+     "why": [
+      "one big game (109) lifts his average -- 51 a game in the others"
      ],
      "track": 0.717,
      "trackN": 675
@@ -4719,6 +4724,27 @@
      ],
      "why": [
       "his usage (2.8 touches a game) projects below what he's averaged"
+     ],
+     "track": 0.717,
+     "trackN": 675
+    },
+    {
+     "player_id": "00-0040184",
+     "name": "KeAndre Lambert-Smith",
+     "team": "LAC",
+     "opp": "LV",
+     "pos": "WR",
+     "depth": "WR4",
+     "line": 35.3,
+     "est": 23.1,
+     "z": 2.55,
+     "games": [
+      32,
+      50,
+      24
+     ],
+     "why": [
+      "his usage (2.6 touches a game) projects below what he's averaged"
      ],
      "track": 0.717,
      "trackN": 675
@@ -4833,7 +4859,7 @@
      "trackN": 675
     }
    ],
-   "updated_at": "2026-12-13T11:52-05:00"
+   "updated_at": "2026-12-13T15:06-05:00"
   }
  ]
 }
