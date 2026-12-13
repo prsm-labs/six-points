@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T16:02+00:00",
+ "generated_at": "2026-12-13T16:52+00:00",
  "season": 2026,
  "week": 14,
  "liveFromWeek": 10,
@@ -1217,7 +1217,7 @@
      "rzSeason": 1.42,
      "pct": 1.0,
      "rank": 1,
-     "of": 102,
+     "of": 100,
      "result": null
     },
     {
@@ -1226,14 +1226,14 @@
      "team": "CLE",
      "opp": "ATL",
      "pos": "WR",
-     "chance": 0.2172,
+     "chance": 0.2176,
      "rz3": 2.0,
      "tch3": 5.0,
      "gp": 2,
      "rzSeason": 0.49,
-     "pct": 0.9804,
+     "pct": 0.98,
      "rank": 3,
-     "of": 102,
+     "of": 100,
      "result": null
     },
     {
@@ -1247,9 +1247,9 @@
      "tch3": 4.3,
      "gp": 3,
      "rzSeason": 0.55,
-     "pct": 0.9636,
+     "pct": 0.963,
      "rank": 3,
-     "of": 55,
+     "of": 54,
      "result": null
     },
     {
@@ -1258,14 +1258,14 @@
      "team": "MIA",
      "opp": "CHI",
      "pos": "WR",
-     "chance": 0.2312,
+     "chance": 0.244,
      "rz3": 1.67,
      "tch3": 8.3,
      "gp": 3,
      "rzSeason": 0.74,
-     "pct": 0.9314,
+     "pct": 0.93,
      "rank": 8,
-     "of": 102,
+     "of": 100,
      "result": null
     },
     {
@@ -1279,9 +1279,9 @@
      "tch3": 4.3,
      "gp": 3,
      "rzSeason": 0.8,
-     "pct": 0.9273,
+     "pct": 0.9259,
      "rank": 5,
-     "of": 55,
+     "of": 54,
      "result": null
     },
     {
@@ -1311,9 +1311,9 @@
      "tch3": 5.0,
      "gp": 3,
      "rzSeason": 0.89,
-     "pct": 0.8922,
+     "pct": 0.89,
      "rank": 12,
-     "of": 102,
+     "of": 100,
      "result": null
     },
     {
@@ -1327,13 +1327,13 @@
      "tch3": 4.0,
      "gp": 2,
      "rzSeason": 0.66,
-     "pct": 0.8909,
+     "pct": 0.8889,
      "rank": 7,
-     "of": 55,
+     "of": 54,
      "result": null
     }
    ],
-   "updated_at": "2026-12-13T11:02-05:00"
+   "updated_at": "2026-12-13T11:52-05:00"
   }
  ]
 }

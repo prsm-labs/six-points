@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T16:02+00:00",
+ "generated_at": "2026-12-13T16:52+00:00",
  "season": 2026,
  "week": 14,
  "liveFromWeek": 9,
@@ -4537,6 +4537,61 @@
    "replay": false,
    "picks": [
     {
+     "player_id": "00-0039364",
+     "name": "Sione Vaki",
+     "team": "DET",
+     "opp": "TEN",
+     "pos": "RB",
+     "chance": 0.3607,
+     "hits": 0,
+     "n": 8,
+     "own": 0.0,
+     "lift": 0.3607,
+     "est": 65.5,
+     "recent": [
+      [
+       "2026-10-25",
+       "GB",
+       0
+      ],
+      [
+       "2026-11-01",
+       "MIN",
+       0
+      ],
+      [
+       "2026-11-08",
+       "MIA",
+       0
+      ],
+      [
+       "2026-11-15",
+       "NE",
+       0
+      ],
+      [
+       "2026-11-22",
+       "TB",
+       0
+      ],
+      [
+       "2026-11-26",
+       "CHI",
+       0
+      ],
+      [
+       "2026-12-06",
+       "ATL",
+       0
+      ]
+     ],
+     "why": [
+      "+15.1 touches a game from teammates who are out",
+      "scored in 0 of his last 8 games"
+     ],
+     "result": null
+    },
+    {
      "player_id": "00-0040715",
      "name": "Cam Skattebo",
      "team": "NYG",
@@ -4598,11 +4653,11 @@
      "team": "HOU",
      "opp": "WAS",
      "pos": "RB",
-     "chance": 0.408,
+     "chance": 0.4074,
      "hits": 1,
      "n": 8,
      "own": 0.125,
-     "lift": 0.283,
+     "lift": 0.2824,
      "est": 84.7,
      "recent": [
       [
@@ -4698,8 +4753,62 @@
       ]
      ],
      "why": [
-      "+5.8 touches a game from teammates who are out",
+      "+5.9 touches a game from teammates who are out",
       "3.1 red-zone touches a game",
+      "scored in 0 of his last 8 games"
+     ],
+     "result": null
+    },
+    {
+     "player_id": "00-0038129",
+     "name": "Cade Otton",
+     "team": "TB",
+     "opp": "BAL",
+     "pos": "TE",
+     "chance": 0.2331,
+     "hits": 0,
+     "n": 8,
+     "own": 0.0,
+     "lift": 0.2331,
+     "est": 39.2,
+     "recent": [
+      [
+       "2026-10-08",
+       "DAL",
+       0
+      ],
+      [
+       "2026-10-18",
+       "PIT",
+       0
+      ],
+      [
+       "2026-10-25",
+       "CAR",
+       0
+      ],
+      [
+       "2026-11-08",
+       "CHI",
+       0
+      ],
+      [
+       "2026-11-22",
+       "DET",
+       0
+      ],
+      [
+       "2026-11-30",
+       "CAR",
+       0
+      ],
+      [
+       "2026-12-06",
+       "LAC",
+       0
+      ]
+     ],
+     "why": [
       "scored in 0 of his last 8 games"
      ],
      "result": null
@@ -4762,71 +4871,17 @@
      "result": null
     },
     {
-     "player_id": "00-0038129",
-     "name": "Cade Otton",
-     "team": "TB",
-     "opp": "BAL",
-     "pos": "TE",
-     "chance": 0.2209,
-     "hits": 0,
-     "n": 8,
-     "own": 0.0,
-     "lift": 0.2209,
-     "est": 37.6,
-     "recent": [
-      [
-       "2026-10-08",
-       "DAL",
-       0
-      ],
-      [
-       "2026-10-18",
-       "PIT",
-       0
-      ],
-      [
-       "2026-10-25",
-       "CAR",
-       0
-      ],
-      [
-       "2026-11-08",
-       "CHI",
-       0
-      ],
-      [
-       "2026-11-22",
-       "DET",
-       0
-      ],
-      [
-       "2026-11-30",
-       "CAR",
-       0
-      ],
-      [
-       "2026-12-06",
-       "LAC",
-       0
-      ]
-     ],
-     "why": [
-      "scored in 0 of his last 8 games"
-     ],
-     "result": null
-    },
-    {
      "player_id": "00-0038597",
      "name": "Chase Brown",
      "team": "CIN",
      "opp": "KC",
      "pos": "RB",
-     "chance": 0.3209,
+     "chance": 0.325,
      "hits": 1,
      "n": 8,
      "own": 0.125,
-     "lift": 0.1959,
-     "est": 65.9,
+     "lift": 0.2,
+     "est": 67.0,
      "recent": [
       [
        "2026-10-25",
@@ -4876,12 +4931,12 @@
      "team": "CLE",
      "opp": "ATL",
      "pos": "RB",
-     "chance": 0.3094,
+     "chance": 0.3097,
      "hits": 1,
      "n": 8,
      "own": 0.125,
-     "lift": 0.1844,
-     "est": 63.9,
+     "lift": 0.1847,
+     "est": 64.0,
      "recent": [
       [
        "2025",
@@ -4975,7 +5030,7 @@
       ]
      ],
      "why": [
-      "+1.7 touches a game from teammates who are out",
+      "+2.3 touches a game from teammates who are out",
       "scored in 1 of his last 8 games"
      ],
      "result": null
@@ -5033,63 +5088,9 @@
       "scored in 1 of his last 8 games"
      ],
      "result": null
-    },
-    {
-     "player_id": "00-0040128",
-     "name": "Tyler Warren",
-     "team": "IND",
-     "opp": "PHI",
-     "pos": "TE",
-     "chance": 0.2555,
-     "hits": 1,
-     "n": 8,
-     "own": 0.125,
-     "lift": 0.1305,
-     "est": 51.6,
-     "recent": [
-      [
-       "2026-10-04",
-       "WAS",
-       0
-      ],
-      [
-       "2026-10-11",
-       "PIT",
-       1
-      ],
-      [
-       "2026-11-01",
-       "JAX",
-       0
-      ],
-      [
-       "2026-11-08",
-       "DAL",
-       0
-      ],
-      [
-       "2026-11-15",
-       "MIA",
-       0
-      ],
-      [
-       "2026-11-19",
-       "HOU",
-       0
-      ],
-      [
-       "2026-11-29",
-       "NYG",
-       0
-      ]
-     ],
-     "why": [
-      "scored in 1 of his last 8 games"
-     ],
-     "result": null
     }
    ],
-   "updated_at": "2026-12-13T11:02-05:00"
+   "updated_at": "2026-12-13T11:52-05:00"
   }
  ]
 }

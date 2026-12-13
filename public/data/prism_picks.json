@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T16:02+00:00",
+ "generated_at": "2026-12-13T16:52+00:00",
  "season": 2026,
  "week": 14,
  "rule": {
@@ -2497,7 +2497,27 @@
   {
    "week": 14,
    "source": "live",
-   "picks": [],
+   "picks": [
+    {
+     "player_id": "00-0039364",
+     "name": "Sione Vaki",
+     "team": "DET",
+     "opp": "TEN",
+     "pos": "RB",
+     "line": 25,
+     "label": "25+ scrimmage yards",
+     "chance": 0.8851,
+     "est": 65.5,
+     "last": [
+      8,
+      3
+     ],
+     "depth": "RB2",
+     "game": "DET-TEN",
+     "track": 0.812,
+     "trackN": 50
+    }
+   ],
    "nextGame": {
     "teams": [
      "ATL",
@@ -2522,10 +2542,10 @@
     "kickoff": "2026-12-13T13:00:00-05:00",
     "label": "TB @ BAL",
     "closest": {
-     "name": "Devaughn Vele",
-     "team": "NO",
-     "label": "30+ scrimmage yards",
-     "chance": 0.5795
+     "name": "Sione Vaki",
+     "team": "DET",
+     "label": "25+ scrimmage yards",
+     "chance": 0.8851
     }
    },
    "tiers": {
@@ -2536,7 +2556,7 @@
       "team": "CLE",
       "opp": "ATL",
       "pos": "RB",
-      "est": 63.9,
+      "est": 64.0,
       "depth": "RB2",
       "game": "ATL-CLE",
       "stat": "YDS",
@@ -2611,14 +2631,14 @@
       "trackN": 75
      },
      {
-      "player_id": "00-0036963",
-      "name": "Amon-Ra St. Brown",
-      "team": "DET",
-      "opp": "TEN",
+      "player_id": "00-0037238",
+      "name": "Drake London",
+      "team": "ATL",
+      "opp": "CLE",
       "pos": "WR",
-      "est": 71.6,
+      "est": 80.2,
       "depth": "WR1",
-      "game": "DET-TEN",
+      "game": "ATL-CLE",
       "stat": "TD",
       "line": 1,
       "label": "Anytime TD",
@@ -2632,6 +2652,26 @@
      }
     ],
     "long": [
+     {
+      "player_id": "00-0038129",
+      "name": "Cade Otton",
+      "team": "TB",
+      "opp": "BAL",
+      "pos": "TE",
+      "est": 39.2,
+      "depth": "TE1",
+      "game": "BAL-TB",
+      "stat": "TD",
+      "line": 1,
+      "label": "Anytime TD",
+      "chance": 0.2383,
+      "last": [
+       8,
+       0
+      ],
+      "track": 0.282,
+      "trackN": 155
+     },
      {
       "player_id": "00-0034960",
       "name": "Jakobi Meyers",
@@ -2653,23 +2693,23 @@
       "trackN": 155
      },
      {
-      "player_id": "00-0038129",
-      "name": "Cade Otton",
-      "team": "TB",
-      "opp": "BAL",
-      "pos": "TE",
-      "est": 37.6,
-      "depth": "TE1",
-      "game": "BAL-TB",
-      "stat": "TD",
-      "line": 1,
-      "label": "Anytime TD",
-      "chance": 0.225,
+      "player_id": "00-0041523",
+      "name": "Caleb Douglas",
+      "team": "MIA",
+      "opp": "CHI",
+      "pos": "WR",
+      "est": 59.0,
+      "depth": "WR1",
+      "game": "CHI-MIA",
+      "stat": "YDS",
+      "line": 75,
+      "label": "75+ scrimmage yards",
+      "chance": 0.214,
       "last": [
        8,
        0
       ],
-      "track": 0.279,
+      "track": 0.277,
       "trackN": 155
      },
      {
@@ -2684,26 +2724,6 @@
       "stat": "YDS",
       "line": 70,
       "label": "70+ scrimmage yards",
-      "chance": 0.1834,
-      "last": [
-       8,
-       0
-      ],
-      "track": 0.19,
-      "trackN": 73
-     },
-     {
-      "player_id": "00-0041523",
-      "name": "Caleb Douglas",
-      "team": "MIA",
-      "opp": "CHI",
-      "pos": "WR",
-      "est": 55.4,
-      "depth": "WR1",
-      "game": "CHI-MIA",
-      "stat": "YDS",
-      "line": 75,
-      "label": "75+ scrimmage yards",
       "chance": 0.1834,
       "last": [
        8,
@@ -2734,7 +2754,7 @@
      }
     ]
    },
-   "updated_at": "2026-12-13T11:02-05:00"
+   "updated_at": "2026-12-13T11:52-05:00"
   }
  ]
 }
