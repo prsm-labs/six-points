@@ -13329,6 +13329,20 @@
         "injury": "Hamstring"
       },
       {
+        "team": "JAX",
+        "name": "Parker Washington",
+        "position": "WR",
+        "status": "Out",
+        "injury": "Shoulder"
+      },
+      {
+        "team": "JAX",
+        "name": "Bhayshul Tuten",
+        "position": "RB",
+        "status": "Questionable",
+        "injury": "Ankle"
+      },
+      {
         "team": "KC",
         "name": "L'Jarius Sneed",
         "position": "CB",
@@ -13540,13 +13554,6 @@
       },
       {
         "team": "NYG",
-        "name": "Tyrone Tracy Jr.",
-        "position": "RB",
-        "status": "Questionable",
-        "injury": "Hamstring"
-      },
-      {
-        "team": "NYG",
         "name": "Korie Black",
         "position": "CB",
         "status": "Questionable",
@@ -13635,6 +13642,34 @@
         "position": "LB",
         "status": "Out",
         "injury": "Concussion"
+      },
+      {
+        "team": "PIT",
+        "name": "Rico Dowdle",
+        "position": "RB",
+        "status": "Questionable",
+        "injury": "Concussion"
+      },
+      {
+        "team": "PIT",
+        "name": "Brandin Echols",
+        "position": "CB",
+        "status": "Out",
+        "injury": "Quadricep"
+      },
+      {
+        "team": "PIT",
+        "name": "Jack Sawyer",
+        "position": "LB",
+        "status": "Out",
+        "injury": "Knee"
+      },
+      {
+        "team": "PIT",
+        "name": "Donte Kent",
+        "position": "CB",
+        "status": "Out",
+        "injury": "Knee"
       },
       {
         "team": "SEA",

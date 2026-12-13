@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T16:02+00:00",
+ "generated_at": "2026-12-13T12:03+00:00",
  "season": 2026,
  "week": 14,
  "liveFromWeek": 10,
@@ -1205,6 +1205,22 @@
    "replay": false,
    "picks": [
     {
+     "player_id": "00-0034960",
+     "name": "Jakobi Meyers",
+     "team": "JAX",
+     "opp": "PIT",
+     "pos": "WR",
+     "chance": 0.2968,
+     "rz3": 3.0,
+     "tch3": 11.0,
+     "gp": 3,
+     "rzSeason": 1.42,
+     "pct": 1.0,
+     "rank": 1,
+     "of": 102,
+     "result": null
+    },
+    {
      "player_id": "00-0036407",
      "name": "Jerry Jeudy",
      "team": "CLE",
@@ -1315,25 +1331,9 @@
      "rank": 7,
      "of": 55,
      "result": null
-    },
-    {
-     "player_id": "00-0039067",
-     "name": "Rashee Rice",
-     "team": "KC",
-     "opp": "CIN",
-     "pos": "WR",
-     "chance": 0.2041,
-     "rz3": 1.33,
-     "tch3": 6.0,
-     "gp": 3,
-     "rzSeason": 1.64,
-     "pct": 0.8824,
-     "rank": 13,
-     "of": 102,
-     "result": null
     }
    ],
-   "updated_at": "2026-12-12T11:02-05:00"
+   "updated_at": "2026-12-13T07:03-05:00"
   }
  ]
 }

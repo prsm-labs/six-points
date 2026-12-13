@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T16:02+00:00",
+ "generated_at": "2026-12-13T12:03+00:00",
  "season": 2026,
  "week": 14,
  "rule": {
@@ -2069,8 +2069,8 @@
      "pos": "TE",
      "depth": "TE1",
      "line": 29.7,
-     "est": 51.0,
-     "z": 2.99,
+     "est": 51.6,
+     "z": 3.05,
      "games": [
       13,
       24,
@@ -2092,8 +2092,8 @@
       "role up: +12 yds (teammates out / snaps)",
       "30 a game lately vs 37 on the season"
      ],
-     "track": 0.666,
-     "trackN": 737
+     "track": 0.779,
+     "trackN": 381
     },
     {
      "player_id": "00-0040583",
@@ -2269,7 +2269,7 @@
      "trackN": 737
     }
    ],
-   "updated_at": "2026-12-12T11:02-05:00"
+   "updated_at": "2026-12-13T07:03-05:00"
   }
  ]
 }

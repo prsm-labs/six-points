@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T16:02+00:00",
+ "generated_at": "2026-12-13T12:03+00:00",
  "season": 2026,
  "week": 14,
  "liveFromWeek": 9,
@@ -4705,6 +4705,63 @@
      "result": null
     },
     {
+     "player_id": "00-0034960",
+     "name": "Jakobi Meyers",
+     "team": "JAX",
+     "opp": "PIT",
+     "pos": "WR",
+     "chance": 0.2299,
+     "hits": 0,
+     "n": 8,
+     "own": 0.0,
+     "lift": 0.2299,
+     "est": 60.0,
+     "recent": [
+      [
+       "2026-10-18",
+       "HOU",
+       0
+      ],
+      [
+       "2026-11-01",
+       "IND",
+       0
+      ],
+      [
+       "2026-11-05",
+       "BAL",
+       0
+      ],
+      [
+       "2026-11-15",
+       "TEN",
+       0
+      ],
+      [
+       "2026-11-22",
+       "NYG",
+       0
+      ],
+      [
+       "2026-11-29",
+       "TEN",
+       0
+      ],
+      [
+       "2026-12-06",
+       "CHI",
+       0
+      ]
+     ],
+     "why": [
+      "+3.2 touches a game from teammates who are out",
+      "1.4 red-zone touches a game",
+      "touches up: 8.9 lately vs 6.7",
+      "scored in 0 of his last 8 games"
+     ],
+     "result": null
+    },
+    {
      "player_id": "00-0038129",
      "name": "Cade Otton",
      "team": "TB",
@@ -4924,60 +4981,6 @@
      "result": null
     },
     {
-     "player_id": "00-0040128",
-     "name": "Tyler Warren",
-     "team": "IND",
-     "opp": "PHI",
-     "pos": "TE",
-     "chance": 0.2559,
-     "hits": 1,
-     "n": 8,
-     "own": 0.125,
-     "lift": 0.1309,
-     "est": 51.0,
-     "recent": [
-      [
-       "2026-10-04",
-       "WAS",
-       0
-      ],
-      [
-       "2026-10-11",
-       "PIT",
-       1
-      ],
-      [
-       "2026-11-01",
-       "JAX",
-       0
-      ],
-      [
-       "2026-11-08",
-       "DAL",
-       0
-      ],
-      [
-       "2026-11-15",
-       "MIA",
-       0
-      ],
-      [
-       "2026-11-19",
-       "HOU",
-       0
-      ],
-      [
-       "2026-11-29",
-       "NYG",
-       0
-      ]
-     ],
-     "why": [
-      "scored in 1 of his last 8 games"
-     ],
-     "result": null
-    },
-    {
      "player_id": "00-0041042",
      "name": "Malachi Fields",
      "team": "NYG",
@@ -5032,51 +5035,51 @@
      "result": null
     },
     {
-     "player_id": "00-0038935",
-     "name": "Brenton Strange",
-     "team": "JAX",
-     "opp": "PIT",
+     "player_id": "00-0040128",
+     "name": "Tyler Warren",
+     "team": "IND",
+     "opp": "PHI",
      "pos": "TE",
-     "chance": 0.2419,
+     "chance": 0.2555,
      "hits": 1,
      "n": 8,
      "own": 0.125,
-     "lift": 0.1169,
-     "est": 35.3,
+     "lift": 0.1305,
+     "est": 51.6,
      "recent": [
       [
-       "2026-10-11",
-       "PHI",
+       "2026-10-04",
+       "WAS",
        0
       ],
       [
-       "2026-10-18",
-       "HOU",
-       0
+       "2026-10-11",
+       "PIT",
+       1
       ],
       [
        "2026-11-01",
-       "IND",
+       "JAX",
        0
       ],
       [
-       "2026-11-05",
-       "BAL",
+       "2026-11-08",
+       "DAL",
        0
       ],
       [
        "2026-11-15",
-       "TEN",
-       1
+       "MIA",
+       0
       ],
       [
-       "2026-11-22",
-       "NYG",
+       "2026-11-19",
+       "HOU",
        0
       ],
       [
        "2026-11-29",
-       "TEN",
+       "NYG",
        0
       ]
      ],
@@ -5086,7 +5089,7 @@
      "result": null
     }
    ],
-   "updated_at": "2026-12-12T11:02-05:00"
+   "updated_at": "2026-12-13T07:03-05:00"
   }
  ]
 }

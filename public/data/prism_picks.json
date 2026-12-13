@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T16:02+00:00",
+ "generated_at": "2026-12-13T12:03+00:00",
  "season": 2026,
  "week": 14,
  "rule": {
@@ -2633,6 +2633,26 @@
     ],
     "long": [
      {
+      "player_id": "00-0034960",
+      "name": "Jakobi Meyers",
+      "team": "JAX",
+      "opp": "PIT",
+      "pos": "WR",
+      "est": 60.0,
+      "depth": "WR2",
+      "game": "JAX-PIT",
+      "stat": "TD",
+      "line": 1,
+      "label": "Anytime TD",
+      "chance": 0.2346,
+      "last": [
+       8,
+       0
+      ],
+      "track": 0.282,
+      "trackN": 155
+     },
+     {
       "player_id": "00-0038129",
       "name": "Cade Otton",
       "team": "TB",
@@ -2693,26 +2713,6 @@
       "trackN": 73
      },
      {
-      "player_id": "00-0035689",
-      "name": "Dawson Knox",
-      "team": "BUF",
-      "opp": "GB",
-      "pos": "TE",
-      "est": 17.4,
-      "depth": "TE2",
-      "game": "BUF-GB",
-      "stat": "TD",
-      "line": 1,
-      "label": "Anytime TD",
-      "chance": 0.1577,
-      "last": [
-       8,
-       0
-      ],
-      "track": 0.18,
-      "trackN": 73
-     },
-     {
       "player_id": "00-0038542",
       "name": "Bijan Robinson",
       "team": "ATL",
@@ -2734,7 +2734,7 @@
      }
     ]
    },
-   "updated_at": "2026-12-12T11:02-05:00"
+   "updated_at": "2026-12-13T07:03-05:00"
   }
  ]
 }
