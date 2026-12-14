@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T20:06+00:00",
+ "generated_at": "2026-12-14T00:06+00:00",
  "season": 2026,
  "week": 14,
  "rule": {
@@ -2520,16 +2520,16 @@
    ],
    "nextGame": {
     "teams": [
-     "LAC",
-     "LV"
+     "BUF",
+     "GB"
     ],
-    "kickoff": "2026-12-13T16:05:00-05:00",
-    "label": "LAC @ LV",
+    "kickoff": "2026-12-13T20:20:00-05:00",
+    "label": "BUF @ GB",
     "closest": {
-     "name": "Keaton Mitchell",
-     "team": "LAC",
+     "name": "Ty Johnson",
+     "team": "BUF",
      "label": "25+ scrimmage yards",
-     "chance": 0.545
+     "chance": 0.4888
     }
    },
    "tiers": {
@@ -2738,7 +2738,7 @@
      }
     ]
    },
-   "updated_at": "2026-12-13T15:06-05:00"
+   "updated_at": "2026-12-13T19:06-05:00"
   }
  ]
 }
