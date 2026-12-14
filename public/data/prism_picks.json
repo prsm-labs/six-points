@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T00:06+00:00",
+ "generated_at": "2026-12-14T12:01+00:00",
  "season": 2026,
  "week": 14,
  "rule": {
@@ -2520,16 +2520,16 @@
    ],
    "nextGame": {
     "teams": [
-     "BUF",
-     "GB"
+     "JAX",
+     "PIT"
     ],
-    "kickoff": "2026-12-13T20:20:00-05:00",
-    "label": "BUF @ GB",
+    "kickoff": "2026-12-14T20:15:00-05:00",
+    "label": "PIT @ JAX",
     "closest": {
-     "name": "Ty Johnson",
-     "team": "BUF",
-     "label": "25+ scrimmage yards",
-     "chance": 0.4888
+     "name": "Germie Bernard",
+     "team": "PIT",
+     "label": "35+ scrimmage yards",
+     "chance": 0.4498
     }
    },
    "tiers": {
@@ -2738,7 +2738,7 @@
      }
     ]
    },
-   "updated_at": "2026-12-13T19:06-05:00"
+   "updated_at": "2026-12-14T07:01-05:00"
   }
  ]
 }
