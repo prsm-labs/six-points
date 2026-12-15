@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T20:05+00:00",
+ "generated_at": "2026-12-15T00:06+00:00",
  "season": 2026,
  "week": 14,
  "rule": {
@@ -2662,18 +2662,18 @@
       "team": "JAX",
       "opp": "PIT",
       "pos": "WR",
-      "est": 60.0,
+      "est": 62.0,
       "depth": "WR2",
       "game": "JAX-PIT",
       "stat": "TD",
       "line": 1,
       "label": "Anytime TD",
-      "chance": 0.2346,
+      "chance": 0.2334,
       "last": [
        8,
        0
       ],
-      "track": 0.282,
+      "track": 0.281,
       "trackN": 155
      },
      {
@@ -2738,7 +2738,7 @@
      }
     ]
    },
-   "updated_at": "2026-12-14T15:05-05:00"
+   "updated_at": "2026-12-14T19:06-05:00"
   }
  ]
 }

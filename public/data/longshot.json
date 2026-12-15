@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T20:06+00:00",
+ "generated_at": "2026-12-15T00:06+00:00",
  "season": 2026,
  "week": 14,
  "liveFromWeek": 10,
@@ -1210,14 +1210,14 @@
      "team": "JAX",
      "opp": "PIT",
      "pos": "WR",
-     "chance": 0.2968,
+     "chance": 0.2954,
      "rz3": 3.0,
      "tch3": 11.0,
      "gp": 3,
      "rzSeason": 1.42,
      "pct": 1.0,
      "rank": 1,
-     "of": 101,
+     "of": 98,
      "result": null
     },
     {
@@ -1279,9 +1279,9 @@
      "tch3": 4.3,
      "gp": 3,
      "rzSeason": 0.8,
-     "pct": 0.9245,
+     "pct": 0.9231,
      "rank": 5,
-     "of": 53,
+     "of": 52,
      "result": null
     },
     {
@@ -1327,13 +1327,13 @@
      "tch3": 5.0,
      "gp": 3,
      "rzSeason": 0.89,
-     "pct": 0.8911,
+     "pct": 0.8878,
      "rank": 12,
-     "of": 101,
+     "of": 98,
      "result": null
     }
    ],
-   "updated_at": "2026-12-14T15:06-05:00"
+   "updated_at": "2026-12-14T19:06-05:00"
   }
  ]
 }

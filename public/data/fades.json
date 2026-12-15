@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T20:05+00:00",
+ "generated_at": "2026-12-15T00:06+00:00",
  "season": 2026,
  "week": 14,
  "rule": {
@@ -4476,6 +4476,34 @@
      "trackN": 533
     },
     {
+     "player_id": "00-0040719",
+     "name": "Bhayshul Tuten",
+     "team": "JAX",
+     "opp": "PIT",
+     "pos": "RB",
+     "depth": "RB1",
+     "line": 86.8,
+     "est": 56.3,
+     "z": 4.06,
+     "games": [
+      88,
+      62,
+      90,
+      91,
+      96,
+      87,
+      159,
+      29,
+      113,
+      53
+     ],
+     "why": [
+      "one big game (159) lifts his average -- 79 a game in the others"
+     ],
+     "track": 0.811,
+     "trackN": 533
+    },
+    {
      "player_id": "00-0038543",
      "name": "Jaxon Smith-Njigba",
      "team": "SEA",
@@ -4550,6 +4578,33 @@
      ],
      "why": [
       "one big game (67) lifts his average -- 29 a game in the others"
+     ],
+     "track": 0.811,
+     "trackN": 533
+    },
+    {
+     "player_id": "00-0036139",
+     "name": "Rico Dowdle",
+     "team": "PIT",
+     "opp": "JAX",
+     "pos": "RB",
+     "depth": "RB2",
+     "line": 43.4,
+     "est": 27.6,
+     "z": 3.02,
+     "games": [
+      21,
+      44,
+      49,
+      86,
+      56,
+      34,
+      34,
+      74,
+      -7
+     ],
+     "why": [
+      "one big game (86) lifts his average -- 38 a game in the others"
      ],
      "track": 0.811,
      "trackN": 533
@@ -4801,34 +4856,6 @@
      "trackN": 675
     },
     {
-     "player_id": "00-0036158",
-     "name": "J.K. Dobbins",
-     "team": "JAX",
-     "opp": "PIT",
-     "pos": "RB",
-     "depth": "RB2",
-     "line": 35.5,
-     "est": 24.5,
-     "z": 2.22,
-     "games": [
-      36,
-      36,
-      53,
-      52,
-      74,
-      46,
-      23,
-      13,
-      22,
-      0
-     ],
-     "why": [
-      "one big game (74) lifts his average -- 31 a game in the others"
-     ],
-     "track": 0.717,
-     "trackN": 675
-    },
-    {
      "player_id": "00-0040735",
      "name": "Luther Burden III",
      "team": "CHI",
@@ -4859,7 +4886,7 @@
      "trackN": 675
     }
    ],
-   "updated_at": "2026-12-14T15:05-05:00"
+   "updated_at": "2026-12-14T19:06-05:00"
   }
  ]
 }

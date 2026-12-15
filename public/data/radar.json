@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T20:06+00:00",
+ "generated_at": "2026-12-15T00:06+00:00",
  "season": 2026,
  "week": 14,
  "liveFromWeek": 9,
@@ -4819,12 +4819,12 @@
      "team": "JAX",
      "opp": "PIT",
      "pos": "WR",
-     "chance": 0.2299,
+     "chance": 0.2288,
      "hits": 0,
      "n": 8,
      "own": 0.0,
-     "lift": 0.2299,
-     "est": 60.0,
+     "lift": 0.2288,
+     "est": 62.0,
      "recent": [
       [
        "2026-10-18",
@@ -4863,7 +4863,6 @@
       ]
      ],
      "why": [
-      "+3.2 touches a game from teammates who are out",
       "1.4 red-zone touches a game",
       "touches up: 8.9 lately vs 6.7",
       "scored in 0 of his last 8 games"
@@ -5091,7 +5090,7 @@
      "result": null
     }
    ],
-   "updated_at": "2026-12-14T15:06-05:00"
+   "updated_at": "2026-12-14T19:06-05:00"
   }
  ]
 }
