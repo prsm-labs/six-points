@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-16T00:18+00:00",
+ "generated_at": "2026-12-16T12:03+00:00",
  "season": 2026,
- "week": 14,
+ "week": 15,
  "liveFromWeek": 9,
  "rule": {
   "stat": "TD",
@@ -89,16 +89,16 @@
  },
  "record": {
   "all": {
-   "n": 80,
-   "hits": 31,
-   "said": 0.3314,
-   "own": 0.1264
+   "n": 90,
+   "hits": 37,
+   "said": 0.3295,
+   "own": 0.1221
   },
   "live": {
-   "n": 50,
-   "hits": 14,
-   "said": 0.3203,
-   "own": 0.1279
+   "n": 60,
+   "hits": 20,
+   "said": 0.3193,
+   "own": 0.1211
   }
  },
  "weeks": [
@@ -4589,7 +4589,8 @@
       "+15.1 touches a game from teammates who are out",
       "scored in 0 of his last 8 games"
      ],
-     "result": null
+     "result": "miss",
+     "actual": 0
     },
     {
      "player_id": "00-0040583",
@@ -4645,7 +4646,8 @@
       "2.3 red-zone touches a game",
       "scored in 1 of his last 8 games"
      ],
-     "result": null
+     "result": "miss",
+     "actual": 0
     },
     {
      "player_id": "00-0040715",
@@ -4701,7 +4703,8 @@
       "2.8 red-zone touches a game",
       "scored in 2 of his last 8 games"
      ],
-     "result": null
+     "result": "miss",
+     "actual": 0
     },
     {
      "player_id": "00-0036973",
@@ -4757,7 +4760,8 @@
       "3.1 red-zone touches a game",
       "scored in 0 of his last 8 games"
      ],
-     "result": null
+     "result": "hit",
+     "actual": 1
     },
     {
      "player_id": "00-0038129",
@@ -4811,7 +4815,8 @@
      "why": [
       "scored in 0 of his last 8 games"
      ],
-     "result": null
+     "result": "hit",
+     "actual": 1
     },
     {
      "player_id": "00-0034960",
@@ -4867,7 +4872,8 @@
       "touches up: 8.9 lately vs 6.7",
       "scored in 0 of his last 8 games"
      ],
-     "result": null
+     "result": "hit",
+     "actual": 1
     },
     {
      "player_id": "00-0038597",
@@ -4922,7 +4928,8 @@
       "2.0 red-zone touches a game",
       "scored in 1 of his last 8 games"
      ],
-     "result": null
+     "result": "hit",
+     "actual": 1
     },
     {
      "player_id": "00-0040162",
@@ -4977,7 +4984,8 @@
       "+7.5 touches a game from teammates who are out",
       "scored in 1 of his last 8 games"
      ],
-     "result": null
+     "result": "miss",
+     "actual": 0
     },
     {
      "player_id": "00-0037239",
@@ -5032,7 +5040,8 @@
       "+2.3 touches a game from teammates who are out",
       "scored in 1 of his last 8 games"
      ],
-     "result": null
+     "result": "hit",
+     "actual": 1
     },
     {
      "player_id": "00-0039915",
@@ -5087,10 +5096,569 @@
       "+1.1 touches a game from teammates who are out",
       "scored in 1 of his last 8 games"
      ],
-     "result": null
+     "result": "hit",
+     "actual": 1
     }
    ],
    "updated_at": "2026-12-15T19:18-05:00"
+  },
+  {
+   "week": 15,
+   "replay": false,
+   "picks": [
+    {
+     "player_id": "00-0040583",
+     "name": "Woody Marks",
+     "team": "HOU",
+     "opp": "JAX",
+     "pos": "RB",
+     "chance": 0.3615,
+     "hits": 0,
+     "n": 8,
+     "own": 0.0,
+     "lift": 0.3615,
+     "est": 78.2,
+     "recent": [
+      [
+       "2026-10-18",
+       "JAX",
+       0
+      ],
+      [
+       "2026-10-25",
+       "NYG",
+       0
+      ],
+      [
+       "2026-11-08",
+       "LAC",
+       0
+      ],
+      [
+       "2026-11-15",
+       "CLE",
+       0
+      ],
+      [
+       "2026-11-29",
+       "BAL",
+       0
+      ],
+      [
+       "2026-12-06",
+       "PIT",
+       0
+      ],
+      [
+       "2026-12-13",
+       "WAS",
+       0
+      ]
+     ],
+     "why": [
+      "+7.6 touches a game from teammates who are out",
+      "2.7 red-zone touches a game",
+      "scored in 0 of his last 8 games"
+     ],
+     "result": null
+    },
+    {
+     "player_id": "00-0037228",
+     "name": "Jaylen Warren",
+     "team": "PIT",
+     "opp": "BAL",
+     "pos": "RB",
+     "chance": 0.3406,
+     "hits": 1,
+     "n": 8,
+     "own": 0.125,
+     "lift": 0.2156,
+     "est": 84.8,
+     "recent": [
+      [
+       "2026-10-25",
+       "NO",
+       0
+      ],
+      [
+       "2026-11-01",
+       "CLE",
+       1
+      ],
+      [
+       "2026-11-15",
+       "CIN",
+       0
+      ],
+      [
+       "2026-11-22",
+       "PHI",
+       0
+      ],
+      [
+       "2026-11-27",
+       "DEN",
+       0
+      ],
+      [
+       "2026-12-06",
+       "HOU",
+       0
+      ],
+      [
+       "2026-12-14",
+       "JAX",
+       0
+      ]
+     ],
+     "why": [
+      "1.6 red-zone touches a game",
+      "scored in 1 of his last 8 games"
+     ],
+     "result": null
+    },
+    {
+     "player_id": "00-0038129",
+     "name": "Cade Otton",
+     "team": "TB",
+     "opp": "NO",
+     "pos": "TE",
+     "chance": 0.3403,
+     "hits": 1,
+     "n": 8,
+     "own": 0.125,
+     "lift": 0.2153,
+     "est": 42.4,
+     "recent": [
+      [
+       "2026-10-18",
+       "PIT",
+       0
+      ],
+      [
+       "2026-10-25",
+       "CAR",
+       0
+      ],
+      [
+       "2026-11-08",
+       "CHI",
+       0
+      ],
+      [
+       "2026-11-22",
+       "DET",
+       0
+      ],
+      [
+       "2026-11-30",
+       "CAR",
+       0
+      ],
+      [
+       "2026-12-06",
+       "LAC",
+       0
+      ],
+      [
+       "2026-12-13",
+       "BAL",
+       1
+      ]
+     ],
+     "why": [
+      "scored in 1 of his last 8 games"
+     ],
+     "result": null
+    },
+    {
+     "player_id": "00-0036973",
+     "name": "Travis Etienne",
+     "team": "NO",
+     "opp": "TB",
+     "pos": "RB",
+     "chance": 0.3402,
+     "hits": 1,
+     "n": 8,
+     "own": 0.125,
+     "lift": 0.2152,
+     "est": 65.2,
+     "recent": [
+      [
+       "2026-09-20",
+       "BAL",
+       0
+      ],
+      [
+       "2026-09-27",
+       "LV",
+       0
+      ],
+      [
+       "2026-11-15",
+       "CAR",
+       0
+      ],
+      [
+       "2026-11-22",
+       "CHI",
+       0
+      ],
+      [
+       "2026-11-29",
+       "CIN",
+       0
+      ],
+      [
+       "2026-12-06",
+       "GB",
+       0
+      ],
+      [
+       "2026-12-13",
+       "CAR",
+       1
+      ]
+     ],
+     "why": [
+      "+6.4 touches a game from teammates who are out",
+      "3.0 red-zone touches a game",
+      "scored in 1 of his last 8 games"
+     ],
+     "result": null
+    },
+    {
+     "player_id": "00-0038597",
+     "name": "Chase Brown",
+     "team": "CIN",
+     "opp": "CAR",
+     "pos": "RB",
+     "chance": 0.4279,
+     "hits": 2,
+     "n": 8,
+     "own": 0.25,
+     "lift": 0.1779,
+     "est": 73.7,
+     "recent": [
+      [
+       "2026-11-01",
+       "TEN",
+       0
+      ],
+      [
+       "2026-11-08",
+       "ATL",
+       0
+      ],
+      [
+       "2026-11-15",
+       "PIT",
+       2
+      ],
+      [
+       "2026-11-23",
+       "WAS",
+       0
+      ],
+      [
+       "2026-11-29",
+       "NO",
+       0
+      ],
+      [
+       "2026-12-06",
+       "CLE",
+       0
+      ],
+      [
+       "2026-12-13",
+       "KC",
+       1
+      ]
+     ],
+     "why": [
+      "2.0 red-zone touches a game",
+      "scored in 2 of his last 8 games"
+     ],
+     "result": null
+    },
+    {
+     "player_id": "00-0039065",
+     "name": "Sam LaPorta",
+     "team": "DET",
+     "opp": "MIN",
+     "pos": "TE",
+     "chance": 0.2913,
+     "hits": 1,
+     "n": 8,
+     "own": 0.125,
+     "lift": 0.1663,
+     "est": 43.7,
+     "recent": [
+      [
+       "2026-11-01",
+       "MIN",
+       0
+      ],
+      [
+       "2026-11-08",
+       "MIA",
+       0
+      ],
+      [
+       "2026-11-15",
+       "NE",
+       0
+      ],
+      [
+       "2026-11-22",
+       "TB",
+       0
+      ],
+      [
+       "2026-11-26",
+       "CHI",
+       1
+      ],
+      [
+       "2026-12-06",
+       "ATL",
+       0
+      ],
+      [
+       "2026-12-13",
+       "TEN",
+       0
+      ]
+     ],
+     "why": [
+      "1.0 red-zone touches a game",
+      "scored in 1 of his last 8 games"
+     ],
+     "result": null
+    },
+    {
+     "player_id": "00-0039794",
+     "name": "Braelon Allen",
+     "team": "NYJ",
+     "opp": "ARI",
+     "pos": "RB",
+     "chance": 0.2778,
+     "hits": 1,
+     "n": 8,
+     "own": 0.125,
+     "lift": 0.1528,
+     "est": 74.6,
+     "recent": [
+      [
+       "2026-10-25",
+       "MIA",
+       0
+      ],
+      [
+       "2026-11-01",
+       "LV",
+       1
+      ],
+      [
+       "2026-11-08",
+       "KC",
+       0
+      ],
+      [
+       "2026-11-15",
+       "BUF",
+       0
+      ],
+      [
+       "2026-11-22",
+       "LAC",
+       0
+      ],
+      [
+       "2026-11-29",
+       "MIA",
+       0
+      ],
+      [
+       "2026-12-13",
+       "DEN",
+       0
+      ]
+     ],
+     "why": [
+      "2.3 red-zone touches a game",
+      "scored in 1 of his last 8 games"
+     ],
+     "result": null
+    },
+    {
+     "player_id": "00-0040715",
+     "name": "Cam Skattebo",
+     "team": "NYG",
+     "opp": "CLE",
+     "pos": "RB",
+     "chance": 0.3909,
+     "hits": 2,
+     "n": 8,
+     "own": 0.25,
+     "lift": 0.1409,
+     "est": 80.6,
+     "recent": [
+      [
+       "2026-10-04",
+       "ARI",
+       0
+      ],
+      [
+       "2026-10-11",
+       "WAS",
+       0
+      ],
+      [
+       "2026-10-25",
+       "HOU",
+       1
+      ],
+      [
+       "2026-11-12",
+       "WAS",
+       2
+      ],
+      [
+       "2026-11-22",
+       "JAX",
+       0
+      ],
+      [
+       "2026-11-29",
+       "IND",
+       0
+      ],
+      [
+       "2026-12-13",
+       "SEA",
+       0
+      ]
+     ],
+     "why": [
+      "+5.0 touches a game from teammates who are out",
+      "2.5 red-zone touches a game",
+      "scored in 2 of his last 8 games"
+     ],
+     "result": null
+    },
+    {
+     "player_id": "00-0040128",
+     "name": "Tyler Warren",
+     "team": "IND",
+     "opp": "TEN",
+     "pos": "TE",
+     "chance": 0.2656,
+     "hits": 1,
+     "n": 8,
+     "own": 0.125,
+     "lift": 0.1406,
+     "est": 48.6,
+     "recent": [
+      [
+       "2026-10-11",
+       "PIT",
+       1
+      ],
+      [
+       "2026-11-01",
+       "JAX",
+       0
+      ],
+      [
+       "2026-11-08",
+       "DAL",
+       0
+      ],
+      [
+       "2026-11-15",
+       "MIA",
+       0
+      ],
+      [
+       "2026-11-19",
+       "HOU",
+       0
+      ],
+      [
+       "2026-11-29",
+       "NYG",
+       0
+      ],
+      [
+       "2026-12-13",
+       "PHI",
+       0
+      ]
+     ],
+     "why": [
+      "+4.3 touches a game from teammates who are out",
+      "scored in 1 of his last 8 games"
+     ],
+     "result": null
+    },
+    {
+     "player_id": "00-0037740",
+     "name": "Garrett Wilson",
+     "team": "NYJ",
+     "opp": "ARI",
+     "pos": "WR",
+     "chance": 0.2625,
+     "hits": 1,
+     "n": 8,
+     "own": 0.125,
+     "lift": 0.1375,
+     "est": 60.8,
+     "recent": [
+      [
+       "2026-10-18",
+       "NE",
+       0
+      ],
+      [
+       "2026-10-25",
+       "MIA",
+       0
+      ],
+      [
+       "2026-11-01",
+       "LV",
+       0
+      ],
+      [
+       "2026-11-15",
+       "BUF",
+       0
+      ],
+      [
+       "2026-11-22",
+       "LAC",
+       0
+      ],
+      [
+       "2026-11-29",
+       "MIA",
+       0
+      ],
+      [
+       "2026-12-13",
+       "DEN",
+       0
+      ]
+     ],
+     "why": [
+      "scored in 1 of his last 8 games"
+     ],
+     "result": null
+    }
+   ],
+   "updated_at": "2026-12-16T07:03-05:00"
   }
  ]
 }

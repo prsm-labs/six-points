@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-16T00:18+00:00",
+ "generated_at": "2026-12-16T12:03+00:00",
  "season": 2026,
- "week": 14,
+ "week": 15,
  "rule": {
   "z": 2.0,
   "window": 3,
@@ -59,8 +59,8 @@
   "naive": "last 3 <= 75% of his season, no model -> 69% above"
  },
  "live": {
-  "n": 55,
-  "hits": 47,
+  "n": 65,
+  "hits": 54,
   "void": 0
  },
  "weeks": [
@@ -1995,7 +1995,9 @@
       "25 a game lately vs 27 on the season"
      ],
      "track": 0.779,
-     "trackN": 381
+     "trackN": 381,
+     "actual": 44,
+     "result": "hit"
     },
     {
      "player_id": "00-0040162",
@@ -2025,7 +2027,9 @@
       "33 a game lately vs 49 on the season"
      ],
      "track": 0.779,
-     "trackN": 381
+     "trackN": 381,
+     "actual": 101,
+     "result": "hit"
     },
     {
      "player_id": "00-0037840",
@@ -2060,7 +2064,9 @@
       "37 a game lately vs 80 on the season"
      ],
      "track": 0.779,
-     "trackN": 381
+     "trackN": 381,
+     "actual": 35,
+     "result": "miss"
     },
     {
      "player_id": "00-0037228",
@@ -2095,7 +2101,9 @@
       "54 a game lately vs 100 on the season"
      ],
      "track": 0.779,
-     "trackN": 381
+     "trackN": 381,
+     "actual": 64,
+     "result": "hit"
     },
     {
      "player_id": "00-0040128",
@@ -2129,7 +2137,9 @@
       "30 a game lately vs 37 on the season"
      ],
      "track": 0.779,
-     "trackN": 381
+     "trackN": 381,
+     "actual": 34,
+     "result": "hit"
     },
     {
      "player_id": "00-0040583",
@@ -2164,7 +2174,9 @@
       "57 a game lately vs 56 on the season"
      ],
      "track": 0.666,
-     "trackN": 737
+     "trackN": 737,
+     "actual": 55,
+     "result": "miss"
     },
     {
      "player_id": "00-0038597",
@@ -2199,7 +2211,9 @@
       "43 a game lately vs 68 on the season"
      ],
      "track": 0.666,
-     "trackN": 737
+     "trackN": 737,
+     "actual": 110,
+     "result": "hit"
     },
     {
      "player_id": "00-0038563",
@@ -2234,7 +2248,9 @@
       "28 a game lately vs 50 on the season"
      ],
      "track": 0.666,
-     "trackN": 737
+     "trackN": 737,
+     "actual": 87,
+     "result": "hit"
     },
     {
      "player_id": "00-0040735",
@@ -2269,7 +2285,9 @@
       "31 a game lately vs 64 on the season"
      ],
      "track": 0.666,
-     "trackN": 737
+     "trackN": 737,
+     "actual": 61,
+     "result": "hit"
     },
     {
      "player_id": "00-0040715",
@@ -2302,10 +2320,230 @@
       "78 a game lately vs 81 on the season"
      ],
      "track": 0.666,
-     "trackN": 737
+     "trackN": 737,
+     "actual": 52,
+     "result": "miss"
     }
    ],
    "updated_at": "2026-12-15T19:18-05:00"
+  },
+  {
+   "week": 15,
+   "source": "live",
+   "picks": [
+    {
+     "player_id": "00-0037840",
+     "name": "Kyren Williams",
+     "team": "LA",
+     "opp": "DAL",
+     "pos": "RB",
+     "depth": "RB2",
+     "line": 38.3,
+     "est": 68.5,
+     "z": 3.64,
+     "games": [
+      65,
+      97,
+      158,
+      147,
+      76,
+      67,
+      121,
+      59,
+      61,
+      32,
+      65,
+      15,
+      35
+     ],
+     "last": [
+      65,
+      15,
+      35
+     ],
+     "why": [
+      "38 a game lately vs 77 on the season"
+     ],
+     "track": 0.779,
+     "trackN": 386
+    },
+    {
+     "player_id": "00-0040715",
+     "name": "Cam Skattebo",
+     "team": "NYG",
+     "opp": "CLE",
+     "pos": "RB",
+     "depth": "RB1",
+     "line": 54.3,
+     "est": 80.6,
+     "z": 2.93,
+     "games": [
+      81,
+      55,
+      100,
+      66,
+      71,
+      121,
+      122,
+      48,
+      63,
+      52
+     ],
+     "last": [
+      48,
+      63,
+      52
+     ],
+     "why": [
+      "role up: +13 yds (teammates out / snaps)",
+      "54 a game lately vs 78 on the season"
+     ],
+     "track": 0.666,
+     "trackN": 742
+    },
+    {
+     "player_id": "00-0040583",
+     "name": "Woody Marks",
+     "team": "HOU",
+     "opp": "JAX",
+     "pos": "RB",
+     "depth": "RB1",
+     "line": 54.0,
+     "est": 78.2,
+     "z": 2.74,
+     "games": [
+      40,
+      35,
+      21,
+      22,
+      85,
+      81,
+      81,
+      74,
+      65,
+      48,
+      59,
+      55
+     ],
+     "last": [
+      48,
+      59,
+      55
+     ],
+     "why": [
+      "role up: +20 yds (teammates out / snaps)",
+      "54 a game lately vs 56 on the season"
+     ],
+     "track": 0.666,
+     "trackN": 742
+    },
+    {
+     "player_id": "00-0036139",
+     "name": "Rico Dowdle",
+     "team": "PIT",
+     "opp": "BAL",
+     "pos": "RB",
+     "depth": "RB2",
+     "line": 27.3,
+     "est": 42.7,
+     "z": 2.35,
+     "games": [
+      21,
+      44,
+      49,
+      86,
+      56,
+      34,
+      34,
+      74,
+      -7,
+      15
+     ],
+     "last": [
+      74,
+      -7,
+      15
+     ],
+     "why": [
+      "27 a game lately vs 41 on the season"
+     ],
+     "track": 0.666,
+     "trackN": 742
+    },
+    {
+     "player_id": "00-0039424",
+     "name": "Devaughn Vele",
+     "team": "NO",
+     "opp": "TB",
+     "pos": "WR",
+     "depth": "WR3",
+     "line": 29.3,
+     "est": 45.0,
+     "z": 2.34,
+     "games": [
+      69,
+      64,
+      39,
+      54,
+      26,
+      42,
+      54,
+      17,
+      14,
+      76,
+      27,
+      30,
+      31
+     ],
+     "last": [
+      27,
+      30,
+      31
+     ],
+     "why": [
+      "29 a game lately vs 42 on the season"
+     ],
+     "track": 0.666,
+     "trackN": 742
+    },
+    {
+     "player_id": "00-0037228",
+     "name": "Jaylen Warren",
+     "team": "PIT",
+     "opp": "BAL",
+     "pos": "RB",
+     "depth": "RB1",
+     "line": 65.7,
+     "est": 84.8,
+     "z": 2.08,
+     "games": [
+      73,
+      77,
+      176,
+      126,
+      188,
+      78,
+      137,
+      143,
+      41,
+      29,
+      46,
+      87,
+      64
+     ],
+     "last": [
+      46,
+      87,
+      64
+     ],
+     "why": [
+      "66 a game lately vs 97 on the season"
+     ],
+     "track": 0.666,
+     "trackN": 742
+    }
+   ],
+   "updated_at": "2026-12-16T07:03-05:00"
   }
  ]
 }

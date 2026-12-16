@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-16T00:18+00:00",
+ "generated_at": "2026-12-16T12:03+00:00",
  "season": 2026,
- "week": 14,
+ "week": 15,
  "rule": {
   "floor": 0.7,
   "last_max": 0.75,
@@ -148,8 +148,8 @@
     ]
    },
    "live": {
-    "n": 40,
-    "hits": 19,
+    "n": 45,
+    "hits": 23,
     "void": 0
    }
   },
@@ -224,18 +224,18 @@
     ]
    },
    "live": {
-    "n": 40,
-    "hits": 6,
+    "n": 45,
+    "hits": 8,
     "void": 0
    }
   }
  },
  "paused": null,
  "live": {
-  "n": 14,
-  "hits": 11,
+  "n": 15,
+  "hits": 12,
   "void": 0,
-  "weeks": 7
+  "weeks": 8
  },
  "weeks": [
   {
@@ -2515,7 +2515,9 @@
      "depth": "RB2",
      "game": "DET-TEN",
      "track": 0.812,
-     "trackN": 50
+     "trackN": 50,
+     "actual": 44,
+     "result": "hit"
     }
    ],
    "nextGame": {
@@ -2552,7 +2554,9 @@
        2
       ],
       "track": 0.465,
-      "trackN": 107
+      "trackN": 107,
+      "actual": 101,
+      "result": "hit"
      },
      {
       "player_id": "00-0036322",
@@ -2572,7 +2576,9 @@
        2
       ],
       "track": 0.455,
-      "trackN": 107
+      "trackN": 107,
+      "actual": 83,
+      "result": "hit"
      },
      {
       "player_id": "00-0033293",
@@ -2592,7 +2598,9 @@
        2
       ],
       "track": 0.455,
-      "trackN": 107
+      "trackN": 107,
+      "actual": 67,
+      "result": "hit"
      },
      {
       "player_id": "00-0040583",
@@ -2612,7 +2620,9 @@
        1
       ],
       "track": 0.39,
-      "trackN": 75
+      "trackN": 75,
+      "actual": 0,
+      "result": "miss"
      },
      {
       "player_id": "00-0037238",
@@ -2632,7 +2642,9 @@
        2
       ],
       "track": 0.385,
-      "trackN": 75
+      "trackN": 75,
+      "actual": 1,
+      "result": "hit"
      }
     ],
     "long": [
@@ -2654,7 +2666,9 @@
        0
       ],
       "track": 0.282,
-      "trackN": 155
+      "trackN": 155,
+      "actual": 1,
+      "result": "hit"
      },
      {
       "player_id": "00-0034960",
@@ -2674,7 +2688,9 @@
        0
       ],
       "track": 0.281,
-      "trackN": 155
+      "trackN": 155,
+      "actual": 1,
+      "result": "hit"
      },
      {
       "player_id": "00-0041523",
@@ -2694,7 +2710,9 @@
        0
       ],
       "track": 0.277,
-      "trackN": 155
+      "trackN": 155,
+      "actual": 34,
+      "result": "miss"
      },
      {
       "player_id": "00-0037525",
@@ -2714,7 +2732,9 @@
        0
       ],
       "track": 0.19,
-      "trackN": 73
+      "trackN": 73,
+      "actual": 40,
+      "result": "miss"
      },
      {
       "player_id": "00-0038542",
@@ -2734,11 +2754,239 @@
        0
       ],
       "track": 0.128,
-      "trackN": 46
+      "trackN": 46,
+      "actual": 1,
+      "result": "miss"
      }
     ]
    },
    "updated_at": "2026-12-15T19:18-05:00"
+  },
+  {
+   "week": 15,
+   "source": "live",
+   "picks": [],
+   "nextGame": {
+    "teams": [
+     "LAC",
+     "SF"
+    ],
+    "kickoff": "2026-12-17T20:15:00-05:00",
+    "label": "SF @ LAC",
+    "closest": {
+     "name": "Quentin Johnston",
+     "team": "LAC",
+     "label": "30+ scrimmage yards",
+     "chance": 0.508
+    }
+   },
+   "tiers": {
+    "mid": [
+     {
+      "player_id": "00-0033293",
+      "name": "Aaron Jones",
+      "team": "MIN",
+      "opp": "DET",
+      "pos": "RB",
+      "est": 64.0,
+      "depth": "RB2",
+      "game": "DET-MIN",
+      "stat": "YDS",
+      "line": 60,
+      "label": "60+ scrimmage yards",
+      "chance": 0.4258,
+      "last": [
+       8,
+       2
+      ],
+      "track": 0.471,
+      "trackN": 110
+     },
+     {
+      "player_id": "00-0039491",
+      "name": "Jalen Coker",
+      "team": "CAR",
+      "opp": "CIN",
+      "pos": "WR",
+      "est": 56.3,
+      "depth": "WR2",
+      "game": "CAR-CIN",
+      "stat": "YDS",
+      "line": 50,
+      "label": "50+ scrimmage yards",
+      "chance": 0.4258,
+      "last": [
+       8,
+       2
+      ],
+      "track": 0.471,
+      "trackN": 110
+     },
+     {
+      "player_id": "00-0032764",
+      "name": "Derrick Henry",
+      "team": "BAL",
+      "opp": "PIT",
+      "pos": "RB",
+      "est": 67.6,
+      "depth": "RB1",
+      "game": "BAL-PIT",
+      "stat": "YDS",
+      "line": 65,
+      "label": "65+ scrimmage yards",
+      "chance": 0.4115,
+      "last": [
+       8,
+       2
+      ],
+      "track": 0.467,
+      "trackN": 110
+     },
+     {
+      "player_id": "00-0038597",
+      "name": "Chase Brown",
+      "team": "CIN",
+      "opp": "CAR",
+      "pos": "RB",
+      "est": 73.7,
+      "depth": "RB1",
+      "game": "CAR-CIN",
+      "stat": "TD",
+      "line": 1,
+      "label": "Anytime TD",
+      "chance": 0.3779,
+      "last": [
+       8,
+       2
+      ],
+      "track": 0.398,
+      "trackN": 77
+     },
+     {
+      "player_id": "00-0040715",
+      "name": "Cam Skattebo",
+      "team": "NYG",
+      "opp": "CLE",
+      "pos": "RB",
+      "est": 80.6,
+      "depth": "RB1",
+      "game": "CLE-NYG",
+      "stat": "TD",
+      "line": 1,
+      "label": "Anytime TD",
+      "chance": 0.3676,
+      "last": [
+       8,
+       2
+      ],
+      "track": 0.394,
+      "trackN": 77
+     }
+    ],
+    "long": [
+     {
+      "player_id": "00-0040583",
+      "name": "Woody Marks",
+      "team": "HOU",
+      "opp": "JAX",
+      "pos": "RB",
+      "est": 78.2,
+      "depth": "RB1",
+      "game": "HOU-JAX",
+      "stat": "YDS",
+      "line": 90,
+      "label": "90+ scrimmage yards",
+      "chance": 0.2399,
+      "last": [
+       8,
+       0
+      ],
+      "track": 0.289,
+      "trackN": 158
+     },
+     {
+      "player_id": "00-0033110",
+      "name": "Tyler Higbee",
+      "team": "LA",
+      "opp": "DAL",
+      "pos": "TE",
+      "est": 40.1,
+      "depth": "TE1",
+      "game": "DAL-LA",
+      "stat": "YDS",
+      "line": 50,
+      "label": "50+ scrimmage yards",
+      "chance": 0.214,
+      "last": [
+       8,
+       0
+      ],
+      "track": 0.283,
+      "trackN": 158
+     },
+     {
+      "player_id": "00-0040590",
+      "name": "Konata Mumpfield",
+      "team": "LA",
+      "opp": "DAL",
+      "pos": "WR",
+      "est": 37.6,
+      "depth": "WR1",
+      "game": "DAL-LA",
+      "stat": "TD",
+      "line": 1,
+      "label": "Anytime TD",
+      "chance": 0.155,
+      "last": [
+       8,
+       0
+      ],
+      "track": 0.178,
+      "trackN": 74
+     },
+     {
+      "player_id": "00-0040584",
+      "name": "Gunnar Helm",
+      "team": "TEN",
+      "opp": "IND",
+      "pos": "TE",
+      "est": 34.3,
+      "depth": "TE1",
+      "game": "IND-TEN",
+      "stat": "TD",
+      "line": 1,
+      "label": "Anytime TD",
+      "chance": 0.1523,
+      "last": [
+       8,
+       0
+      ],
+      "track": 0.177,
+      "trackN": 74
+     },
+     {
+      "player_id": "00-0038542",
+      "name": "Bijan Robinson",
+      "team": "ATL",
+      "opp": "WAS",
+      "pos": "RB",
+      "est": 102.4,
+      "depth": "RB1",
+      "game": "ATL-WAS",
+      "stat": "TD2",
+      "line": 2,
+      "label": "2+ TDs",
+      "chance": 0.112,
+      "last": [
+       8,
+       0
+      ],
+      "track": 0.118,
+      "trackN": 47
+     }
+    ]
+   },
+   "updated_at": "2026-12-16T07:03-05:00"
   }
  ]
 }
