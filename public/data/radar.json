@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T16:02+00:00",
+ "generated_at": "2026-12-17T12:03+00:00",
  "season": 2026,
  "week": 15,
  "liveFromWeek": 9,
@@ -5163,6 +5163,60 @@
      "result": null
     },
     {
+     "player_id": "00-0033921",
+     "name": "Chris Godwin Jr.",
+     "team": "TB",
+     "opp": "NO",
+     "pos": "WR",
+     "chance": 0.2162,
+     "hits": 0,
+     "n": 8,
+     "own": 0.0,
+     "lift": 0.2162,
+     "est": 41.4,
+     "recent": [
+      [
+       "2026-10-18",
+       "PIT",
+       0
+      ],
+      [
+       "2026-10-25",
+       "CAR",
+       0
+      ],
+      [
+       "2026-11-01",
+       "ATL",
+       0
+      ],
+      [
+       "2026-11-08",
+       "CHI",
+       0
+      ],
+      [
+       "2026-11-22",
+       "DET",
+       0
+      ],
+      [
+       "2026-11-30",
+       "CAR",
+       0
+      ],
+      [
+       "2026-12-06",
+       "LAC",
+       0
+      ]
+     ],
+     "why": [
+      "scored in 0 of his last 8 games"
+     ],
+     "result": null
+    },
+    {
      "player_id": "00-0037228",
      "name": "Jaylen Warren",
      "team": "PIT",
@@ -5212,6 +5266,7 @@
       ]
      ],
      "why": [
+      "+1.4 touches a game from teammates who are out",
       "1.6 red-zone touches a game",
       "scored in 1 of his last 8 games"
      ],
@@ -5602,63 +5657,9 @@
       "scored in 1 of his last 8 games"
      ],
      "result": null
-    },
-    {
-     "player_id": "00-0037740",
-     "name": "Garrett Wilson",
-     "team": "NYJ",
-     "opp": "ARI",
-     "pos": "WR",
-     "chance": 0.2625,
-     "hits": 1,
-     "n": 8,
-     "own": 0.125,
-     "lift": 0.1375,
-     "est": 60.8,
-     "recent": [
-      [
-       "2026-10-18",
-       "NE",
-       0
-      ],
-      [
-       "2026-10-25",
-       "MIA",
-       0
-      ],
-      [
-       "2026-11-01",
-       "LV",
-       0
-      ],
-      [
-       "2026-11-15",
-       "BUF",
-       0
-      ],
-      [
-       "2026-11-22",
-       "LAC",
-       0
-      ],
-      [
-       "2026-11-29",
-       "MIA",
-       0
-      ],
-      [
-       "2026-12-13",
-       "DEN",
-       0
-      ]
-     ],
-     "why": [
-      "scored in 1 of his last 8 games"
-     ],
-     "result": null
     }
    ],
-   "updated_at": "2026-12-16T11:02-05:00"
+   "updated_at": "2026-12-17T07:03-05:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T16:02+00:00",
+ "generated_at": "2026-12-17T12:03+00:00",
  "season": 2026,
  "week": 15,
  "liveFromWeek": 10,
@@ -1380,22 +1380,6 @@
      "result": null
     },
     {
-     "player_id": "00-0035229",
-     "name": "T.J. Hockenson",
-     "team": "MIN",
-     "opp": "DET",
-     "pos": "TE",
-     "chance": 0.2372,
-     "rz3": 1.33,
-     "tch3": 6.0,
-     "gp": 3,
-     "rzSeason": 1.06,
-     "pct": 0.9355,
-     "rank": 5,
-     "of": 62,
-     "result": null
-    },
-    {
      "player_id": "00-0036894",
      "name": "Pat Freiermuth",
      "team": "PIT",
@@ -1460,6 +1444,22 @@
      "result": null
     },
     {
+     "player_id": "00-0033921",
+     "name": "Chris Godwin Jr.",
+     "team": "TB",
+     "opp": "NO",
+     "pos": "WR",
+     "chance": 0.2797,
+     "rz3": 1.0,
+     "tch3": 6.5,
+     "gp": 2,
+     "rzSeason": 0.62,
+     "pct": 0.8793,
+     "rank": 15,
+     "of": 116,
+     "result": null
+    },
+    {
      "player_id": "00-0037005",
      "name": "Tommy Tremble",
      "team": "CAR",
@@ -1476,7 +1476,7 @@
      "result": null
     }
    ],
-   "updated_at": "2026-12-16T11:02-05:00"
+   "updated_at": "2026-12-17T07:03-05:00"
   }
  ]
 }

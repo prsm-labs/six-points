@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T16:02+00:00",
+ "generated_at": "2026-12-17T12:03+00:00",
  "season": 2026,
  "week": 15,
  "rule": {
@@ -2905,44 +2905,24 @@
       "trackN": 158
      },
      {
-      "player_id": "00-0033110",
-      "name": "Tyler Higbee",
-      "team": "LA",
-      "opp": "DAL",
-      "pos": "TE",
-      "est": 40.1,
-      "depth": "TE1",
-      "game": "DAL-LA",
+      "player_id": "00-0033921",
+      "name": "Chris Godwin Jr.",
+      "team": "TB",
+      "opp": "NO",
+      "pos": "WR",
+      "est": 41.4,
+      "depth": "WR2",
+      "game": "NO-TB",
       "stat": "YDS",
       "line": 50,
       "label": "50+ scrimmage yards",
-      "chance": 0.214,
+      "chance": 0.2399,
       "last": [
        8,
        0
       ],
-      "track": 0.283,
+      "track": 0.289,
       "trackN": 158
-     },
-     {
-      "player_id": "00-0040590",
-      "name": "Konata Mumpfield",
-      "team": "LA",
-      "opp": "DAL",
-      "pos": "WR",
-      "est": 37.6,
-      "depth": "WR1",
-      "game": "DAL-LA",
-      "stat": "TD",
-      "line": 1,
-      "label": "Anytime TD",
-      "chance": 0.155,
-      "last": [
-       8,
-       0
-      ],
-      "track": 0.178,
-      "trackN": 74
      },
      {
       "player_id": "00-0040584",
@@ -2963,6 +2943,26 @@
       ],
       "track": 0.177,
       "trackN": 74
+     },
+     {
+      "player_id": "00-0037809",
+      "name": "Chig Okonkwo",
+      "team": "WAS",
+      "opp": "ATL",
+      "pos": "TE",
+      "est": 40.9,
+      "depth": "TE1",
+      "game": "ATL-WAS",
+      "stat": "TD",
+      "line": 1,
+      "label": "Anytime TD",
+      "chance": 0.1454,
+      "last": [
+       8,
+       0
+      ],
+      "track": 0.136,
+      "trackN": 47
      },
      {
       "player_id": "00-0038542",
@@ -2986,7 +2986,7 @@
      }
     ]
    },
-   "updated_at": "2026-12-16T11:02-05:00"
+   "updated_at": "2026-12-17T07:03-05:00"
   }
  ]
 }

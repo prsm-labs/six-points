@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T16:02+00:00",
+ "generated_at": "2026-12-17T12:03+00:00",
  "season": 2026,
  "week": 15,
  "rule": {
@@ -2332,42 +2332,6 @@
    "source": "live",
    "picks": [
     {
-     "player_id": "00-0037840",
-     "name": "Kyren Williams",
-     "team": "LA",
-     "opp": "DAL",
-     "pos": "RB",
-     "depth": "RB2",
-     "line": 38.3,
-     "est": 68.5,
-     "z": 3.64,
-     "games": [
-      65,
-      97,
-      158,
-      147,
-      76,
-      67,
-      121,
-      59,
-      61,
-      32,
-      65,
-      15,
-      35
-     ],
-     "last": [
-      65,
-      15,
-      35
-     ],
-     "why": [
-      "38 a game lately vs 77 on the season"
-     ],
-     "track": 0.779,
-     "trackN": 386
-    },
-    {
      "player_id": "00-0040715",
      "name": "Cam Skattebo",
      "team": "NYG",
@@ -2543,7 +2507,7 @@
      "trackN": 742
     }
    ],
-   "updated_at": "2026-12-16T11:02-05:00"
+   "updated_at": "2026-12-17T07:03-05:00"
   }
  ]
 }
