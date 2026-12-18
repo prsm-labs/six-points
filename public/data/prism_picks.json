@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T00:07+00:00",
+ "generated_at": "2026-12-18T12:03+00:00",
  "season": 2026,
  "week": 15,
  "rule": {
@@ -2768,16 +2768,16 @@
    "picks": [],
    "nextGame": {
     "teams": [
-     "LAC",
-     "SF"
+     "PHI",
+     "SEA"
     ],
-    "kickoff": "2026-12-17T20:15:00-05:00",
-    "label": "SF @ LAC",
+    "kickoff": "2026-12-19T17:00:00-05:00",
+    "label": "SEA @ PHI",
     "closest": {
-     "name": "Quentin Johnston",
-     "team": "LAC",
-     "label": "30+ scrimmage yards",
-     "chance": 0.508
+     "name": "AJ Barner",
+     "team": "SEA",
+     "label": "25+ scrimmage yards",
+     "chance": 0.5389
     }
    },
    "tiers": {
@@ -2986,7 +2986,7 @@
      }
     ]
    },
-   "updated_at": "2026-12-17T19:07-05:00"
+   "updated_at": "2026-12-18T07:03-05:00"
   }
  ]
 }

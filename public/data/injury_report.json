@@ -13835,6 +13835,69 @@
     ],
     "15": [
       {
+        "team": "BUF",
+        "name": "Greg Rousseau",
+        "position": "LB",
+        "status": "Questionable",
+        "injury": "Knee"
+      },
+      {
+        "team": "BUF",
+        "name": "Keleki Latu",
+        "position": "TE",
+        "status": "Out",
+        "injury": "Thumb"
+      },
+      {
+        "team": "CHI",
+        "name": "Cam Lewis",
+        "position": "S",
+        "status": "Out",
+        "injury": "Ankle"
+      },
+      {
+        "team": "CHI",
+        "name": "Coby Bryant",
+        "position": "S",
+        "status": "Questionable",
+        "injury": "Knee"
+      },
+      {
+        "team": "CHI",
+        "name": "Clark Phillips III",
+        "position": "CB",
+        "status": "Out",
+        "injury": "Knee"
+      },
+      {
+        "team": "CHI",
+        "name": "Austin Booker",
+        "position": "DE",
+        "status": "Questionable",
+        "injury": "Oblique"
+      },
+      {
+        "team": "CHI",
+        "name": "Colston Loveland",
+        "position": "TE",
+        "status": "Out",
+        "injury": "Knee"
+      },
+      {
+        "team": "CHI",
+        "name": "Ozzy Trapilo",
+        "position": "T",
+        "status": "Out",
+        "injury": "Foot"
+      },
+      {
+        "team": "CHI",
+        "name": "Hayden Large",
+        "position": "TE",
+        "status": "Questionable",
+        "injury": "Abdomen"
+      },
+      {
         "team": "LAC",
         "name": "Derwin James",
         "position": "S",
@@ -13868,6 +13931,90 @@
         "position": "T",
         "status": "Questionable",
         "injury": "Shoulder"
+      },
+      {
+        "team": "PHI",
+        "name": "Jonathan Jones",
+        "position": "CB",
+        "status": "Questionable",
+        "injury": "Ankle"
+      },
+      {
+        "team": "PHI",
+        "name": "Dallas Goedert",
+        "position": "TE",
+        "status": "Out",
+        "injury": "Shoulder"
+      },
+      {
+        "team": "PHI",
+        "name": "Riq Woolen",
+        "position": "CB",
+        "status": "Out",
+        "injury": "Quadricep"
+      },
+      {
+        "team": "PHI",
+        "name": "Kelee Ringo",
+        "position": "CB",
+        "status": "Out",
+        "injury": "Hamstring"
+      },
+      {
+        "team": "PHI",
+        "name": "Darius Cooper",
+        "position": "WR",
+        "status": "Out",
+        "injury": "Knee"
+      },
+      {
+        "team": "PHI",
+        "name": "Mac McWilliams",
+        "position": "CB",
+        "status": "Questionable",
+        "injury": "Ankle"
+      },
+      {
+        "team": "PHI",
+        "name": "Drew Kendall",
+        "position": "C",
+        "status": "Questionable",
+        "injury": "Knee"
+      },
+      {
+        "team": "SEA",
+        "name": "DeMarcus Lawrence",
+        "position": "LB",
+        "status": "Out",
+        "injury": "Shoulder"
+      },
+      {
+        "team": "SEA",
+        "name": "Jarran Reed",
+        "position": "DT",
+        "status": "Questionable",
+        "injury": "Toe"
+      },
+      {
+        "team": "SEA",
+        "name": "Ty Okada",
+        "position": "S",
+        "status": "Out",
+        "injury": "Knee"
+      },
+      {
+        "team": "SEA",
+        "name": "Zach Charbonnet",
+        "position": "RB",
+        "status": "Questionable",
+        "injury": "Knee"
+      },
+      {
+        "team": "SEA",
+        "name": "Nehemiah Pritchett",
+        "position": "CB",
+        "status": "Out",
+        "injury": "Hamstring"
       },
       {
         "team": "SF",
