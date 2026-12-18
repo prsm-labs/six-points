@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T20:07+00:00",
+ "generated_at": "2026-12-18T00:07+00:00",
  "season": 2026,
  "week": 15,
  "liveFromWeek": 10,
@@ -1348,6 +1348,22 @@
    "replay": false,
    "picks": [
     {
+     "player_id": "00-0035719",
+     "name": "Deebo Samuel Sr.",
+     "team": "SF",
+     "opp": "LAC",
+     "pos": "WR",
+     "chance": 0.2191,
+     "rz3": 2.5,
+     "tch3": 11.0,
+     "gp": 2,
+     "rzSeason": 1.26,
+     "pct": 0.9825,
+     "rank": 3,
+     "of": 114,
+     "result": null
+    },
+    {
      "player_id": "00-0036407",
      "name": "Jerry Jeudy",
      "team": "CLE",
@@ -1358,9 +1374,9 @@
      "tch3": 4.7,
      "gp": 3,
      "rzSeason": 0.51,
-     "pct": 0.9483,
+     "pct": 0.9474,
      "rank": 7,
-     "of": 116,
+     "of": 114,
      "result": null
     },
     {
@@ -1374,9 +1390,25 @@
      "tch3": 7.0,
      "gp": 3,
      "rzSeason": 0.85,
-     "pct": 0.9397,
+     "pct": 0.9386,
      "rank": 8,
-     "of": 116,
+     "of": 114,
+     "result": null
+    },
+    {
+     "player_id": "00-0031408",
+     "name": "Mike Evans",
+     "team": "SF",
+     "opp": "LAC",
+     "pos": "WR",
+     "chance": 0.1613,
+     "rz3": 1.33,
+     "tch3": 5.7,
+     "gp": 3,
+     "rzSeason": 1.42,
+     "pct": 0.9298,
+     "rank": 9,
+     "of": 114,
      "result": null
     },
     {
@@ -1406,9 +1438,9 @@
      "tch3": 6.3,
      "gp": 3,
      "rzSeason": 0.97,
-     "pct": 0.9138,
+     "pct": 0.9123,
      "rank": 11,
-     "of": 116,
+     "of": 114,
      "result": null
     },
     {
@@ -1422,9 +1454,9 @@
      "tch3": 8.0,
      "gp": 3,
      "rzSeason": 1.21,
-     "pct": 0.9052,
+     "pct": 0.9035,
      "rank": 12,
-     "of": 116,
+     "of": 114,
      "result": null
     },
     {
@@ -1442,41 +1474,9 @@
      "rank": 8,
      "of": 62,
      "result": null
-    },
-    {
-     "player_id": "00-0033921",
-     "name": "Chris Godwin Jr.",
-     "team": "TB",
-     "opp": "NO",
-     "pos": "WR",
-     "chance": 0.2797,
-     "rz3": 1.0,
-     "tch3": 6.5,
-     "gp": 2,
-     "rzSeason": 0.62,
-     "pct": 0.8793,
-     "rank": 15,
-     "of": 116,
-     "result": null
-    },
-    {
-     "player_id": "00-0037005",
-     "name": "Tommy Tremble",
-     "team": "CAR",
-     "opp": "CIN",
-     "pos": "TE",
-     "chance": 0.2561,
-     "rz3": 1.0,
-     "tch3": 4.7,
-     "gp": 3,
-     "rzSeason": 0.65,
-     "pct": 0.8548,
-     "rank": 10,
-     "of": 62,
-     "result": null
     }
    ],
-   "updated_at": "2026-12-17T15:07-05:00"
+   "updated_at": "2026-12-17T19:07-05:00"
   }
  ]
 }

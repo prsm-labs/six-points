@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T20:07+00:00",
+ "generated_at": "2026-12-18T00:07+00:00",
  "season": 2026,
  "week": 15,
  "rule": {
@@ -4931,6 +4931,34 @@
    "source": "live",
    "fades": [
     {
+     "player_id": "00-0031408",
+     "name": "Mike Evans",
+     "team": "SF",
+     "opp": "LAC",
+     "pos": "WR",
+     "depth": "WR1",
+     "line": 64.0,
+     "est": 36.6,
+     "z": 4.53,
+     "games": [
+      49,
+      54,
+      34,
+      76,
+      113,
+      94,
+      109,
+      39,
+      54,
+      18
+     ],
+     "why": [
+      "one big game (113) lifts his average -- 59 a game in the others"
+     ],
+     "track": 0.812,
+     "trackN": 541
+    },
+    {
      "player_id": "00-0040782",
      "name": "Isaiah Bond",
      "team": "CLE",
@@ -5272,6 +5300,33 @@
      "trackN": 683
     },
     {
+     "player_id": "00-0035719",
+     "name": "Deebo Samuel Sr.",
+     "team": "SF",
+     "opp": "LAC",
+     "pos": "WR",
+     "depth": "WR2",
+     "line": 61.2,
+     "est": 45.4,
+     "z": 2.35,
+     "games": [
+      60,
+      35,
+      14,
+      70,
+      25,
+      109,
+      47,
+      109,
+      82
+     ],
+     "why": [
+      "one big game (109) lifts his average -- 55 a game in the others"
+     ],
+     "track": 0.718,
+     "trackN": 683
+    },
+    {
      "player_id": "00-0039021",
      "name": "Roschon Johnson",
      "team": "CHI",
@@ -5373,7 +5428,7 @@
      "trackN": 683
     }
    ],
-   "updated_at": "2026-12-17T15:07-05:00"
+   "updated_at": "2026-12-17T19:07-05:00"
   }
  ]
 }

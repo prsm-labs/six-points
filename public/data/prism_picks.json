@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T20:07+00:00",
+ "generated_at": "2026-12-18T00:07+00:00",
  "season": 2026,
  "week": 15,
  "rule": {
@@ -2925,6 +2925,26 @@
       "trackN": 158
      },
      {
+      "player_id": "00-0040590",
+      "name": "Konata Mumpfield",
+      "team": "LA",
+      "opp": "DAL",
+      "pos": "WR",
+      "est": 37.6,
+      "depth": "WR1",
+      "game": "DAL-LA",
+      "stat": "TD",
+      "line": 1,
+      "label": "Anytime TD",
+      "chance": 0.155,
+      "last": [
+       8,
+       0
+      ],
+      "track": 0.178,
+      "trackN": 74
+     },
+     {
       "player_id": "00-0040584",
       "name": "Gunnar Helm",
       "team": "TEN",
@@ -2943,26 +2963,6 @@
       ],
       "track": 0.177,
       "trackN": 74
-     },
-     {
-      "player_id": "00-0037809",
-      "name": "Chig Okonkwo",
-      "team": "WAS",
-      "opp": "ATL",
-      "pos": "TE",
-      "est": 40.9,
-      "depth": "TE1",
-      "game": "ATL-WAS",
-      "stat": "TD",
-      "line": 1,
-      "label": "Anytime TD",
-      "chance": 0.1454,
-      "last": [
-       8,
-       0
-      ],
-      "track": 0.136,
-      "trackN": 47
      },
      {
       "player_id": "00-0038542",
@@ -2986,7 +2986,7 @@
      }
     ]
    },
-   "updated_at": "2026-12-17T15:07-05:00"
+   "updated_at": "2026-12-17T19:07-05:00"
   }
  ]
 }
