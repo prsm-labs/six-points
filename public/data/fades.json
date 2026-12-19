@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T12:03+00:00",
+ "generated_at": "2026-12-19T23:25+00:00",
  "season": 2026,
  "week": 15,
  "rule": {
@@ -5108,29 +5108,6 @@
      "trackN": 541
     },
     {
-     "player_id": "00-0039816",
-     "name": "Anthony Gould",
-     "team": "IND",
-     "opp": "TEN",
-     "pos": "WR",
-     "depth": "WR2",
-     "line": 35.4,
-     "est": 21.0,
-     "z": 3.14,
-     "games": [
-      16,
-      28,
-      48,
-      61,
-      24
-     ],
-     "why": [
-      "one big game (61) lifts his average -- 29 a game in the others"
-     ],
-     "track": 0.812,
-     "trackN": 541
-    },
-    {
      "player_id": "00-0040184",
      "name": "KeAndre Lambert-Smith",
      "team": "LAC",
@@ -5148,6 +5125,29 @@
      ],
      "why": [
       "one big game (50) lifts his average -- 19 a game in the others"
+     ],
+     "track": 0.812,
+     "trackN": 541
+    },
+    {
+     "player_id": "00-0039816",
+     "name": "Anthony Gould",
+     "team": "IND",
+     "opp": "TEN",
+     "pos": "WR",
+     "depth": "WR2",
+     "line": 35.4,
+     "est": 21.5,
+     "z": 3.0,
+     "games": [
+      16,
+      28,
+      48,
+      61,
+      24
+     ],
+     "why": [
+      "one big game (61) lifts his average -- 29 a game in the others"
      ],
      "track": 0.812,
      "trackN": 541
@@ -5400,35 +5400,9 @@
      ],
      "track": 0.718,
      "trackN": 683
-    },
-    {
-     "player_id": "00-0040887",
-     "name": "Josh Cuevas",
-     "team": "BAL",
-     "opp": "PIT",
-     "pos": "TE",
-     "depth": "TE3",
-     "line": 25.5,
-     "est": 17.2,
-     "z": 2.0,
-     "games": [
-      14,
-      26,
-      44,
-      35,
-      15,
-      37,
-      8,
-      25
-     ],
-     "why": [
-      "one big game (44) lifts his average -- 23 a game in the others"
-     ],
-     "track": 0.718,
-     "trackN": 683
     }
    ],
-   "updated_at": "2026-12-18T07:03-05:00"
+   "updated_at": "2026-12-19T18:25-05:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T12:03+00:00",
+ "generated_at": "2026-12-19T23:26+00:00",
  "season": 2026,
  "week": 15,
  "liveFromWeek": 10,
@@ -1374,9 +1374,9 @@
      "tch3": 4.7,
      "gp": 3,
      "rzSeason": 0.51,
-     "pct": 0.9478,
+     "pct": 0.9464,
      "rank": 7,
-     "of": 115,
+     "of": 112,
      "result": null
     },
     {
@@ -1390,9 +1390,9 @@
      "tch3": 7.0,
      "gp": 3,
      "rzSeason": 0.85,
-     "pct": 0.9391,
+     "pct": 0.9375,
      "rank": 8,
-     "of": 115,
+     "of": 112,
      "result": null
     },
     {
@@ -1422,9 +1422,9 @@
      "tch3": 3.7,
      "gp": 3,
      "rzSeason": 0.81,
-     "pct": 0.9194,
+     "pct": 0.9167,
      "rank": 6,
-     "of": 62,
+     "of": 60,
      "result": null
     },
     {
@@ -1438,9 +1438,9 @@
      "tch3": 6.3,
      "gp": 3,
      "rzSeason": 0.97,
-     "pct": 0.913,
+     "pct": 0.9107,
      "rank": 11,
-     "of": 115,
+     "of": 112,
      "result": null
     },
     {
@@ -1449,14 +1449,14 @@
      "team": "HOU",
      "opp": "JAX",
      "pos": "WR",
-     "chance": 0.2689,
+     "chance": 0.2742,
      "rz3": 1.33,
      "tch3": 8.0,
      "gp": 3,
      "rzSeason": 1.21,
-     "pct": 0.9043,
+     "pct": 0.9018,
      "rank": 12,
-     "of": 115,
+     "of": 112,
      "result": null
     },
     {
@@ -1470,13 +1470,13 @@
      "tch3": 4.0,
      "gp": 2,
      "rzSeason": 0.55,
-     "pct": 0.8871,
+     "pct": 0.8833,
      "rank": 8,
-     "of": 62,
+     "of": 60,
      "result": null
     }
    ],
-   "updated_at": "2026-12-18T07:03-05:00"
+   "updated_at": "2026-12-19T18:26-05:00"
   }
  ]
 }

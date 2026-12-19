@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T12:03+00:00",
+ "generated_at": "2026-12-19T23:25+00:00",
  "season": 2026,
  "week": 15,
  "rule": {
@@ -2765,19 +2765,39 @@
   {
    "week": 15,
    "source": "live",
-   "picks": [],
+   "picks": [
+    {
+     "player_id": "00-0038951",
+     "name": "Sean Tucker",
+     "team": "TB",
+     "opp": "NO",
+     "pos": "RB",
+     "line": 25,
+     "label": "25+ scrimmage yards",
+     "chance": 0.8341,
+     "est": 61.0,
+     "last": [
+      8,
+      1
+     ],
+     "depth": "RB2",
+     "game": "NO-TB",
+     "track": 0.765,
+     "trackN": 14
+    }
+   ],
    "nextGame": {
     "teams": [
-     "PHI",
-     "SEA"
+     "BUF",
+     "CHI"
     ],
-    "kickoff": "2026-12-19T17:00:00-05:00",
-    "label": "SEA @ PHI",
+    "kickoff": "2026-12-19T20:20:00-05:00",
+    "label": "CHI @ BUF",
     "closest": {
-     "name": "AJ Barner",
-     "team": "SEA",
+     "name": "Kalif Raymond",
+     "team": "CHI",
      "label": "25+ scrimmage yards",
-     "chance": 0.5389
+     "chance": 0.4825
     }
    },
    "tiers": {
@@ -2828,7 +2848,7 @@
       "team": "BAL",
       "opp": "PIT",
       "pos": "RB",
-      "est": 67.6,
+      "est": 68.0,
       "depth": "RB1",
       "game": "BAL-PIT",
       "stat": "YDS",
@@ -2868,18 +2888,18 @@
       "team": "NYG",
       "opp": "CLE",
       "pos": "RB",
-      "est": 80.6,
+      "est": 81.1,
       "depth": "RB1",
       "game": "CLE-NYG",
       "stat": "TD",
       "line": 1,
       "label": "Anytime TD",
-      "chance": 0.3676,
+      "chance": 0.3686,
       "last": [
        8,
        2
       ],
-      "track": 0.394,
+      "track": 0.395,
       "trackN": 77
      }
     ],
@@ -2890,7 +2910,7 @@
       "team": "HOU",
       "opp": "JAX",
       "pos": "RB",
-      "est": 78.2,
+      "est": 78.9,
       "depth": "RB1",
       "game": "HOU-JAX",
       "stat": "YDS",
@@ -2910,7 +2930,7 @@
       "team": "TB",
       "opp": "NO",
       "pos": "WR",
-      "est": 41.4,
+      "est": 43.3,
       "depth": "WR2",
       "game": "NO-TB",
       "stat": "YDS",
@@ -2986,7 +3006,7 @@
      }
     ]
    },
-   "updated_at": "2026-12-18T07:03-05:00"
+   "updated_at": "2026-12-19T18:25-05:00"
   }
  ]
 }

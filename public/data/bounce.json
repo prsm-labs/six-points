@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T12:03+00:00",
+ "generated_at": "2026-12-19T23:25+00:00",
  "season": 2026,
  "week": 15,
  "rule": {
@@ -2332,6 +2332,35 @@
    "source": "live",
    "picks": [
     {
+     "player_id": "00-0038951",
+     "name": "Sean Tucker",
+     "team": "TB",
+     "opp": "NO",
+     "pos": "RB",
+     "depth": "RB2",
+     "line": 28.3,
+     "est": 61.0,
+     "z": 4.18,
+     "games": [
+      10,
+      18,
+      52,
+      9,
+      24
+     ],
+     "last": [
+      52,
+      9,
+      24
+     ],
+     "why": [
+      "role up: +51 yds (teammates out / snaps)",
+      "28 a game lately vs 23 on the season"
+     ],
+     "track": 0.779,
+     "trackN": 386
+    },
+    {
      "player_id": "00-0037840",
      "name": "Kyren Williams",
      "team": "LA",
@@ -2375,8 +2404,8 @@
      "pos": "RB",
      "depth": "RB1",
      "line": 54.3,
-     "est": 80.6,
-     "z": 2.93,
+     "est": 81.1,
+     "z": 2.97,
      "games": [
       81,
       55,
@@ -2395,7 +2424,7 @@
       52
      ],
      "why": [
-      "role up: +13 yds (teammates out / snaps)",
+      "role up: +14 yds (teammates out / snaps)",
       "54 a game lately vs 78 on the season"
      ],
      "track": 0.666,
@@ -2409,8 +2438,8 @@
      "pos": "RB",
      "depth": "RB1",
      "line": 54.0,
-     "est": 78.2,
-     "z": 2.74,
+     "est": 78.9,
+     "z": 2.8,
      "games": [
       40,
       35,
@@ -2507,6 +2536,41 @@
      "trackN": 742
     },
     {
+     "player_id": "00-0033921",
+     "name": "Chris Godwin Jr.",
+     "team": "TB",
+     "opp": "NO",
+     "pos": "WR",
+     "depth": "WR2",
+     "line": 28.7,
+     "est": 43.3,
+     "z": 2.22,
+     "games": [
+      43,
+      58,
+      25,
+      31,
+      40,
+      37,
+      27,
+      0,
+      28,
+      13,
+      39,
+      34
+     ],
+     "last": [
+      13,
+      39,
+      34
+     ],
+     "why": [
+      "29 a game lately vs 31 on the season"
+     ],
+     "track": 0.666,
+     "trackN": 742
+    },
+    {
      "player_id": "00-0037228",
      "name": "Jaylen Warren",
      "team": "PIT",
@@ -2543,7 +2607,7 @@
      "trackN": 742
     }
    ],
-   "updated_at": "2026-12-18T07:03-05:00"
+   "updated_at": "2026-12-19T18:25-05:00"
   }
  ]
 }

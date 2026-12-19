@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T12:03+00:00",
+ "generated_at": "2026-12-19T23:26+00:00",
  "season": 2026,
  "week": 15,
  "liveFromWeek": 9,
@@ -5112,12 +5112,12 @@
      "team": "HOU",
      "opp": "JAX",
      "pos": "RB",
-     "chance": 0.3615,
+     "chance": 0.3607,
      "hits": 0,
      "n": 8,
      "own": 0.0,
-     "lift": 0.3615,
-     "est": 78.2,
+     "lift": 0.3607,
+     "est": 78.9,
      "recent": [
       [
        "2026-10-18",
@@ -5156,62 +5156,8 @@
       ]
      ],
      "why": [
-      "+7.6 touches a game from teammates who are out",
+      "+7.8 touches a game from teammates who are out",
       "2.7 red-zone touches a game",
-      "scored in 0 of his last 8 games"
-     ],
-     "result": null
-    },
-    {
-     "player_id": "00-0033921",
-     "name": "Chris Godwin Jr.",
-     "team": "TB",
-     "opp": "NO",
-     "pos": "WR",
-     "chance": 0.2162,
-     "hits": 0,
-     "n": 8,
-     "own": 0.0,
-     "lift": 0.2162,
-     "est": 41.4,
-     "recent": [
-      [
-       "2026-10-18",
-       "PIT",
-       0
-      ],
-      [
-       "2026-10-25",
-       "CAR",
-       0
-      ],
-      [
-       "2026-11-01",
-       "ATL",
-       0
-      ],
-      [
-       "2026-11-08",
-       "CHI",
-       0
-      ],
-      [
-       "2026-11-22",
-       "DET",
-       0
-      ],
-      [
-       "2026-11-30",
-       "CAR",
-       0
-      ],
-      [
-       "2026-12-06",
-       "LAC",
-       0
-      ]
-     ],
-     "why": [
       "scored in 0 of his last 8 games"
      ],
      "result": null
@@ -5273,60 +5219,6 @@
      "result": null
     },
     {
-     "player_id": "00-0038129",
-     "name": "Cade Otton",
-     "team": "TB",
-     "opp": "NO",
-     "pos": "TE",
-     "chance": 0.3403,
-     "hits": 1,
-     "n": 8,
-     "own": 0.125,
-     "lift": 0.2153,
-     "est": 42.4,
-     "recent": [
-      [
-       "2026-10-18",
-       "PIT",
-       0
-      ],
-      [
-       "2026-10-25",
-       "CAR",
-       0
-      ],
-      [
-       "2026-11-08",
-       "CHI",
-       0
-      ],
-      [
-       "2026-11-22",
-       "DET",
-       0
-      ],
-      [
-       "2026-11-30",
-       "CAR",
-       0
-      ],
-      [
-       "2026-12-06",
-       "LAC",
-       0
-      ],
-      [
-       "2026-12-13",
-       "BAL",
-       1
-      ]
-     ],
-     "why": [
-      "scored in 1 of his last 8 games"
-     ],
-     "result": null
-    },
-    {
      "player_id": "00-0036973",
      "name": "Travis Etienne",
      "team": "NO",
@@ -5378,6 +5270,114 @@
      "why": [
       "+6.4 touches a game from teammates who are out",
       "3.0 red-zone touches a game",
+      "scored in 1 of his last 8 games"
+     ],
+     "result": null
+    },
+    {
+     "player_id": "00-0033921",
+     "name": "Chris Godwin Jr.",
+     "team": "TB",
+     "opp": "NO",
+     "pos": "WR",
+     "chance": 0.2112,
+     "hits": 0,
+     "n": 8,
+     "own": 0.0,
+     "lift": 0.2112,
+     "est": 43.3,
+     "recent": [
+      [
+       "2026-10-18",
+       "PIT",
+       0
+      ],
+      [
+       "2026-10-25",
+       "CAR",
+       0
+      ],
+      [
+       "2026-11-01",
+       "ATL",
+       0
+      ],
+      [
+       "2026-11-08",
+       "CHI",
+       0
+      ],
+      [
+       "2026-11-22",
+       "DET",
+       0
+      ],
+      [
+       "2026-11-30",
+       "CAR",
+       0
+      ],
+      [
+       "2026-12-06",
+       "LAC",
+       0
+      ]
+     ],
+     "why": [
+      "scored in 0 of his last 8 games"
+     ],
+     "result": null
+    },
+    {
+     "player_id": "00-0038129",
+     "name": "Cade Otton",
+     "team": "TB",
+     "opp": "NO",
+     "pos": "TE",
+     "chance": 0.3283,
+     "hits": 1,
+     "n": 8,
+     "own": 0.125,
+     "lift": 0.2033,
+     "est": 43.3,
+     "recent": [
+      [
+       "2026-10-18",
+       "PIT",
+       0
+      ],
+      [
+       "2026-10-25",
+       "CAR",
+       0
+      ],
+      [
+       "2026-11-08",
+       "CHI",
+       0
+      ],
+      [
+       "2026-11-22",
+       "DET",
+       0
+      ],
+      [
+       "2026-11-30",
+       "CAR",
+       0
+      ],
+      [
+       "2026-12-06",
+       "LAC",
+       0
+      ],
+      [
+       "2026-12-13",
+       "BAL",
+       1
+      ]
+     ],
+     "why": [
       "scored in 1 of his last 8 games"
      ],
      "result": null
@@ -5443,12 +5443,12 @@
      "team": "DET",
      "opp": "MIN",
      "pos": "TE",
-     "chance": 0.2913,
+     "chance": 0.2859,
      "hits": 1,
      "n": 8,
      "own": 0.125,
-     "lift": 0.1663,
-     "est": 43.7,
+     "lift": 0.1609,
+     "est": 44.8,
      "recent": [
       [
        "2026-11-01",
@@ -5548,73 +5548,17 @@
      "result": null
     },
     {
-     "player_id": "00-0040715",
-     "name": "Cam Skattebo",
-     "team": "NYG",
-     "opp": "CLE",
-     "pos": "RB",
-     "chance": 0.3909,
-     "hits": 2,
-     "n": 8,
-     "own": 0.25,
-     "lift": 0.1409,
-     "est": 80.6,
-     "recent": [
-      [
-       "2026-10-04",
-       "ARI",
-       0
-      ],
-      [
-       "2026-10-11",
-       "WAS",
-       0
-      ],
-      [
-       "2026-10-25",
-       "HOU",
-       1
-      ],
-      [
-       "2026-11-12",
-       "WAS",
-       2
-      ],
-      [
-       "2026-11-22",
-       "JAX",
-       0
-      ],
-      [
-       "2026-11-29",
-       "IND",
-       0
-      ],
-      [
-       "2026-12-13",
-       "SEA",
-       0
-      ]
-     ],
-     "why": [
-      "+5.0 touches a game from teammates who are out",
-      "2.5 red-zone touches a game",
-      "scored in 2 of his last 8 games"
-     ],
-     "result": null
-    },
-    {
      "player_id": "00-0040128",
      "name": "Tyler Warren",
      "team": "IND",
      "opp": "TEN",
      "pos": "TE",
-     "chance": 0.2656,
+     "chance": 0.2697,
      "hits": 1,
      "n": 8,
      "own": 0.125,
-     "lift": 0.1406,
-     "est": 48.6,
+     "lift": 0.1447,
+     "est": 53.2,
      "recent": [
       [
        "2026-10-11",
@@ -5653,13 +5597,68 @@
       ]
      ],
      "why": [
-      "+4.3 touches a game from teammates who are out",
       "scored in 1 of his last 8 games"
+     ],
+     "result": null
+    },
+    {
+     "player_id": "00-0040715",
+     "name": "Cam Skattebo",
+     "team": "NYG",
+     "opp": "CLE",
+     "pos": "RB",
+     "chance": 0.3925,
+     "hits": 2,
+     "n": 8,
+     "own": 0.25,
+     "lift": 0.1425,
+     "est": 81.1,
+     "recent": [
+      [
+       "2026-10-04",
+       "ARI",
+       0
+      ],
+      [
+       "2026-10-11",
+       "WAS",
+       0
+      ],
+      [
+       "2026-10-25",
+       "HOU",
+       1
+      ],
+      [
+       "2026-11-12",
+       "WAS",
+       2
+      ],
+      [
+       "2026-11-22",
+       "JAX",
+       0
+      ],
+      [
+       "2026-11-29",
+       "IND",
+       0
+      ],
+      [
+       "2026-12-13",
+       "SEA",
+       0
+      ]
+     ],
+     "why": [
+      "+5.2 touches a game from teammates who are out",
+      "2.5 red-zone touches a game",
+      "scored in 2 of his last 8 games"
      ],
      "result": null
     }
    ],
-   "updated_at": "2026-12-18T07:03-05:00"
+   "updated_at": "2026-12-19T18:26-05:00"
   }
  ]
 }
