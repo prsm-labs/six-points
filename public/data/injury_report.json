@@ -14298,24 +14298,10 @@
       },
       {
         "team": "IND",
-        "name": "Micheal Clemons",
-        "position": "DE",
-        "status": "Questionable",
-        "injury": "Toe"
-      },
-      {
-        "team": "IND",
         "name": "Will Mallory",
         "position": "TE",
         "status": "Out",
         "injury": "Hamstring"
-      },
-      {
-        "team": "IND",
-        "name": "Justin Walley",
-        "position": "CB",
-        "status": "Questionable",
-        "injury": "Hip"
       },
       {
         "team": "IND",
@@ -14344,6 +14330,41 @@
         "position": "LB",
         "status": "Out",
         "injury": "Concussion"
+      },
+      {
+        "team": "KC",
+        "name": "L'Jarius Sneed",
+        "position": "CB",
+        "status": "Questionable",
+        "injury": "Knee"
+      },
+      {
+        "team": "KC",
+        "name": "Jaylon Moore",
+        "position": "T",
+        "status": "Questionable",
+        "injury": "Ankle"
+      },
+      {
+        "team": "KC",
+        "name": "Jeffrey Bassa",
+        "position": "LB",
+        "status": "Questionable",
+        "injury": "Ankle"
+      },
+      {
+        "team": "KC",
+        "name": "Omarr Norman-Lott",
+        "position": "DT",
+        "status": "Questionable",
+        "injury": "Knee"
+      },
+      {
+        "team": "KC",
+        "name": "Bryson Eason",
+        "position": "DT",
+        "status": "Questionable",
+        "injury": "Illness"
       },
       {
         "team": "LA",
@@ -14470,6 +14491,41 @@
         "position": "TE",
         "status": "Questionable",
         "injury": "Chest"
+      },
+      {
+        "team": "NE",
+        "name": "Tommy DeVito",
+        "position": "QB",
+        "status": "Questionable",
+        "injury": "Chest"
+      },
+      {
+        "team": "NE",
+        "name": "DeMario Douglas",
+        "position": "WR",
+        "status": "Questionable",
+        "injury": "Ankle"
+      },
+      {
+        "team": "NE",
+        "name": "Drake Maye",
+        "position": "QB",
+        "status": "Out",
+        "injury": "Fibula"
+      },
+      {
+        "team": "NE",
+        "name": "TreVeyon Henderson",
+        "position": "RB",
+        "status": "Questionable",
+        "injury": "Illness"
+      },
+      {
+        "team": "NE",
+        "name": "Caleb Lomu",
+        "position": "T",
+        "status": "Out",
+        "injury": "Knee"
       },
       {
         "team": "NO",
