@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T16:52+00:00",
+ "generated_at": "2026-12-20T20:06+00:00",
  "season": 2026,
  "week": 15,
  "rule": {
@@ -2571,6 +2571,42 @@
      "trackN": 742
     },
     {
+     "player_id": "00-0033110",
+     "name": "Tyler Higbee",
+     "team": "LA",
+     "opp": "DAL",
+     "pos": "TE",
+     "depth": "TE1",
+     "line": 28.0,
+     "est": 41.5,
+     "z": 2.1,
+     "games": [
+      12,
+      62,
+      67,
+      83,
+      22,
+      14,
+      14,
+      13,
+      17,
+      14,
+      33,
+      37
+     ],
+     "last": [
+      14,
+      33,
+      37
+     ],
+     "why": [
+      "role up: +10 yds (teammates out / snaps)",
+      "28 a game lately vs 32 on the season"
+     ],
+     "track": 0.666,
+     "trackN": 742
+    },
+    {
      "player_id": "00-0037228",
      "name": "Jaylen Warren",
      "team": "PIT",
@@ -2607,7 +2643,7 @@
      "trackN": 742
     }
    ],
-   "updated_at": "2026-12-20T11:52-05:00"
+   "updated_at": "2026-12-20T15:06-05:00"
   }
  ]
 }

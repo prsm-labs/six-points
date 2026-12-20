@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T16:52+00:00",
+ "generated_at": "2026-12-20T20:06+00:00",
  "season": 2026,
  "week": 15,
  "liveFromWeek": 10,
@@ -1390,9 +1390,9 @@
      "tch3": 7.0,
      "gp": 3,
      "rzSeason": 0.85,
-     "pct": 0.9369,
-     "rank": 8,
-     "of": 111,
+     "pct": 0.9439,
+     "rank": 7,
+     "of": 107,
      "result": null
     },
     {
@@ -1412,6 +1412,22 @@
      "result": null
     },
     {
+     "player_id": "00-0038997",
+     "name": "Josh Downs",
+     "team": "KC",
+     "opp": "NE",
+     "pos": "WR",
+     "chance": 0.2155,
+     "rz3": 1.33,
+     "tch3": 6.3,
+     "gp": 3,
+     "rzSeason": 0.97,
+     "pct": 0.9159,
+     "rank": 10,
+     "of": 107,
+     "result": null
+    },
+    {
      "player_id": "00-0036894",
      "name": "Pat Freiermuth",
      "team": "PIT",
@@ -1425,22 +1441,6 @@
      "pct": 0.9153,
      "rank": 6,
      "of": 59,
-     "result": null
-    },
-    {
-     "player_id": "00-0038997",
-     "name": "Josh Downs",
-     "team": "KC",
-     "opp": "NE",
-     "pos": "WR",
-     "chance": 0.2155,
-     "rz3": 1.33,
-     "tch3": 6.3,
-     "gp": 3,
-     "rzSeason": 0.97,
-     "pct": 0.9099,
-     "rank": 11,
-     "of": 111,
      "result": null
     },
     {
@@ -1476,7 +1476,7 @@
      "result": null
     }
    ],
-   "updated_at": "2026-12-20T11:52-05:00"
+   "updated_at": "2026-12-20T15:06-05:00"
   }
  ]
 }

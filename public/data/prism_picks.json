@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T16:51+00:00",
+ "generated_at": "2026-12-20T20:06+00:00",
  "season": 2026,
  "week": 15,
  "rule": {
@@ -2784,58 +2784,43 @@
      "game": "NO-TB",
      "track": 0.765,
      "trackN": 14
+    },
+    {
+     "player_id": "00-0033110",
+     "name": "Tyler Higbee",
+     "team": "LA",
+     "opp": "DAL",
+     "pos": "TE",
+     "line": 25,
+     "label": "25+ scrimmage yards",
+     "chance": 0.7147,
+     "est": 41.5,
+     "last": [
+      8,
+      2
+     ],
+     "depth": "TE1",
+     "game": "DAL-LA",
+     "track": 0.661,
+     "trackN": 31
     }
    ],
    "nextGame": {
     "teams": [
-     "ATL",
-     "BAL",
-     "CAR",
-     "CIN",
-     "CLE",
-     "GB",
-     "HOU",
-     "IND",
-     "JAX",
-     "MIA",
-     "NO",
-     "NYG",
-     "PIT",
-     "TB",
-     "TEN",
-     "WAS"
+     "ARI",
+     "NYJ"
     ],
-    "kickoff": "2026-12-20T13:00:00-05:00",
-    "label": "CIN @ CAR",
+    "kickoff": "2026-12-20T16:05:00-05:00",
+    "label": "NYJ @ ARI",
     "closest": {
-     "name": "Sean Tucker",
-     "team": "TB",
-     "label": "25+ scrimmage yards",
-     "chance": 0.8341
+     "name": "Tyler Allgeier",
+     "team": "ARI",
+     "label": "50+ scrimmage yards",
+     "chance": 0.6708
     }
    },
    "tiers": {
     "mid": [
-     {
-      "player_id": "00-0033293",
-      "name": "Aaron Jones",
-      "team": "MIN",
-      "opp": "DET",
-      "pos": "RB",
-      "est": 64.0,
-      "depth": "RB2",
-      "game": "DET-MIN",
-      "stat": "YDS",
-      "line": 60,
-      "label": "60+ scrimmage yards",
-      "chance": 0.4258,
-      "last": [
-       8,
-       2
-      ],
-      "track": 0.471,
-      "trackN": 110
-     },
      {
       "player_id": "00-0039491",
       "name": "Jalen Coker",
@@ -2848,6 +2833,26 @@
       "stat": "YDS",
       "line": 50,
       "label": "50+ scrimmage yards",
+      "chance": 0.4258,
+      "last": [
+       8,
+       2
+      ],
+      "track": 0.471,
+      "trackN": 110
+     },
+     {
+      "player_id": "00-0033293",
+      "name": "Aaron Jones",
+      "team": "MIN",
+      "opp": "DET",
+      "pos": "RB",
+      "est": 64.0,
+      "depth": "RB2",
+      "game": "DET-MIN",
+      "stat": "YDS",
+      "line": 60,
+      "label": "60+ scrimmage yards",
       "chance": 0.4258,
       "last": [
        8,
@@ -3020,7 +3025,7 @@
      }
     ]
    },
-   "updated_at": "2026-12-20T11:51-05:00"
+   "updated_at": "2026-12-20T15:06-05:00"
   }
  ]
 }
