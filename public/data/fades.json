@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T16:02+00:00",
+ "generated_at": "2026-12-20T16:51+00:00",
  "season": 2026,
  "week": 15,
  "rule": {
@@ -4959,22 +4959,91 @@
      "trackN": 541
     },
     {
-     "player_id": "00-0040782",
-     "name": "Isaiah Bond",
+     "player_id": "00-0033526",
+     "name": "Samaje Perine",
+     "team": "CIN",
+     "opp": "CAR",
+     "pos": "RB",
+     "depth": "RB2",
+     "line": 37.5,
+     "est": 18.8,
+     "z": 4.3,
+     "games": [
+      50,
+      22,
+      14,
+      7,
+      78,
+      16,
+      19,
+      43,
+      39,
+      97,
+      64,
+      17,
+      21
+     ],
+     "why": [
+      "one big game (97) lifts his average -- 32 a game in the others"
+     ],
+     "track": 0.812,
+     "trackN": 541
+    },
+    {
+     "player_id": "00-0041037",
+     "name": "Denzel Boston",
      "team": "CLE",
      "opp": "NYG",
      "pos": "WR",
-     "depth": "WR6",
-     "line": 28.7,
-     "est": 14.2,
-     "z": 3.84,
+     "depth": "WR2",
+     "line": 46.2,
+     "est": 25.7,
+     "z": 4.04,
      "games": [
-      10,
-      2,
-      74
+      59,
+      95,
+      41,
+      89,
+      46,
+      15,
+      27,
+      37,
+      98,
+      16,
+      19,
+      12
      ],
      "why": [
-      "one big game (74) lifts his average -- 6 a game in the others"
+      "one big game (98) lifts his average -- 41 a game in the others"
+     ],
+     "track": 0.812,
+     "trackN": 541
+    },
+    {
+     "player_id": "00-0041040",
+     "name": "Antonio Williams",
+     "team": "WAS",
+     "opp": "ATL",
+     "pos": "WR",
+     "depth": "WR2",
+     "line": 43.6,
+     "est": 25.8,
+     "z": 3.51,
+     "games": [
+      64,
+      24,
+      15,
+      21,
+      31,
+      50,
+      54,
+      25,
+      42,
+      122,
+      32
+     ],
+     "why": [
+      "one big game (122) lifts his average -- 36 a game in the others"
      ],
      "track": 0.812,
      "trackN": 541
@@ -5357,8 +5426,8 @@
      "pos": "TE",
      "depth": "TE1",
      "line": 33.3,
-     "est": 23.1,
-     "z": 2.13,
+     "est": 23.4,
+     "z": 2.05,
      "games": [
       78,
       37,
@@ -5402,7 +5471,7 @@
      "trackN": 683
     }
    ],
-   "updated_at": "2026-12-20T11:02-05:00"
+   "updated_at": "2026-12-20T11:51-05:00"
   }
  ]
 }

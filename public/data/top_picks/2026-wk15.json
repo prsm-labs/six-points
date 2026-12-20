@@ -1,0 +1,74 @@
+{
+ "season": 2026,
+ "week": 15,
+ "locked_at": "2026-12-20T16:51:51.662Z",
+ "pool_generated_at": "2026-12-16T00:18:44.334413+00:00",
+ "excluded_started_teams": [
+  "BUF",
+  "CHI",
+  "LAC",
+  "PHI",
+  "SEA",
+  "SF"
+ ],
+ "forced": false,
+ "picks": [
+  {
+   "tier": "Chalk",
+   "stat": "td",
+   "why": "Highest TD chance on the slate (62%).",
+   "player": {
+    "player_id": "00-0036555",
+    "player_name": "Chuba Hubbard",
+    "team": "CAR",
+    "opponent": "CIN",
+    "position": "RB",
+    "grade": "A+",
+    "p_td": 0.6176,
+    "p_100": 0.621,
+    "breakout": false,
+    "soft_matchup": false,
+    "form_ratio": 1.095,
+    "injury_gate": 1
+   }
+  },
+  {
+   "tier": "Yards",
+   "stat": "100",
+   "why": "Best shot at a 100-yard game (62%), from another team.",
+   "player": {
+    "player_id": "00-0039139",
+    "player_name": "Jahmyr Gibbs",
+    "team": "DET",
+    "opponent": "MIN",
+    "position": "RB",
+    "grade": "A+",
+    "p_td": 0.6176,
+    "p_100": 0.621,
+    "breakout": false,
+    "soft_matchup": false,
+    "form_ratio": 0.959,
+    "injury_gate": 1
+   }
+  },
+  {
+   "tier": "Breakout",
+   "stat": "td",
+   "why": "Touches up 25% over the last 3 weeks, in a top-third matchup for his role (yards the defense allows his position).",
+   "player": {
+    "player_id": "00-0040134",
+    "player_name": "Pat Bryant",
+    "team": "DEN",
+    "opponent": "LV",
+    "position": "WR",
+    "grade": "B",
+    "p_td": 0.2423,
+    "p_100": 0.0836,
+    "breakout": true,
+    "soft_matchup": true,
+    "form_ratio": 1.25,
+    "injury_gate": 1
+   }
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T16:02+00:00",
+ "generated_at": "2026-12-20T16:52+00:00",
  "season": 2026,
  "week": 15,
  "liveFromWeek": 9,
@@ -5117,7 +5117,7 @@
      "n": 8,
      "own": 0.0,
      "lift": 0.3607,
-     "est": 78.9,
+     "est": 79.0,
      "recent": [
       [
        "2026-10-18",
@@ -5268,7 +5268,7 @@
       ]
      ],
      "why": [
-      "+6.4 touches a game from teammates who are out",
+      "+6.6 touches a game from teammates who are out",
       "3.0 red-zone touches a game",
       "scored in 1 of his last 8 games"
      ],
@@ -5658,7 +5658,7 @@
      "result": null
     }
    ],
-   "updated_at": "2026-12-20T11:02-05:00"
+   "updated_at": "2026-12-20T11:52-05:00"
   }
  ]
 }
