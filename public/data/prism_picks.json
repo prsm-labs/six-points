@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T20:06+00:00",
+ "generated_at": "2026-12-21T00:06+00:00",
  "season": 2026,
  "week": 15,
  "rule": {
@@ -2807,16 +2807,16 @@
    ],
    "nextGame": {
     "teams": [
-     "ARI",
-     "NYJ"
+     "DET",
+     "MIN"
     ],
-    "kickoff": "2026-12-20T16:05:00-05:00",
-    "label": "NYJ @ ARI",
+    "kickoff": "2026-12-20T20:20:00-05:00",
+    "label": "DET @ MIN",
     "closest": {
-     "name": "Tyler Allgeier",
-     "team": "ARI",
-     "label": "50+ scrimmage yards",
-     "chance": 0.6708
+     "name": "Sam LaPorta",
+     "team": "DET",
+     "label": "30+ scrimmage yards",
+     "chance": 0.6448
     }
    },
    "tiers": {
@@ -3025,7 +3025,7 @@
      }
     ]
    },
-   "updated_at": "2026-12-20T15:06-05:00"
+   "updated_at": "2026-12-20T19:06-05:00"
   }
  ]
 }
