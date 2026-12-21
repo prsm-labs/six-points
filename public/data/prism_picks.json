@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T00:06+00:00",
+ "generated_at": "2026-12-21T12:01+00:00",
  "season": 2026,
  "week": 15,
  "rule": {
@@ -2807,16 +2807,16 @@
    ],
    "nextGame": {
     "teams": [
-     "DET",
-     "MIN"
+     "KC",
+     "NE"
     ],
-    "kickoff": "2026-12-20T20:20:00-05:00",
-    "label": "DET @ MIN",
+    "kickoff": "2026-12-21T20:15:00-05:00",
+    "label": "NE @ KC",
     "closest": {
-     "name": "Sam LaPorta",
-     "team": "DET",
-     "label": "30+ scrimmage yards",
-     "chance": 0.6448
+     "name": "Josh Downs",
+     "team": "KC",
+     "label": "25+ scrimmage yards",
+     "chance": 0.5437
     }
    },
    "tiers": {
@@ -3025,7 +3025,7 @@
      }
     ]
    },
-   "updated_at": "2026-12-20T19:06-05:00"
+   "updated_at": "2026-12-21T07:01-05:00"
   }
  ]
 }
