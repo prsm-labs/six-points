@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-21T12:02+00:00",
+ "generated_at": "2026-12-22T23:56+00:00",
  "season": 2026,
- "week": 15,
+ "week": 16,
  "liveFromWeek": 10,
  "rule": {
   "positions": [
@@ -1361,7 +1361,8 @@
      "pct": 0.9825,
      "rank": 3,
      "of": 114,
-     "result": null
+     "result": "void",
+     "actual": null
     },
     {
      "player_id": "00-0036407",
@@ -1377,7 +1378,8 @@
      "pct": 0.9459,
      "rank": 7,
      "of": 111,
-     "result": null
+     "result": "void",
+     "actual": null
     },
     {
      "player_id": "00-0040134",
@@ -1393,7 +1395,8 @@
      "pct": 0.9439,
      "rank": 7,
      "of": 107,
-     "result": null
+     "result": "void",
+     "actual": null
     },
     {
      "player_id": "00-0035229",
@@ -1409,7 +1412,8 @@
      "pct": 0.9333,
      "rank": 5,
      "of": 60,
-     "result": null
+     "result": "void",
+     "actual": null
     },
     {
      "player_id": "00-0031408",
@@ -1425,7 +1429,8 @@
      "pct": 0.9298,
      "rank": 9,
      "of": 114,
-     "result": null
+     "result": "void",
+     "actual": null
     },
     {
      "player_id": "00-0036894",
@@ -1441,7 +1446,8 @@
      "pct": 0.9153,
      "rank": 6,
      "of": 59,
-     "result": null
+     "result": "void",
+     "actual": null
     },
     {
      "player_id": "00-0036554",
@@ -1457,7 +1463,8 @@
      "pct": 0.9009,
      "rank": 12,
      "of": 111,
-     "result": null
+     "result": "void",
+     "actual": null
     },
     {
      "player_id": "00-0035644",
@@ -1473,10 +1480,146 @@
      "pct": 0.8814,
      "rank": 8,
      "of": 59,
-     "result": null
+     "result": "void",
+     "actual": null
     }
    ],
    "updated_at": "2026-12-21T07:02-05:00"
+  },
+  {
+   "week": 16,
+   "replay": false,
+   "picks": [
+    {
+     "player_id": "00-0036554",
+     "name": "Nico Collins",
+     "team": "HOU",
+     "opp": "PHI",
+     "pos": "WR",
+     "chance": 0.279,
+     "rz3": 2.0,
+     "tch3": 8.0,
+     "gp": 2,
+     "rzSeason": 1.14,
+     "pct": 0.9639,
+     "rank": 4,
+     "of": 83,
+     "result": null
+    },
+    {
+     "player_id": "00-0040134",
+     "name": "Pat Bryant",
+     "team": "DEN",
+     "opp": "BUF",
+     "pos": "WR",
+     "chance": 0.2939,
+     "rz3": 2.0,
+     "tch3": 7.0,
+     "gp": 2,
+     "rzSeason": 0.8,
+     "pct": 0.9518,
+     "rank": 5,
+     "of": 83,
+     "result": null
+    },
+    {
+     "player_id": "00-0039793",
+     "name": "AJ Barner",
+     "team": "SEA",
+     "opp": "LA",
+     "pos": "TE",
+     "chance": 0.2988,
+     "rz3": 1.5,
+     "tch3": 3.5,
+     "gp": 2,
+     "rzSeason": 1.12,
+     "pct": 0.9512,
+     "rank": 3,
+     "of": 41,
+     "result": null
+    },
+    {
+     "player_id": "00-0036894",
+     "name": "Pat Freiermuth",
+     "team": "PIT",
+     "opp": "CAR",
+     "pos": "TE",
+     "chance": 0.1931,
+     "rz3": 1.5,
+     "tch3": 5.0,
+     "gp": 2,
+     "rzSeason": 0.77,
+     "pct": 0.9268,
+     "rank": 4,
+     "of": 41,
+     "result": null
+    },
+    {
+     "player_id": "00-0040242",
+     "name": "Jacory Croskey-Merritt",
+     "team": "WAS",
+     "opp": "MIN",
+     "pos": "RB",
+     "chance": 0.2892,
+     "rz3": 5.0,
+     "tch3": 16.5,
+     "gp": 2,
+     "rzSeason": 2.4,
+     "pct": 0.9149,
+     "rank": 5,
+     "of": 47,
+     "result": null
+    },
+    {
+     "player_id": "00-0041048",
+     "name": "Ted Hurst III",
+     "team": "TB",
+     "opp": "ATL",
+     "pos": "WR",
+     "chance": 0.2442,
+     "rz3": 1.5,
+     "tch3": 6.0,
+     "gp": 2,
+     "rzSeason": 0.83,
+     "pct": 0.9036,
+     "rank": 9,
+     "of": 83,
+     "result": null
+    },
+    {
+     "player_id": "00-0036407",
+     "name": "Jerry Jeudy",
+     "team": "CLE",
+     "opp": "BAL",
+     "pos": "WR",
+     "chance": 0.1391,
+     "rz3": 1.5,
+     "tch3": 3.0,
+     "gp": 2,
+     "rzSeason": 0.49,
+     "pct": 0.8916,
+     "rank": 10,
+     "of": 83,
+     "result": null
+    },
+    {
+     "player_id": "00-0039915",
+     "name": "Ladd McConkey",
+     "team": "LAC",
+     "opp": "MIA",
+     "pos": "WR",
+     "chance": 0.2625,
+     "rz3": 1.5,
+     "tch3": 8.0,
+     "gp": 2,
+     "rzSeason": 0.79,
+     "pct": 0.8795,
+     "rank": 11,
+     "of": 83,
+     "result": null
+    }
+   ],
+   "updated_at": "2026-12-22T18:56-05:00"
   }
  ]
 }

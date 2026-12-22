@@ -1,7 +1,7 @@
 {
  "season": 2026,
- "through_week": 14,
- "generated_at": "2026-12-16T00:19:19.510878+00:00",
+ "through_week": 15,
+ "generated_at": "2026-12-22T23:57:00.287415+00:00",
  "n_teams": 32,
  "categories": [
   {
@@ -85,88 +85,88 @@
  ],
  "teams": {
   "ARI": {
-   "games": 13,
+   "games": 14,
    "off": {
     "points": {
-     "v": 19.0,
-     "rank": 28
+     "v": 18.6,
+     "rank": 29
     },
     "tds": {
-     "v": 1.85,
+     "v": 1.86,
      "rank": 27
     },
     "yds": {
-     "v": 321.8,
+     "v": 325.0,
      "rank": 25
     },
     "pass_yds": {
-     "v": 217.1,
-     "rank": 22
+     "v": 222.4,
+     "rank": 21
     },
     "rush_yds": {
-     "v": 104.8,
-     "rank": 24
-    },
-    "qb_rush": {
-     "v": 9.4,
+     "v": 102.6,
      "rank": 25
     },
+    "qb_rush": {
+     "v": 9.1,
+     "rank": 26
+    },
     "rb_yds": {
-     "v": 110.1,
-     "rank": 22
+     "v": 108.1,
+     "rank": 25
     },
     "wr_yds": {
-     "v": 117.5,
-     "rank": 30
+     "v": 122.3,
+     "rank": 29
     },
     "te_yds": {
-     "v": 80.9,
+     "v": 81.9,
      "rank": 3
     },
     "rz_trips": {
-     "v": 3.31,
-     "rank": 15
+     "v": 3.21,
+     "rank": 17
     },
     "epa": {
-     "v": -0.053,
+     "v": -0.062,
      "rank": 26
     },
     "success": {
-     "v": 0.443,
-     "rank": 16
+     "v": 0.441,
+     "rank": 15
     },
     "explosive": {
-     "v": 2.69,
-     "rank": 30
+     "v": 2.86,
+     "rank": 27
     }
    },
    "def": {
     "points": {
-     "v": 29.8,
+     "v": 30.2,
      "rank": 32
     },
     "tds": {
-     "v": 3.31,
+     "v": 3.36,
      "rank": 30
     },
     "yds": {
-     "v": 354.1,
-     "rank": 19
+     "v": 359.6,
+     "rank": 21
     },
     "pass_yds": {
-     "v": 228.0,
-     "rank": 9
+     "v": 233.4,
+     "rank": 15
     },
     "rush_yds": {
-     "v": 126.1,
-     "rank": 24
+     "v": 126.2,
+     "rank": 25
     },
     "qb_rush": {
-     "v": 15.7,
-     "rank": 12
+     "v": 14.6,
+     "rank": 9
     },
     "rb_yds": {
-     "v": 139.7,
+     "v": 140.2,
      "rank": 25
     },
     "wr_yds": {
@@ -174,1857 +174,192 @@
      "rank": 8
     },
     "te_yds": {
-     "v": 49.5,
-     "rank": 14
+     "v": 56.2,
+     "rank": 19
     },
     "rz_trips": {
-     "v": 3.69,
-     "rank": 23
+     "v": 3.93,
+     "rank": 27
     },
     "epa": {
-     "v": 0.1,
+     "v": 0.096,
      "rank": 29
     },
     "success": {
-     "v": 0.457,
-     "rank": 22
+     "v": 0.458,
+     "rank": 24
     },
     "explosive": {
-     "v": 3.15,
-     "rank": 7
+     "v": 3.36,
+     "rank": 12
     }
    }
   },
   "ATL": {
-   "games": 13,
+   "games": 14,
    "off": {
     "points": {
-     "v": 18.5,
-     "rank": 30
-    },
-    "tds": {
-     "v": 2.0,
-     "rank": 24
-    },
-    "yds": {
-     "v": 333.0,
-     "rank": 23
-    },
-    "pass_yds": {
-     "v": 210.0,
-     "rank": 26
-    },
-    "rush_yds": {
-     "v": 123.0,
-     "rank": 11
-    },
-    "qb_rush": {
-     "v": 12.1,
-     "rank": 22
-    },
-    "rb_yds": {
-     "v": 144.4,
-     "rank": 9
-    },
-    "wr_yds": {
-     "v": 134.3,
-     "rank": 22
-    },
-    "te_yds": {
-     "v": 38.5,
-     "rank": 26
-    },
-    "rz_trips": {
-     "v": 2.92,
-     "rank": 22
-    },
-    "epa": {
-     "v": -0.077,
+     "v": 18.7,
      "rank": 28
     },
-    "success": {
-     "v": 0.421,
-     "rank": 23
-    },
-    "explosive": {
-     "v": 3.69,
-     "rank": 14
-    }
-   },
-   "def": {
-    "points": {
-     "v": 25.6,
-     "rank": 22
-    },
     "tds": {
-     "v": 2.85,
-     "rank": 22
+     "v": 2.07,
+     "rank": 21
     },
     "yds": {
-     "v": 367.6,
-     "rank": 26
+     "v": 338.7,
+     "rank": 22
     },
     "pass_yds": {
-     "v": 246.0,
+     "v": 217.1,
      "rank": 23
     },
     "rush_yds": {
      "v": 121.6,
-     "rank": 20
+     "rank": 12
     },
     "qb_rush": {
-     "v": 9.0,
+     "v": 11.2,
+     "rank": 23
+    },
+    "rb_yds": {
+     "v": 146.4,
+     "rank": 6
+    },
+    "wr_yds": {
+     "v": 137.1,
+     "rank": 21
+    },
+    "te_yds": {
+     "v": 40.6,
+     "rank": 23
+    },
+    "rz_trips": {
+     "v": 3.0,
+     "rank": 22
+    },
+    "epa": {
+     "v": -0.069,
+     "rank": 28
+    },
+    "success": {
+     "v": 0.421,
+     "rank": 22
+    },
+    "explosive": {
+     "v": 3.64,
+     "rank": 13
+    }
+   },
+   "def": {
+    "points": {
+     "v": 25.3,
+     "rank": 22
+    },
+    "tds": {
+     "v": 2.79,
+     "rank": 23
+    },
+    "yds": {
+     "v": 362.4,
+     "rank": 23
+    },
+    "pass_yds": {
+     "v": 243.8,
+     "rank": 20
+    },
+    "rush_yds": {
+     "v": 118.6,
+     "rank": 17
+    },
+    "qb_rush": {
+     "v": 9.9,
      "rank": 3
     },
     "rb_yds": {
-     "v": 149.2,
-     "rank": 30
+     "v": 145.1,
+     "rank": 29
     },
     "wr_yds": {
-     "v": 152.0,
+     "v": 153.4,
      "rank": 22
     },
     "te_yds": {
-     "v": 53.4,
-     "rank": 19
+     "v": 50.2,
+     "rank": 16
     },
     "rz_trips": {
-     "v": 3.54,
-     "rank": 21
+     "v": 3.36,
+     "rank": 18
     },
     "epa": {
-     "v": 0.042,
-     "rank": 22
+     "v": 0.038,
+     "rank": 23
     },
     "success": {
-     "v": 0.465,
-     "rank": 27
+     "v": 0.46,
+     "rank": 26
     },
     "explosive": {
-     "v": 3.62,
-     "rank": 14
+     "v": 3.71,
+     "rank": 21
     }
    }
   },
   "BAL": {
-   "games": 13,
+   "games": 14,
    "off": {
     "points": {
-     "v": 22.8,
-     "rank": 15
-    },
-    "tds": {
-     "v": 2.46,
-     "rank": 14
-    },
-    "yds": {
-     "v": 359.4,
-     "rank": 11
-    },
-    "pass_yds": {
-     "v": 231.7,
-     "rank": 18
-    },
-    "rush_yds": {
-     "v": 127.7,
-     "rank": 7
-    },
-    "qb_rush": {
-     "v": 19.5,
-     "rank": 11
-    },
-    "rb_yds": {
-     "v": 129.2,
-     "rank": 14
-    },
-    "wr_yds": {
-     "v": 149.6,
-     "rank": 12
-    },
-    "te_yds": {
-     "v": 57.8,
-     "rank": 12
-    },
-    "rz_trips": {
-     "v": 3.15,
-     "rank": 18
-    },
-    "epa": {
-     "v": 0.003,
-     "rank": 16
-    },
-    "success": {
-     "v": 0.448,
-     "rank": 14
-    },
-    "explosive": {
-     "v": 3.69,
-     "rank": 14
-    }
-   },
-   "def": {
-    "points": {
-     "v": 27.2,
-     "rank": 26
-    },
-    "tds": {
-     "v": 2.77,
-     "rank": 18
-    },
-    "yds": {
-     "v": 351.6,
-     "rank": 18
-    },
-    "pass_yds": {
-     "v": 247.1,
-     "rank": 24
-    },
-    "rush_yds": {
-     "v": 104.5,
-     "rank": 10
-    },
-    "qb_rush": {
-     "v": 17.8,
-     "rank": 18
-    },
-    "rb_yds": {
-     "v": 107.2,
-     "rank": 4
-    },
-    "wr_yds": {
-     "v": 167.7,
-     "rank": 28
-    },
-    "te_yds": {
-     "v": 57.8,
-     "rank": 22
-    },
-    "rz_trips": {
-     "v": 3.69,
-     "rank": 23
-    },
-    "epa": {
-     "v": 0.036,
+     "v": 22.1,
      "rank": 20
     },
-    "success": {
-     "v": 0.459,
-     "rank": 23
-    },
-    "explosive": {
-     "v": 3.62,
-     "rank": 14
-    }
-   }
-  },
-  "BUF": {
-   "games": 13,
-   "off": {
-    "points": {
-     "v": 30.0,
-     "rank": 2
-    },
     "tds": {
-     "v": 3.46,
-     "rank": 2
+     "v": 2.36,
+     "rank": 17
     },
     "yds": {
-     "v": 387.5,
-     "rank": 6
+     "v": 351.9,
+     "rank": 13
     },
     "pass_yds": {
-     "v": 239.3,
-     "rank": 14
+     "v": 228.1,
+     "rank": 18
     },
     "rush_yds": {
-     "v": 148.2,
-     "rank": 2
+     "v": 123.8,
+     "rank": 11
     },
     "qb_rush": {
-     "v": 35.5,
-     "rank": 2
+     "v": 18.2,
+     "rank": 14
     },
     "rb_yds": {
+     "v": 128.1,
+     "rank": 15
+    },
+    "wr_yds": {
      "v": 146.6,
-     "rank": 6
-    },
-    "wr_yds": {
-     "v": 139.5,
-     "rank": 19
-    },
-    "te_yds": {
-     "v": 60.9,
-     "rank": 9
-    },
-    "rz_trips": {
-     "v": 4.08,
-     "rank": 1
-    },
-    "epa": {
-     "v": 0.115,
-     "rank": 3
-    },
-    "success": {
-     "v": 0.49,
-     "rank": 4
-    },
-    "explosive": {
-     "v": 4.15,
-     "rank": 3
-    }
-   },
-   "def": {
-    "points": {
-     "v": 21.6,
-     "rank": 13
-    },
-    "tds": {
-     "v": 2.31,
-     "rank": 14
-    },
-    "yds": {
-     "v": 340.7,
-     "rank": 10
-    },
-    "pass_yds": {
-     "v": 240.8,
-     "rank": 21
-    },
-    "rush_yds": {
-     "v": 99.9,
-     "rank": 8
-    },
-    "qb_rush": {
-     "v": 13.2,
-     "rank": 9
-    },
-    "rb_yds": {
-     "v": 117.2,
-     "rank": 12
-    },
-    "wr_yds": {
-     "v": 142.0,
-     "rank": 10
-    },
-    "te_yds": {
-     "v": 62.2,
-     "rank": 26
-    },
-    "rz_trips": {
-     "v": 3.38,
-     "rank": 18
-    },
-    "epa": {
-     "v": 0.002,
-     "rank": 13
-    },
-    "success": {
-     "v": 0.46,
-     "rank": 24
-    },
-    "explosive": {
-     "v": 3.77,
-     "rank": 23
-    }
-   }
-  },
-  "CAR": {
-   "games": 13,
-   "off": {
-    "points": {
-     "v": 27.8,
-     "rank": 5
-    },
-    "tds": {
-     "v": 3.31,
-     "rank": 5
-    },
-    "yds": {
-     "v": 391.8,
-     "rank": 3
-    },
-    "pass_yds": {
-     "v": 274.5,
-     "rank": 4
-    },
-    "rush_yds": {
-     "v": 117.3,
-     "rank": 14
-    },
-    "qb_rush": {
-     "v": 7.2,
-     "rank": 28
-    },
-    "rb_yds": {
-     "v": 144.5,
-     "rank": 8
-    },
-    "wr_yds": {
-     "v": 160.5,
-     "rank": 10
-    },
-    "te_yds": {
-     "v": 79.5,
-     "rank": 4
-    },
-    "rz_trips": {
-     "v": 4.08,
-     "rank": 1
-    },
-    "epa": {
-     "v": 0.08,
-     "rank": 8
-    },
-    "success": {
-     "v": 0.449,
-     "rank": 12
-    },
-    "explosive": {
-     "v": 4.08,
-     "rank": 5
-    }
-   },
-   "def": {
-    "points": {
-     "v": 27.2,
-     "rank": 27
-    },
-    "tds": {
-     "v": 3.15,
-     "rank": 28
-    },
-    "yds": {
-     "v": 376.9,
-     "rank": 27
-    },
-    "pass_yds": {
-     "v": 251.5,
-     "rank": 29
-    },
-    "rush_yds": {
-     "v": 125.5,
-     "rank": 23
-    },
-    "qb_rush": {
-     "v": 17.6,
-     "rank": 17
-    },
-    "rb_yds": {
-     "v": 137.2,
-     "rank": 22
-    },
-    "wr_yds": {
-     "v": 165.0,
-     "rank": 25
-    },
-    "te_yds": {
-     "v": 52.8,
-     "rank": 18
-    },
-    "rz_trips": {
-     "v": 3.08,
-     "rank": 12
-    },
-    "epa": {
-     "v": 0.04,
-     "rank": 21
-    },
-    "success": {
-     "v": 0.442,
-     "rank": 16
-    },
-    "explosive": {
-     "v": 3.62,
-     "rank": 14
-    }
-   }
-  },
-  "CHI": {
-   "games": 13,
-   "off": {
-    "points": {
-     "v": 27.5,
-     "rank": 7
-    },
-    "tds": {
-     "v": 3.08,
-     "rank": 6
-    },
-    "yds": {
-     "v": 391.2,
-     "rank": 4
-    },
-    "pass_yds": {
-     "v": 253.2,
-     "rank": 10
-    },
-    "rush_yds": {
-     "v": 137.9,
-     "rank": 5
-    },
-    "qb_rush": {
-     "v": 18.1,
-     "rank": 13
-    },
-    "rb_yds": {
-     "v": 145.1,
-     "rank": 7
-    },
-    "wr_yds": {
-     "v": 167.9,
-     "rank": 7
-    },
-    "te_yds": {
-     "v": 50.6,
-     "rank": 18
-    },
-    "rz_trips": {
-     "v": 3.69,
-     "rank": 7
-    },
-    "epa": {
-     "v": 0.04,
-     "rank": 11
-    },
-    "success": {
-     "v": 0.457,
-     "rank": 11
-    },
-    "explosive": {
-     "v": 4.23,
-     "rank": 2
-    }
-   },
-   "def": {
-    "points": {
-     "v": 20.3,
-     "rank": 9
-    },
-    "tds": {
-     "v": 2.23,
-     "rank": 12
-    },
-    "yds": {
-     "v": 347.5,
-     "rank": 14
-    },
-    "pass_yds": {
-     "v": 239.9,
-     "rank": 19
-    },
-    "rush_yds": {
-     "v": 107.6,
-     "rank": 12
-    },
-    "qb_rush": {
-     "v": 17.2,
-     "rank": 16
-    },
-    "rb_yds": {
-     "v": 124.2,
-     "rank": 16
-    },
-    "wr_yds": {
-     "v": 155.8,
-     "rank": 23
-    },
-    "te_yds": {
-     "v": 46.2,
-     "rank": 11
-    },
-    "rz_trips": {
-     "v": 2.85,
-     "rank": 8
-    },
-    "epa": {
-     "v": -0.044,
-     "rank": 8
-    },
-    "success": {
-     "v": 0.41,
-     "rank": 6
-    },
-    "explosive": {
-     "v": 3.69,
-     "rank": 21
-    }
-   }
-  },
-  "CIN": {
-   "games": 13,
-   "off": {
-    "points": {
-     "v": 27.5,
-     "rank": 7
-    },
-    "tds": {
-     "v": 3.08,
-     "rank": 6
-    },
-    "yds": {
-     "v": 377.0,
-     "rank": 9
-    },
-    "pass_yds": {
-     "v": 290.9,
-     "rank": 1
-    },
-    "rush_yds": {
-     "v": 86.1,
-     "rank": 30
-    },
-    "qb_rush": {
-     "v": 11.3,
-     "rank": 24
-    },
-    "rb_yds": {
-     "v": 111.5,
-     "rank": 21
-    },
-    "wr_yds": {
-     "v": 197.9,
-     "rank": 3
-    },
-    "te_yds": {
-     "v": 53.1,
-     "rank": 15
-    },
-    "rz_trips": {
-     "v": 3.77,
-     "rank": 5
-    },
-    "epa": {
-     "v": 0.099,
-     "rank": 6
-    },
-    "success": {
-     "v": 0.487,
-     "rank": 6
-    },
-    "explosive": {
-     "v": 3.38,
-     "rank": 19
-    }
-   },
-   "def": {
-    "points": {
-     "v": 20.8,
-     "rank": 11
-    },
-    "tds": {
-     "v": 2.0,
-     "rank": 7
-    },
-    "yds": {
-     "v": 363.6,
-     "rank": 25
-    },
-    "pass_yds": {
-     "v": 239.5,
-     "rank": 17
-    },
-    "rush_yds": {
-     "v": 124.2,
-     "rank": 22
-    },
-    "qb_rush": {
-     "v": 33.1,
-     "rank": 32
-    },
-    "rb_yds": {
-     "v": 116.6,
-     "rank": 11
-    },
-    "wr_yds": {
-     "v": 134.9,
-     "rank": 7
-    },
-    "te_yds": {
-     "v": 73.5,
-     "rank": 32
-    },
-    "rz_trips": {
-     "v": 3.54,
-     "rank": 21
-    },
-    "epa": {
-     "v": 0.007,
-     "rank": 14
-    },
-    "success": {
-     "v": 0.451,
-     "rank": 19
-    },
-    "explosive": {
-     "v": 4.62,
-     "rank": 30
-    }
-   }
-  },
-  "CLE": {
-   "games": 13,
-   "off": {
-    "points": {
-     "v": 19.6,
-     "rank": 26
-    },
-    "tds": {
-     "v": 1.92,
-     "rank": 25
-    },
-    "yds": {
-     "v": 349.1,
-     "rank": 15
-    },
-    "pass_yds": {
-     "v": 240.8,
-     "rank": 13
-    },
-    "rush_yds": {
-     "v": 108.2,
-     "rank": 19
-    },
-    "qb_rush": {
-     "v": 32.9,
-     "rank": 3
-    },
-    "rb_yds": {
-     "v": 113.8,
-     "rank": 20
-    },
-    "wr_yds": {
-     "v": 140.1,
-     "rank": 18
-    },
-    "te_yds": {
-     "v": 59.1,
-     "rank": 11
-    },
-    "rz_trips": {
-     "v": 2.77,
-     "rank": 27
-    },
-    "epa": {
-     "v": -0.016,
-     "rank": 20
-    },
-    "success": {
-     "v": 0.437,
-     "rank": 17
-    },
-    "explosive": {
-     "v": 3.69,
-     "rank": 14
-    }
-   },
-   "def": {
-    "points": {
-     "v": 19.9,
-     "rank": 8
-    },
-    "tds": {
-     "v": 2.08,
-     "rank": 10
-    },
-    "yds": {
-     "v": 337.3,
-     "rank": 9
-    },
-    "pass_yds": {
-     "v": 226.6,
-     "rank": 8
-    },
-    "rush_yds": {
-     "v": 110.7,
-     "rank": 16
-    },
-    "qb_rush": {
-     "v": 12.4,
-     "rank": 7
-    },
-    "rb_yds": {
-     "v": 123.9,
-     "rank": 15
-    },
-    "wr_yds": {
-     "v": 146.2,
      "rank": 14
     },
     "te_yds": {
-     "v": 52.7,
-     "rank": 17
-    },
-    "rz_trips": {
-     "v": 2.92,
-     "rank": 10
-    },
-    "epa": {
-     "v": -0.025,
-     "rank": 10
-    },
-    "success": {
-     "v": 0.416,
-     "rank": 7
-    },
-    "explosive": {
-     "v": 3.62,
-     "rank": 14
-    }
-   }
-  },
-  "DAL": {
-   "games": 13,
-   "off": {
-    "points": {
-     "v": 29.6,
-     "rank": 3
-    },
-    "tds": {
-     "v": 3.46,
-     "rank": 2
-    },
-    "yds": {
-     "v": 382.1,
-     "rank": 8
-    },
-    "pass_yds": {
-     "v": 273.3,
-     "rank": 5
-    },
-    "rush_yds": {
-     "v": 108.8,
-     "rank": 18
-    },
-    "qb_rush": {
-     "v": 12.5,
-     "rank": 20
-    },
-    "rb_yds": {
-     "v": 109.2,
-     "rank": 24
-    },
-    "wr_yds": {
-     "v": 221.0,
-     "rank": 1
-    },
-    "te_yds": {
-     "v": 34.2,
-     "rank": 29
-    },
-    "rz_trips": {
-     "v": 4.0,
-     "rank": 3
-    },
-    "epa": {
-     "v": 0.112,
-     "rank": 5
-    },
-    "success": {
-     "v": 0.491,
-     "rank": 3
-    },
-    "explosive": {
-     "v": 3.77,
-     "rank": 12
-    }
-   },
-   "def": {
-    "points": {
-     "v": 29.8,
-     "rank": 31
-    },
-    "tds": {
-     "v": 3.38,
-     "rank": 31
-    },
-    "yds": {
-     "v": 399.3,
-     "rank": 31
-    },
-    "pass_yds": {
-     "v": 249.1,
-     "rank": 27
-    },
-    "rush_yds": {
-     "v": 150.2,
-     "rank": 32
-    },
-    "qb_rush": {
-     "v": 23.0,
-     "rank": 30
-    },
-    "rb_yds": {
-     "v": 149.3,
-     "rank": 31
-    },
-    "wr_yds": {
-     "v": 168.5,
-     "rank": 30
-    },
-    "te_yds": {
-     "v": 45.2,
-     "rank": 9
-    },
-    "rz_trips": {
-     "v": 3.92,
-     "rank": 27
-    },
-    "epa": {
-     "v": 0.119,
-     "rank": 31
-    },
-    "success": {
-     "v": 0.486,
-     "rank": 30
-    },
-    "explosive": {
-     "v": 4.85,
-     "rank": 32
-    }
-   }
-  },
-  "DEN": {
-   "games": 13,
-   "off": {
-    "points": {
-     "v": 23.5,
-     "rank": 14
-    },
-    "tds": {
-     "v": 2.38,
-     "rank": 17
-    },
-    "yds": {
-     "v": 303.6,
-     "rank": 30
-    },
-    "pass_yds": {
-     "v": 208.5,
-     "rank": 27
-    },
-    "rush_yds": {
-     "v": 95.2,
-     "rank": 27
-    },
-    "qb_rush": {
-     "v": 11.4,
-     "rank": 23
-    },
-    "rb_yds": {
-     "v": 125.9,
-     "rank": 16
-    },
-    "wr_yds": {
-     "v": 126.0,
-     "rank": 28
-    },
-    "te_yds": {
-     "v": 33.5,
-     "rank": 30
-    },
-    "rz_trips": {
-     "v": 3.08,
-     "rank": 20
-    },
-    "epa": {
-     "v": -0.003,
-     "rank": 19
-    },
-    "success": {
-     "v": 0.408,
-     "rank": 28
-    },
-    "explosive": {
-     "v": 2.85,
-     "rank": 27
-    }
-   },
-   "def": {
-    "points": {
-     "v": 20.7,
-     "rank": 10
-    },
-    "tds": {
-     "v": 2.0,
-     "rank": 7
-    },
-    "yds": {
-     "v": 350.5,
-     "rank": 17
-    },
-    "pass_yds": {
-     "v": 230.1,
-     "rank": 12
-    },
-    "rush_yds": {
-     "v": 120.5,
-     "rank": 19
-    },
-    "qb_rush": {
-     "v": 18.2,
-     "rank": 20
-    },
-    "rb_yds": {
-     "v": 138.7,
-     "rank": 23
-    },
-    "wr_yds": {
-     "v": 127.5,
-     "rank": 6
-    },
-    "te_yds": {
-     "v": 61.7,
-     "rank": 25
-    },
-    "rz_trips": {
-     "v": 2.85,
-     "rank": 8
-    },
-    "epa": {
-     "v": -0.022,
-     "rank": 11
-    },
-    "success": {
-     "v": 0.403,
-     "rank": 4
-    },
-    "explosive": {
-     "v": 3.62,
-     "rank": 14
-    }
-   }
-  },
-  "DET": {
-   "games": 13,
-   "off": {
-    "points": {
-     "v": 28.8,
-     "rank": 4
-    },
-    "tds": {
-     "v": 3.38,
-     "rank": 4
-    },
-    "yds": {
-     "v": 413.5,
-     "rank": 1
-    },
-    "pass_yds": {
-     "v": 277.0,
-     "rank": 3
-    },
-    "rush_yds": {
-     "v": 136.5,
-     "rank": 6
-    },
-    "qb_rush": {
-     "v": 5.5,
-     "rank": 30
-    },
-    "rb_yds": {
-     "v": 178.4,
-     "rank": 1
-    },
-    "wr_yds": {
-     "v": 170.2,
-     "rank": 5
-    },
-    "te_yds": {
-     "v": 55.0,
+     "v": 55.9,
      "rank": 14
     },
     "rz_trips": {
-     "v": 4.0,
-     "rank": 3
-    },
-    "epa": {
-     "v": 0.126,
-     "rank": 2
-    },
-    "success": {
-     "v": 0.505,
-     "rank": 2
-    },
-    "explosive": {
-     "v": 4.08,
-     "rank": 5
-    }
-   },
-   "def": {
-    "points": {
-     "v": 22.7,
-     "rank": 16
-    },
-    "tds": {
-     "v": 2.85,
-     "rank": 22
-    },
-    "yds": {
-     "v": 357.6,
-     "rank": 21
-    },
-    "pass_yds": {
-     "v": 264.2,
-     "rank": 31
-    },
-    "rush_yds": {
-     "v": 93.4,
-     "rank": 5
-    },
-    "qb_rush": {
-     "v": 21.5,
-     "rank": 28
-    },
-    "rb_yds": {
-     "v": 112.2,
-     "rank": 6
-    },
-    "wr_yds": {
-     "v": 149.7,
-     "rank": 18
-    },
-    "te_yds": {
-     "v": 70.9,
-     "rank": 30
-    },
-    "rz_trips": {
-     "v": 3.46,
-     "rank": 19
-    },
-    "epa": {
-     "v": 0.046,
-     "rank": 25
-    },
-    "success": {
-     "v": 0.461,
-     "rank": 26
-    },
-    "explosive": {
-     "v": 4.08,
-     "rank": 26
-    }
-   }
-  },
-  "GB": {
-   "games": 13,
-   "off": {
-    "points": {
-     "v": 23.8,
-     "rank": 12
-    },
-    "tds": {
-     "v": 2.69,
-     "rank": 11
-    },
-    "yds": {
-     "v": 356.5,
-     "rank": 13
-    },
-    "pass_yds": {
-     "v": 281.9,
-     "rank": 2
-    },
-    "rush_yds": {
-     "v": 74.6,
-     "rank": 32
-    },
-    "qb_rush": {
-     "v": 3.5,
-     "rank": 31
-    },
-    "rb_yds": {
-     "v": 89.2,
-     "rank": 31
-    },
-    "wr_yds": {
-     "v": 206.8,
-     "rank": 2
-    },
-    "te_yds": {
-     "v": 46.0,
-     "rank": 20
-    },
-    "rz_trips": {
-     "v": 3.54,
-     "rank": 10
-    },
-    "epa": {
-     "v": 0.029,
-     "rank": 12
-    },
-    "success": {
-     "v": 0.43,
-     "rank": 19
-    },
-    "explosive": {
-     "v": 4.77,
-     "rank": 1
-    }
-   },
-   "def": {
-    "points": {
-     "v": 23.6,
-     "rank": 18
-    },
-    "tds": {
-     "v": 2.85,
-     "rank": 22
-    },
-    "yds": {
-     "v": 349.8,
-     "rank": 16
-    },
-    "pass_yds": {
-     "v": 215.7,
-     "rank": 6
-    },
-    "rush_yds": {
-     "v": 134.1,
-     "rank": 29
-    },
-    "qb_rush": {
-     "v": 15.4,
-     "rank": 11
-    },
-    "rb_yds": {
-     "v": 145.5,
-     "rank": 28
-    },
-    "wr_yds": {
-     "v": 146.1,
-     "rank": 13
-    },
-    "te_yds": {
-     "v": 38.9,
-     "rank": 2
-    },
-    "rz_trips": {
-     "v": 3.92,
-     "rank": 27
-    },
-    "epa": {
-     "v": -0.009,
-     "rank": 12
-    },
-    "success": {
-     "v": 0.46,
-     "rank": 25
-    },
-    "explosive": {
-     "v": 3.15,
-     "rank": 7
-    }
-   }
-  },
-  "HOU": {
-   "games": 13,
-   "off": {
-    "points": {
-     "v": 24.2,
-     "rank": 10
-    },
-    "tds": {
-     "v": 2.46,
-     "rank": 14
-    },
-    "yds": {
-     "v": 360.2,
-     "rank": 10
-    },
-    "pass_yds": {
-     "v": 270.1,
-     "rank": 6
-    },
-    "rush_yds": {
-     "v": 90.1,
-     "rank": 28
-    },
-    "qb_rush": {
-     "v": 14.8,
-     "rank": 17
-    },
-    "rb_yds": {
-     "v": 94.8,
-     "rank": 30
-    },
-    "wr_yds": {
-     "v": 194.1,
-     "rank": 4
-    },
-    "te_yds": {
-     "v": 49.3,
-     "rank": 19
-    },
-    "rz_trips": {
-     "v": 3.54,
-     "rank": 10
-    },
-    "epa": {
-     "v": 0.04,
-     "rank": 10
-    },
-    "success": {
-     "v": 0.423,
-     "rank": 21
-    },
-    "explosive": {
-     "v": 3.85,
-     "rank": 10
-    }
-   },
-   "def": {
-    "points": {
-     "v": 21.5,
-     "rank": 12
-    },
-    "tds": {
-     "v": 2.23,
-     "rank": 12
-    },
-    "yds": {
-     "v": 349.5,
-     "rank": 15
-    },
-    "pass_yds": {
-     "v": 240.6,
-     "rank": 20
-    },
-    "rush_yds": {
-     "v": 108.8,
-     "rank": 14
-    },
-    "qb_rush": {
-     "v": 15.7,
-     "rank": 12
-    },
-    "rb_yds": {
-     "v": 117.2,
-     "rank": 13
-    },
-    "wr_yds": {
-     "v": 161.0,
-     "rank": 24
-    },
-    "te_yds": {
-     "v": 49.5,
-     "rank": 15
-    },
-    "rz_trips": {
-     "v": 3.08,
-     "rank": 12
-    },
-    "epa": {
-     "v": 0.007,
-     "rank": 15
-    },
-    "success": {
-     "v": 0.416,
-     "rank": 8
-    },
-    "explosive": {
-     "v": 4.23,
-     "rank": 29
-    }
-   }
-  },
-  "IND": {
-   "games": 13,
-   "off": {
-    "points": {
-     "v": 20.6,
-     "rank": 22
-    },
-    "tds": {
-     "v": 1.92,
-     "rank": 25
-    },
-    "yds": {
-     "v": 309.5,
-     "rank": 29
-    },
-    "pass_yds": {
-     "v": 183.8,
-     "rank": 32
-    },
-    "rush_yds": {
-     "v": 125.6,
-     "rank": 9
-    },
-    "qb_rush": {
-     "v": 17.4,
-     "rank": 15
-    },
-    "rb_yds": {
-     "v": 130.6,
-     "rank": 13
-    },
-    "wr_yds": {
-     "v": 120.8,
-     "rank": 29
-    },
-    "te_yds": {
-     "v": 36.5,
-     "rank": 27
-    },
-    "rz_trips": {
-     "v": 2.62,
-     "rank": 29
-    },
-    "epa": {
-     "v": -0.08,
-     "rank": 29
-    },
-    "success": {
-     "v": 0.418,
-     "rank": 25
-    },
-    "explosive": {
-     "v": 2.92,
-     "rank": 26
-    }
-   },
-   "def": {
-    "points": {
-     "v": 25.5,
-     "rank": 21
-    },
-    "tds": {
-     "v": 2.54,
-     "rank": 16
-    },
-    "yds": {
-     "v": 359.1,
-     "rank": 23
-    },
-    "pass_yds": {
-     "v": 228.2,
-     "rank": 10
-    },
-    "rush_yds": {
-     "v": 130.9,
-     "rank": 27
-    },
-    "qb_rush": {
-     "v": 18.1,
-     "rank": 19
-    },
-    "rb_yds": {
-     "v": 139.5,
-     "rank": 24
-    },
-    "wr_yds": {
-     "v": 146.5,
-     "rank": 15
-    },
-    "te_yds": {
-     "v": 45.0,
-     "rank": 8
-    },
-    "rz_trips": {
-     "v": 2.46,
-     "rank": 3
-    },
-    "epa": {
-     "v": 0.024,
-     "rank": 18
-    },
-    "success": {
-     "v": 0.428,
-     "rank": 12
-    },
-    "explosive": {
-     "v": 4.08,
-     "rank": 26
-    }
-   }
-  },
-  "JAX": {
-   "games": 13,
-   "off": {
-    "points": {
-     "v": 27.7,
-     "rank": 6
-    },
-    "tds": {
      "v": 3.0,
-     "rank": 8
-    },
-    "yds": {
-     "v": 358.2,
-     "rank": 12
-    },
-    "pass_yds": {
-     "v": 244.2,
-     "rank": 11
-    },
-    "rush_yds": {
-     "v": 114.0,
-     "rank": 16
-    },
-    "qb_rush": {
-     "v": 13.1,
-     "rank": 18
-    },
-    "rb_yds": {
-     "v": 124.5,
-     "rank": 17
-    },
-    "wr_yds": {
-     "v": 155.4,
-     "rank": 11
-    },
-    "te_yds": {
-     "v": 52.4,
-     "rank": 17
-    },
-    "rz_trips": {
-     "v": 3.54,
-     "rank": 10
-    },
-    "epa": {
-     "v": 0.08,
-     "rank": 7
-    },
-    "success": {
-     "v": 0.465,
-     "rank": 8
-    },
-    "explosive": {
-     "v": 3.92,
-     "rank": 9
-    }
-   },
-   "def": {
-    "points": {
-     "v": 17.2,
-     "rank": 4
-    },
-    "tds": {
-     "v": 1.69,
-     "rank": 6
-    },
-    "yds": {
-     "v": 323.4,
-     "rank": 7
-    },
-    "pass_yds": {
-     "v": 233.0,
-     "rank": 13
-    },
-    "rush_yds": {
-     "v": 90.4,
-     "rank": 4
-    },
-    "qb_rush": {
-     "v": 18.2,
-     "rank": 24
-    },
-    "rb_yds": {
-     "v": 97.6,
-     "rank": 2
-    },
-    "wr_yds": {
-     "v": 168.4,
-     "rank": 29
-    },
-    "te_yds": {
-     "v": 33.5,
-     "rank": 1
-    },
-    "rz_trips": {
-     "v": 2.46,
-     "rank": 3
-    },
-    "epa": {
-     "v": -0.097,
-     "rank": 1
-    },
-    "success": {
-     "v": 0.403,
-     "rank": 3
-    },
-    "explosive": {
-     "v": 3.0,
-     "rank": 6
-    }
-   }
-  },
-  "KC": {
-   "games": 13,
-   "off": {
-    "points": {
-     "v": 24.5,
-     "rank": 9
-    },
-    "tds": {
-     "v": 2.85,
-     "rank": 9
-    },
-    "yds": {
-     "v": 387.6,
-     "rank": 5
-    },
-    "pass_yds": {
-     "v": 264.7,
-     "rank": 7
-    },
-    "rush_yds": {
-     "v": 122.9,
-     "rank": 12
-    },
-    "qb_rush": {
-     "v": 12.3,
-     "rank": 21
-    },
-    "rb_yds": {
-     "v": 158.1,
-     "rank": 3
-    },
-    "wr_yds": {
-     "v": 131.5,
-     "rank": 23
-    },
-    "te_yds": {
-     "v": 84.5,
-     "rank": 2
-    },
-    "rz_trips": {
-     "v": 3.46,
-     "rank": 13
-    },
-    "epa": {
-     "v": 0.115,
-     "rank": 4
-    },
-    "success": {
-     "v": 0.489,
-     "rank": 5
-    },
-    "explosive": {
-     "v": 3.69,
-     "rank": 14
-    }
-   },
-   "def": {
-    "points": {
-     "v": 16.6,
-     "rank": 3
-    },
-    "tds": {
-     "v": 1.38,
-     "rank": 1
-    },
-    "yds": {
-     "v": 309.2,
-     "rank": 4
-    },
-    "pass_yds": {
-     "v": 202.2,
-     "rank": 3
-    },
-    "rush_yds": {
-     "v": 107.0,
-     "rank": 11
-    },
-    "qb_rush": {
-     "v": 18.2,
-     "rank": 20
-    },
-    "rb_yds": {
-     "v": 113.6,
-     "rank": 7
-    },
-    "wr_yds": {
-     "v": 108.8,
-     "rank": 2
-    },
-    "te_yds": {
-     "v": 60.8,
-     "rank": 24
-    },
-    "rz_trips": {
-     "v": 2.69,
-     "rank": 6
-    },
-    "epa": {
-     "v": -0.082,
-     "rank": 3
-    },
-    "success": {
-     "v": 0.408,
-     "rank": 5
-    },
-    "explosive": {
-     "v": 2.54,
-     "rank": 2
-    }
-   }
-  },
-  "LA": {
-   "games": 13,
-   "off": {
-    "points": {
-     "v": 22.8,
-     "rank": 16
-    },
-    "tds": {
-     "v": 2.62,
-     "rank": 12
-    },
-    "yds": {
-     "v": 383.1,
-     "rank": 7
-    },
-    "pass_yds": {
-     "v": 241.4,
-     "rank": 12
-    },
-    "rush_yds": {
-     "v": 141.7,
-     "rank": 3
-    },
-    "qb_rush": {
-     "v": 3.5,
-     "rank": 31
-    },
-    "rb_yds": {
-     "v": 168.8,
-     "rank": 2
-    },
-    "wr_yds": {
-     "v": 145.1,
-     "rank": 14
-    },
-    "te_yds": {
-     "v": 61.5,
-     "rank": 7
-    },
-    "rz_trips": {
-     "v": 3.77,
-     "rank": 5
-    },
-    "epa": {
-     "v": 0.053,
-     "rank": 9
-    },
-    "success": {
-     "v": 0.486,
-     "rank": 7
-    },
-    "explosive": {
-     "v": 3.23,
-     "rank": 23
-    }
-   },
-   "def": {
-    "points": {
-     "v": 18.8,
-     "rank": 6
-    },
-    "tds": {
-     "v": 1.54,
-     "rank": 3
-    },
-    "yds": {
-     "v": 306.4,
-     "rank": 3
-    },
-    "pass_yds": {
-     "v": 209.2,
-     "rank": 4
-    },
-    "rush_yds": {
-     "v": 97.2,
-     "rank": 7
-    },
-    "qb_rush": {
-     "v": 21.5,
-     "rank": 29
-    },
-    "rb_yds": {
-     "v": 116.3,
-     "rank": 9
-    },
-    "wr_yds": {
-     "v": 122.4,
-     "rank": 4
-    },
-    "te_yds": {
-     "v": 42.3,
-     "rank": 3
-    },
-    "rz_trips": {
-     "v": 2.69,
-     "rank": 6
-    },
-    "epa": {
-     "v": -0.062,
-     "rank": 5
-    },
-    "success": {
-     "v": 0.418,
-     "rank": 9
-    },
-    "explosive": {
-     "v": 2.69,
-     "rank": 3
-    }
-   }
-  },
-  "LAC": {
-   "games": 13,
-   "off": {
-    "points": {
-     "v": 17.8,
-     "rank": 31
-    },
-    "tds": {
-     "v": 1.69,
-     "rank": 29
-    },
-    "yds": {
-     "v": 313.0,
-     "rank": 28
-    },
-    "pass_yds": {
-     "v": 193.5,
-     "rank": 28
-    },
-    "rush_yds": {
-     "v": 119.5,
-     "rank": 13
-    },
-    "qb_rush": {
-     "v": 28.6,
-     "rank": 4
-    },
-    "rb_yds": {
-     "v": 116.6,
-     "rank": 19
-    },
-    "wr_yds": {
-     "v": 126.2,
-     "rank": 27
-    },
-    "te_yds": {
-     "v": 40.5,
      "rank": 22
     },
-    "rz_trips": {
-     "v": 2.62,
-     "rank": 29
-    },
     "epa": {
-     "v": -0.113,
-     "rank": 32
+     "v": -0.011,
+     "rank": 20
     },
     "success": {
-     "v": 0.391,
-     "rank": 30
+     "v": 0.44,
+     "rank": 16
     },
     "explosive": {
-     "v": 2.85,
-     "rank": 27
+     "v": 3.64,
+     "rank": 13
     }
    },
    "def": {
@@ -2033,219 +368,1662 @@
      "rank": 23
     },
     "tds": {
-     "v": 2.85,
-     "rank": 22
-    },
-    "yds": {
-     "v": 357.7,
-     "rank": 22
-    },
-    "pass_yds": {
-     "v": 237.8,
-     "rank": 16
-    },
-    "rush_yds": {
-     "v": 119.9,
-     "rank": 18
-    },
-    "qb_rush": {
-     "v": 12.5,
-     "rank": 8
-    },
-    "rb_yds": {
-     "v": 131.1,
-     "rank": 21
-    },
-    "wr_yds": {
-     "v": 145.2,
-     "rank": 12
-    },
-    "te_yds": {
-     "v": 66.0,
-     "rank": 29
-    },
-    "rz_trips": {
-     "v": 3.92,
-     "rank": 27
-    },
-    "epa": {
-     "v": 0.046,
-     "rank": 24
-    },
-    "success": {
-     "v": 0.443,
+     "v": 2.64,
      "rank": 17
     },
+    "yds": {
+     "v": 347.1,
+     "rank": 14
+    },
+    "pass_yds": {
+     "v": 244.4,
+     "rank": 25
+    },
+    "rush_yds": {
+     "v": 102.7,
+     "rank": 10
+    },
+    "qb_rush": {
+     "v": 17.9,
+     "rank": 20
+    },
+    "rb_yds": {
+     "v": 105.8,
+     "rank": 4
+    },
+    "wr_yds": {
+     "v": 164.5,
+     "rank": 27
+    },
+    "te_yds": {
+     "v": 57.6,
+     "rank": 21
+    },
+    "rz_trips": {
+     "v": 3.57,
+     "rank": 23
+    },
+    "epa": {
+     "v": 0.02,
+     "rank": 17
+    },
+    "success": {
+     "v": 0.447,
+     "rank": 18
+    },
     "explosive": {
-     "v": 3.31,
-     "rank": 11
+     "v": 3.36,
+     "rank": 12
     }
    }
   },
-  "LV": {
-   "games": 13,
+  "BUF": {
+   "games": 14,
    "off": {
     "points": {
-     "v": 23.8,
-     "rank": 12
+     "v": 30.3,
+     "rank": 2
     },
     "tds": {
-     "v": 2.38,
-     "rank": 17
+     "v": 3.5,
+     "rank": 2
     },
     "yds": {
-     "v": 335.9,
-     "rank": 22
+     "v": 393.1,
+     "rank": 5
     },
     "pass_yds": {
-     "v": 253.3,
-     "rank": 9
+     "v": 243.4,
+     "rank": 11
     },
     "rush_yds": {
-     "v": 82.6,
-     "rank": 31
-    },
-    "qb_rush": {
-     "v": 7.8,
-     "rank": 27
-    },
-    "rb_yds": {
-     "v": 128.0,
-     "rank": 15
-    },
-    "wr_yds": {
-     "v": 97.5,
-     "rank": 32
-    },
-    "te_yds": {
-     "v": 103.4,
+     "v": 149.7,
      "rank": 1
     },
-    "rz_trips": {
-     "v": 3.69,
+    "qb_rush": {
+     "v": 36.4,
+     "rank": 2
+    },
+    "rb_yds": {
+     "v": 145.9,
      "rank": 7
     },
+    "wr_yds": {
+     "v": 148.5,
+     "rank": 12
+    },
+    "te_yds": {
+     "v": 57.0,
+     "rank": 12
+    },
+    "rz_trips": {
+     "v": 4.0,
+     "rank": 1
+    },
     "epa": {
-     "v": -0.017,
-     "rank": 21
+     "v": 0.126,
+     "rank": 2
     },
     "success": {
-     "v": 0.414,
-     "rank": 27
+     "v": 0.489,
+     "rank": 6
     },
     "explosive": {
-     "v": 3.62,
-     "rank": 18
+     "v": 4.36,
+     "rank": 3
     }
    },
    "def": {
     "points": {
-     "v": 29.3,
-     "rank": 30
+     "v": 22.1,
+     "rank": 13
     },
     "tds": {
-     "v": 3.46,
-     "rank": 32
+     "v": 2.43,
+     "rank": 14
     },
     "yds": {
-     "v": 392.1,
-     "rank": 30
+     "v": 352.5,
+     "rank": 17
     },
     "pass_yds": {
-     "v": 249.6,
-     "rank": 28
-    },
-    "rush_yds": {
-     "v": 142.5,
-     "rank": 31
-    },
-    "qb_rush": {
-     "v": 20.8,
-     "rank": 26
-    },
-    "rb_yds": {
-     "v": 145.6,
-     "rank": 29
-    },
-    "wr_yds": {
-     "v": 167.2,
+     "v": 251.5,
      "rank": 27
     },
+    "rush_yds": {
+     "v": 101.0,
+     "rank": 8
+    },
+    "qb_rush": {
+     "v": 15.6,
+     "rank": 13
+    },
+    "rb_yds": {
+     "v": 117.6,
+     "rank": 10
+    },
+    "wr_yds": {
+     "v": 152.2,
+     "rank": 19
+    },
     "te_yds": {
-     "v": 54.5,
-     "rank": 20
+     "v": 60.5,
+     "rank": 23
+    },
+    "rz_trips": {
+     "v": 3.36,
+     "rank": 18
+    },
+    "epa": {
+     "v": 0.02,
+     "rank": 16
+    },
+    "success": {
+     "v": 0.459,
+     "rank": 25
+    },
+    "explosive": {
+     "v": 4.07,
+     "rank": 28
+    }
+   }
+  },
+  "CAR": {
+   "games": 14,
+   "off": {
+    "points": {
+     "v": 29.0,
+     "rank": 4
+    },
+    "tds": {
+     "v": 3.5,
+     "rank": 2
+    },
+    "yds": {
+     "v": 400.4,
+     "rank": 3
+    },
+    "pass_yds": {
+     "v": 280.4,
+     "rank": 2
+    },
+    "rush_yds": {
+     "v": 120.0,
+     "rank": 13
+    },
+    "qb_rush": {
+     "v": 7.3,
+     "rank": 29
+    },
+    "rb_yds": {
+     "v": 145.4,
+     "rank": 8
+    },
+    "wr_yds": {
+     "v": 168.9,
+     "rank": 6
+    },
+    "te_yds": {
+     "v": 78.7,
+     "rank": 4
     },
     "rz_trips": {
      "v": 4.0,
-     "rank": 30
+     "rank": 1
     },
     "epa": {
-     "v": 0.103,
-     "rank": 30
+     "v": 0.101,
+     "rank": 5
     },
     "success": {
-     "v": 0.501,
-     "rank": 32
+     "v": 0.449,
+     "rank": 13
     },
     "explosive": {
-     "v": 4.08,
+     "v": 4.21,
+     "rank": 4
+    }
+   },
+   "def": {
+    "points": {
+     "v": 26.7,
+     "rank": 27
+    },
+    "tds": {
+     "v": 3.07,
+     "rank": 28
+    },
+    "yds": {
+     "v": 376.9,
+     "rank": 28
+    },
+    "pass_yds": {
+     "v": 252.7,
+     "rank": 28
+    },
+    "rush_yds": {
+     "v": 124.1,
+     "rank": 21
+    },
+    "qb_rush": {
+     "v": 16.4,
+     "rank": 14
+    },
+    "rb_yds": {
+     "v": 135.3,
+     "rank": 21
+    },
+    "wr_yds": {
+     "v": 171.1,
+     "rank": 30
+    },
+    "te_yds": {
+     "v": 49.4,
+     "rank": 15
+    },
+    "rz_trips": {
+     "v": 3.07,
+     "rank": 12
+    },
+    "epa": {
+     "v": 0.041,
+     "rank": 24
+    },
+    "success": {
+     "v": 0.446,
+     "rank": 17
+    },
+    "explosive": {
+     "v": 3.57,
+     "rank": 17
+    }
+   }
+  },
+  "CHI": {
+   "games": 14,
+   "off": {
+    "points": {
+     "v": 27.5,
+     "rank": 6
+    },
+    "tds": {
+     "v": 3.14,
+     "rank": 6
+    },
+    "yds": {
+     "v": 399.4,
+     "rank": 4
+    },
+    "pass_yds": {
+     "v": 263.1,
+     "rank": 8
+    },
+    "rush_yds": {
+     "v": 136.3,
+     "rank": 6
+    },
+    "qb_rush": {
+     "v": 20.2,
+     "rank": 12
+    },
+    "rb_yds": {
+     "v": 143.6,
+     "rank": 9
+    },
+    "wr_yds": {
+     "v": 176.3,
+     "rank": 5
+    },
+    "te_yds": {
+     "v": 49.7,
+     "rank": 17
+    },
+    "rz_trips": {
+     "v": 3.64,
+     "rank": 9
+    },
+    "epa": {
+     "v": 0.053,
+     "rank": 10
+    },
+    "success": {
+     "v": 0.456,
+     "rank": 10
+    },
+    "explosive": {
+     "v": 4.5,
+     "rank": 2
+    }
+   },
+   "def": {
+    "points": {
+     "v": 21.3,
+     "rank": 10
+    },
+    "tds": {
+     "v": 2.36,
+     "rank": 13
+    },
+    "yds": {
+     "v": 355.9,
+     "rank": 19
+    },
+    "pass_yds": {
+     "v": 243.9,
+     "rank": 22
+    },
+    "rush_yds": {
+     "v": 112.0,
+     "rank": 13
+    },
+    "qb_rush": {
+     "v": 19.3,
+     "rank": 22
+    },
+    "rb_yds": {
+     "v": 125.1,
+     "rank": 17
+    },
+    "wr_yds": {
+     "v": 163.7,
+     "rank": 26
+    },
+    "te_yds": {
+     "v": 43.3,
+     "rank": 4
+    },
+    "rz_trips": {
+     "v": 2.86,
+     "rank": 8
+    },
+    "epa": {
+     "v": -0.021,
+     "rank": 9
+    },
+    "success": {
+     "v": 0.415,
+     "rank": 7
+    },
+    "explosive": {
+     "v": 3.93,
+     "rank": 24
+    }
+   }
+  },
+  "CIN": {
+   "games": 14,
+   "off": {
+    "points": {
+     "v": 26.9,
+     "rank": 7
+    },
+    "tds": {
+     "v": 3.0,
+     "rank": 7
+    },
+    "yds": {
+     "v": 376.9,
+     "rank": 8
+    },
+    "pass_yds": {
+     "v": 289.4,
+     "rank": 1
+    },
+    "rush_yds": {
+     "v": 87.6,
+     "rank": 30
+    },
+    "qb_rush": {
+     "v": 10.5,
+     "rank": 25
+    },
+    "rb_yds": {
+     "v": 111.4,
+     "rank": 21
+    },
+    "wr_yds": {
+     "v": 201.7,
+     "rank": 3
+    },
+    "te_yds": {
+     "v": 49.6,
+     "rank": 18
+    },
+    "rz_trips": {
+     "v": 3.71,
+     "rank": 7
+    },
+    "epa": {
+     "v": 0.097,
+     "rank": 7
+    },
+    "success": {
+     "v": 0.489,
+     "rank": 5
+    },
+    "explosive": {
+     "v": 3.36,
+     "rank": 20
+    }
+   },
+   "def": {
+    "points": {
+     "v": 22.6,
+     "rank": 15
+    },
+    "tds": {
+     "v": 2.29,
+     "rank": 11
+    },
+    "yds": {
+     "v": 374.2,
+     "rank": 26
+    },
+    "pass_yds": {
+     "v": 247.9,
+     "rank": 26
+    },
+    "rush_yds": {
+     "v": 126.4,
+     "rank": 26
+    },
+    "qb_rush": {
+     "v": 31.4,
+     "rank": 32
+    },
+    "rb_yds": {
+     "v": 119.4,
+     "rank": 12
+    },
+    "wr_yds": {
+     "v": 145.1,
+     "rank": 13
+    },
+    "te_yds": {
+     "v": 73.1,
+     "rank": 32
+    },
+    "rz_trips": {
+     "v": 3.5,
+     "rank": 21
+    },
+    "epa": {
+     "v": 0.035,
+     "rank": 21
+    },
+    "success": {
+     "v": 0.45,
+     "rank": 19
+    },
+    "explosive": {
+     "v": 4.71,
+     "rank": 31
+    }
+   }
+  },
+  "CLE": {
+   "games": 14,
+   "off": {
+    "points": {
+     "v": 19.1,
+     "rank": 27
+    },
+    "tds": {
+     "v": 1.86,
+     "rank": 27
+    },
+    "yds": {
+     "v": 346.0,
+     "rank": 16
+    },
+    "pass_yds": {
+     "v": 238.5,
+     "rank": 13
+    },
+    "rush_yds": {
+     "v": 107.5,
+     "rank": 21
+    },
+    "qb_rush": {
+     "v": 32.1,
+     "rank": 3
+    },
+    "rb_yds": {
+     "v": 113.1,
+     "rank": 20
+    },
+    "wr_yds": {
+     "v": 134.8,
+     "rank": 22
+    },
+    "te_yds": {
+     "v": 63.0,
+     "rank": 8
+    },
+    "rz_trips": {
+     "v": 2.79,
+     "rank": 25
+    },
+    "epa": {
+     "v": -0.022,
+     "rank": 22
+    },
+    "success": {
+     "v": 0.437,
+     "rank": 17
+    },
+    "explosive": {
+     "v": 3.64,
+     "rank": 13
+    }
+   },
+   "def": {
+    "points": {
+     "v": 20.0,
+     "rank": 8
+    },
+    "tds": {
+     "v": 2.14,
+     "rank": 9
+    },
+    "yds": {
+     "v": 335.4,
+     "rank": 9
+    },
+    "pass_yds": {
+     "v": 219.9,
+     "rank": 8
+    },
+    "rush_yds": {
+     "v": 115.5,
+     "rank": 16
+    },
+    "qb_rush": {
+     "v": 12.1,
+     "rank": 7
+    },
+    "rb_yds": {
+     "v": 128.1,
+     "rank": 18
+    },
+    "wr_yds": {
+     "v": 142.9,
+     "rank": 10
+    },
+    "te_yds": {
+     "v": 50.4,
+     "rank": 17
+    },
+    "rz_trips": {
+     "v": 2.93,
+     "rank": 9
+    },
+    "epa": {
+     "v": -0.01,
+     "rank": 12
+    },
+    "success": {
+     "v": 0.415,
+     "rank": 8
+    },
+    "explosive": {
+     "v": 3.57,
+     "rank": 17
+    }
+   }
+  },
+  "DAL": {
+   "games": 14,
+   "off": {
+    "points": {
+     "v": 29.1,
+     "rank": 3
+    },
+    "tds": {
+     "v": 3.43,
+     "rank": 4
+    },
+    "yds": {
+     "v": 375.9,
+     "rank": 9
+    },
+    "pass_yds": {
+     "v": 266.7,
+     "rank": 6
+    },
+    "rush_yds": {
+     "v": 109.2,
+     "rank": 19
+    },
+    "qb_rush": {
+     "v": 15.0,
+     "rank": 16
+    },
+    "rb_yds": {
+     "v": 106.9,
+     "rank": 28
+    },
+    "wr_yds": {
+     "v": 215.4,
+     "rank": 1
+    },
+    "te_yds": {
+     "v": 33.5,
+     "rank": 30
+    },
+    "rz_trips": {
+     "v": 3.93,
+     "rank": 3
+    },
+    "epa": {
+     "v": 0.115,
+     "rank": 4
+    },
+    "success": {
+     "v": 0.495,
+     "rank": 3
+    },
+    "explosive": {
+     "v": 3.79,
+     "rank": 9
+    }
+   },
+   "def": {
+    "points": {
+     "v": 29.8,
+     "rank": 31
+    },
+    "tds": {
+     "v": 3.43,
+     "rank": 31
+    },
+    "yds": {
+     "v": 397.4,
+     "rank": 32
+    },
+    "pass_yds": {
+     "v": 244.1,
+     "rank": 23
+    },
+    "rush_yds": {
+     "v": 153.2,
+     "rank": 32
+    },
+    "qb_rush": {
+     "v": 21.4,
+     "rank": 27
+    },
+    "rb_yds": {
+     "v": 153.1,
+     "rank": 32
+    },
+    "wr_yds": {
+     "v": 160.7,
+     "rank": 25
+    },
+    "te_yds": {
+     "v": 49.1,
+     "rank": 13
+    },
+    "rz_trips": {
+     "v": 4.07,
+     "rank": 31
+    },
+    "epa": {
+     "v": 0.124,
+     "rank": 32
+    },
+    "success": {
+     "v": 0.494,
+     "rank": 31
+    },
+    "explosive": {
+     "v": 4.71,
+     "rank": 31
+    }
+   }
+  },
+  "DEN": {
+   "games": 14,
+   "off": {
+    "points": {
+     "v": 24.1,
+     "rank": 12
+    },
+    "tds": {
+     "v": 2.5,
+     "rank": 14
+    },
+    "yds": {
+     "v": 310.5,
+     "rank": 29
+    },
+    "pass_yds": {
+     "v": 216.9,
+     "rank": 24
+    },
+    "rush_yds": {
+     "v": 93.6,
+     "rank": 27
+    },
+    "qb_rush": {
+     "v": 10.7,
+     "rank": 24
+    },
+    "rb_yds": {
+     "v": 127.3,
+     "rank": 16
+    },
+    "wr_yds": {
+     "v": 129.1,
+     "rank": 24
+    },
+    "te_yds": {
+     "v": 37.0,
+     "rank": 28
+    },
+    "rz_trips": {
+     "v": 3.14,
+     "rank": 19
+    },
+    "epa": {
+     "v": 0.008,
+     "rank": 16
+    },
+    "success": {
+     "v": 0.418,
+     "rank": 24
+    },
+    "explosive": {
+     "v": 3.0,
+     "rank": 25
+    }
+   },
+   "def": {
+    "points": {
+     "v": 21.4,
+     "rank": 11
+    },
+    "tds": {
+     "v": 2.07,
+     "rank": 8
+    },
+    "yds": {
+     "v": 354.2,
+     "rank": 18
+    },
+    "pass_yds": {
+     "v": 229.6,
+     "rank": 11
+    },
+    "rush_yds": {
+     "v": 124.6,
+     "rank": 24
+    },
+    "qb_rush": {
+     "v": 21.9,
+     "rank": 29
+    },
+    "rb_yds": {
+     "v": 142.3,
+     "rank": 27
+    },
+    "wr_yds": {
+     "v": 119.1,
+     "rank": 3
+    },
+    "te_yds": {
+     "v": 66.4,
+     "rank": 29
+    },
+    "rz_trips": {
+     "v": 2.93,
+     "rank": 9
+    },
+    "epa": {
+     "v": -0.015,
+     "rank": 11
+    },
+    "success": {
+     "v": 0.404,
+     "rank": 4
+    },
+    "explosive": {
+     "v": 3.79,
+     "rank": 23
+    }
+   }
+  },
+  "DET": {
+   "games": 14,
+   "off": {
+    "points": {
+     "v": 28.6,
+     "rank": 5
+    },
+    "tds": {
+     "v": 3.29,
+     "rank": 5
+    },
+    "yds": {
+     "v": 405.6,
+     "rank": 1
+    },
+    "pass_yds": {
+     "v": 269.1,
+     "rank": 4
+    },
+    "rush_yds": {
+     "v": 136.4,
+     "rank": 5
+    },
+    "qb_rush": {
+     "v": 5.1,
+     "rank": 31
+    },
+    "rb_yds": {
+     "v": 176.7,
+     "rank": 1
+    },
+    "wr_yds": {
+     "v": 166.6,
+     "rank": 7
+    },
+    "te_yds": {
+     "v": 53.1,
+     "rank": 15
+    },
+    "rz_trips": {
+     "v": 3.86,
+     "rank": 5
+    },
+    "epa": {
+     "v": 0.122,
+     "rank": 3
+    },
+    "success": {
+     "v": 0.497,
+     "rank": 2
+    },
+    "explosive": {
+     "v": 3.93,
+     "rank": 7
+    }
+   },
+   "def": {
+    "points": {
+     "v": 22.8,
+     "rank": 16
+    },
+    "tds": {
+     "v": 2.86,
+     "rank": 24
+    },
+    "yds": {
+     "v": 356.2,
+     "rank": 20
+    },
+    "pass_yds": {
+     "v": 264.1,
+     "rank": 31
+    },
+    "rush_yds": {
+     "v": 92.1,
+     "rank": 5
+    },
+    "qb_rush": {
+     "v": 20.1,
+     "rank": 25
+    },
+    "rb_yds": {
+     "v": 109.9,
+     "rank": 6
+    },
+    "wr_yds": {
+     "v": 152.4,
+     "rank": 20
+    },
+    "te_yds": {
+     "v": 69.6,
+     "rank": 30
+    },
+    "rz_trips": {
+     "v": 3.36,
+     "rank": 18
+    },
+    "epa": {
+     "v": 0.036,
+     "rank": 22
+    },
+    "success": {
+     "v": 0.466,
+     "rank": 27
+    },
+    "explosive": {
+     "v": 4.0,
      "rank": 26
     }
    }
   },
-  "MIA": {
-   "games": 13,
+  "GB": {
+   "games": 14,
    "off": {
     "points": {
-     "v": 15.5,
-     "rank": 32
+     "v": 24.1,
+     "rank": 12
     },
     "tds": {
-     "v": 1.46,
-     "rank": 32
+     "v": 2.79,
+     "rank": 9
     },
     "yds": {
-     "v": 294.4,
-     "rank": 31
-    },
-    "pass_yds": {
-     "v": 190.9,
-     "rank": 30
-    },
-    "rush_yds": {
-     "v": 103.5,
-     "rank": 25
-    },
-    "qb_rush": {
-     "v": 21.2,
+     "v": 358.9,
      "rank": 10
     },
+    "pass_yds": {
+     "v": 277.9,
+     "rank": 3
+    },
+    "rush_yds": {
+     "v": 81.0,
+     "rank": 32
+    },
+    "qb_rush": {
+     "v": 6.6,
+     "rank": 30
+    },
     "rb_yds": {
-     "v": 101.2,
-     "rank": 29
+     "v": 94.4,
+     "rank": 30
     },
     "wr_yds": {
-     "v": 130.1,
-     "rank": 24
+     "v": 203.6,
+     "rank": 2
     },
     "te_yds": {
-     "v": 34.8,
+     "v": 43.6,
+     "rank": 22
+    },
+    "rz_trips": {
+     "v": 3.57,
+     "rank": 11
+    },
+    "epa": {
+     "v": 0.044,
+     "rank": 11
+    },
+    "success": {
+     "v": 0.436,
+     "rank": 18
+    },
+    "explosive": {
+     "v": 4.71,
+     "rank": 1
+    }
+   },
+   "def": {
+    "points": {
+     "v": 22.4,
+     "rank": 14
+    },
+    "tds": {
+     "v": 2.71,
+     "rank": 19
+    },
+    "yds": {
+     "v": 338.4,
+     "rank": 10
+    },
+    "pass_yds": {
+     "v": 208.1,
+     "rank": 5
+    },
+    "rush_yds": {
+     "v": 130.3,
+     "rank": 27
+    },
+    "qb_rush": {
+     "v": 17.0,
+     "rank": 16
+    },
+    "rb_yds": {
+     "v": 138.1,
+     "rank": 24
+    },
+    "wr_yds": {
+     "v": 141.9,
+     "rank": 9
+    },
+    "te_yds": {
+     "v": 37.7,
+     "rank": 2
+    },
+    "rz_trips": {
+     "v": 3.64,
+     "rank": 24
+    },
+    "epa": {
+     "v": -0.015,
+     "rank": 10
+    },
+    "success": {
+     "v": 0.452,
+     "rank": 20
+    },
+    "explosive": {
+     "v": 3.07,
+     "rank": 7
+    }
+   }
+  },
+  "HOU": {
+   "games": 14,
+   "off": {
+    "points": {
+     "v": 23.1,
+     "rank": 15
+    },
+    "tds": {
+     "v": 2.36,
+     "rank": 17
+    },
+    "yds": {
+     "v": 353.3,
+     "rank": 12
+    },
+    "pass_yds": {
+     "v": 267.6,
+     "rank": 5
+    },
+    "rush_yds": {
+     "v": 85.7,
+     "rank": 31
+    },
+    "qb_rush": {
+     "v": 14.8,
+     "rank": 18
+    },
+    "rb_yds": {
+     "v": 89.9,
+     "rank": 31
+    },
+    "wr_yds": {
+     "v": 193.6,
+     "rank": 4
+    },
+    "te_yds": {
+     "v": 48.4,
+     "rank": 19
+    },
+    "rz_trips": {
+     "v": 3.29,
+     "rank": 16
+    },
+    "epa": {
+     "v": 0.016,
+     "rank": 13
+    },
+    "success": {
+     "v": 0.415,
+     "rank": 25
+    },
+    "explosive": {
+     "v": 3.79,
+     "rank": 9
+    }
+   },
+   "def": {
+    "points": {
+     "v": 21.1,
+     "rank": 9
+    },
+    "tds": {
+     "v": 2.14,
+     "rank": 9
+    },
+    "yds": {
+     "v": 341.8,
+     "rank": 12
+    },
+    "pass_yds": {
+     "v": 229.1,
+     "rank": 10
+    },
+    "rush_yds": {
+     "v": 112.6,
+     "rank": 15
+    },
+    "qb_rush": {
+     "v": 15.1,
+     "rank": 12
+    },
+    "rb_yds": {
+     "v": 118.9,
+     "rank": 11
+    },
+    "wr_yds": {
+     "v": 153.6,
+     "rank": 23
+    },
+    "te_yds": {
+     "v": 47.4,
+     "rank": 12
+    },
+    "rz_trips": {
+     "v": 3.0,
+     "rank": 11
+    },
+    "epa": {
+     "v": -0.008,
+     "rank": 13
+    },
+    "success": {
+     "v": 0.41,
+     "rank": 5
+    },
+    "explosive": {
+     "v": 3.93,
+     "rank": 24
+    }
+   }
+  },
+  "IND": {
+   "games": 14,
+   "off": {
+    "points": {
+     "v": 20.1,
+     "rank": 24
+    },
+    "tds": {
+     "v": 1.93,
+     "rank": 25
+    },
+    "yds": {
+     "v": 306.4,
+     "rank": 30
+    },
+    "pass_yds": {
+     "v": 181.1,
+     "rank": 32
+    },
+    "rush_yds": {
+     "v": 125.3,
+     "rank": 8
+    },
+    "qb_rush": {
+     "v": 19.4,
+     "rank": 13
+    },
+    "rb_yds": {
+     "v": 128.5,
+     "rank": 14
+    },
+    "wr_yds": {
+     "v": 115.8,
+     "rank": 30
+    },
+    "te_yds": {
+     "v": 38.5,
+     "rank": 26
+    },
+    "rz_trips": {
+     "v": 2.57,
+     "rank": 30
+    },
+    "epa": {
+     "v": -0.083,
+     "rank": 29
+    },
+    "success": {
+     "v": 0.41,
+     "rank": 28
+    },
+    "explosive": {
+     "v": 2.93,
+     "rank": 26
+    }
+   },
+   "def": {
+    "points": {
+     "v": 25.1,
+     "rank": 21
+    },
+    "tds": {
+     "v": 2.5,
+     "rank": 16
+    },
+    "yds": {
+     "v": 362.1,
+     "rank": 22
+    },
+    "pass_yds": {
+     "v": 229.6,
+     "rank": 11
+    },
+    "rush_yds": {
+     "v": 132.4,
+     "rank": 28
+    },
+    "qb_rush": {
+     "v": 17.4,
+     "rank": 18
+    },
+    "rb_yds": {
+     "v": 140.8,
+     "rank": 26
+    },
+    "wr_yds": {
+     "v": 148.1,
+     "rank": 16
+    },
+    "te_yds": {
+     "v": 46.4,
+     "rank": 10
+    },
+    "rz_trips": {
+     "v": 2.57,
+     "rank": 5
+    },
+    "epa": {
+     "v": 0.026,
+     "rank": 19
+    },
+    "success": {
+     "v": 0.435,
+     "rank": 13
+    },
+    "explosive": {
+     "v": 4.0,
+     "rank": 26
+    }
+   }
+  },
+  "JAX": {
+   "games": 14,
+   "off": {
+    "points": {
+     "v": 26.9,
+     "rank": 8
+    },
+    "tds": {
+     "v": 2.86,
+     "rank": 8
+    },
+    "yds": {
+     "v": 349.9,
+     "rank": 14
+    },
+    "pass_yds": {
+     "v": 232.5,
+     "rank": 17
+    },
+    "rush_yds": {
+     "v": 117.4,
+     "rank": 14
+    },
+    "qb_rush": {
+     "v": 12.7,
+     "rank": 20
+    },
+    "rb_yds": {
+     "v": 125.6,
+     "rank": 17
+    },
+    "wr_yds": {
+     "v": 148.4,
+     "rank": 13
+    },
+    "te_yds": {
+     "v": 50.1,
+     "rank": 16
+    },
+    "rz_trips": {
+     "v": 3.43,
+     "rank": 12
+    },
+    "epa": {
+     "v": 0.06,
+     "rank": 9
+    },
+    "success": {
+     "v": 0.454,
+     "rank": 11
+    },
+    "explosive": {
+     "v": 3.64,
+     "rank": 13
+    }
+   },
+   "def": {
+    "points": {
+     "v": 16.6,
+     "rank": 3
+    },
+    "tds": {
+     "v": 1.64,
+     "rank": 4
+    },
+    "yds": {
+     "v": 319.1,
+     "rank": 6
+    },
+    "pass_yds": {
+     "v": 233.1,
+     "rank": 14
+    },
+    "rush_yds": {
+     "v": 86.0,
+     "rank": 3
+    },
+    "qb_rush": {
+     "v": 18.0,
+     "rank": 21
+    },
+    "rb_yds": {
+     "v": 92.5,
+     "rank": 2
+    },
+    "wr_yds": {
+     "v": 169.7,
+     "rank": 29
+    },
+    "te_yds": {
+     "v": 33.6,
+     "rank": 1
+    },
+    "rz_trips": {
+     "v": 2.29,
+     "rank": 1
+    },
+    "epa": {
+     "v": -0.114,
+     "rank": 1
+    },
+    "success": {
+     "v": 0.396,
+     "rank": 2
+    },
+    "explosive": {
+     "v": 3.0,
+     "rank": 6
+    }
+   }
+  },
+  "KC": {
+   "games": 14,
+   "off": {
+    "points": {
+     "v": 24.1,
+     "rank": 11
+    },
+    "tds": {
+     "v": 2.79,
+     "rank": 9
+    },
+    "yds": {
+     "v": 379.2,
+     "rank": 7
+    },
+    "pass_yds": {
+     "v": 253.6,
+     "rank": 9
+    },
+    "rush_yds": {
+     "v": 125.6,
+     "rank": 7
+    },
+    "qb_rush": {
+     "v": 12.9,
+     "rank": 19
+    },
+    "rb_yds": {
+     "v": 156.6,
+     "rank": 3
+    },
+    "wr_yds": {
+     "v": 124.4,
+     "rank": 28
+    },
+    "te_yds": {
+     "v": 83.6,
+     "rank": 2
+    },
+    "rz_trips": {
+     "v": 3.43,
+     "rank": 12
+    },
+    "epa": {
+     "v": 0.1,
+     "rank": 6
+    },
+    "success": {
+     "v": 0.483,
+     "rank": 7
+    },
+    "explosive": {
+     "v": 3.43,
+     "rank": 19
+    }
+   },
+   "def": {
+    "points": {
+     "v": 17.1,
+     "rank": 4
+    },
+    "tds": {
+     "v": 1.43,
+     "rank": 1
+    },
+    "yds": {
+     "v": 313.7,
+     "rank": 4
+    },
+    "pass_yds": {
+     "v": 206.0,
+     "rank": 3
+    },
+    "rush_yds": {
+     "v": 107.7,
+     "rank": 11
+    },
+    "qb_rush": {
+     "v": 17.0,
+     "rank": 16
+    },
+    "rb_yds": {
+     "v": 115.4,
+     "rank": 9
+    },
+    "wr_yds": {
+     "v": 108.0,
+     "rank": 2
+    },
+    "te_yds": {
+     "v": 64.6,
      "rank": 28
     },
     "rz_trips": {
-     "v": 2.31,
-     "rank": 31
+     "v": 2.64,
+     "rank": 6
     },
     "epa": {
-     "v": -0.092,
-     "rank": 30
+     "v": -0.073,
+     "rank": 3
     },
     "success": {
-     "v": 0.367,
-     "rank": 32
+     "v": 0.411,
+     "rank": 6
     },
     "explosive": {
-     "v": 2.85,
+     "v": 2.43,
+     "rank": 2
+    }
+   }
+  },
+  "LA": {
+   "games": 14,
+   "off": {
+    "points": {
+     "v": 23.3,
+     "rank": 14
+    },
+    "tds": {
+     "v": 2.71,
+     "rank": 11
+    },
+    "yds": {
+     "v": 382.3,
+     "rank": 6
+    },
+    "pass_yds": {
+     "v": 237.0,
+     "rank": 14
+    },
+    "rush_yds": {
+     "v": 145.3,
+     "rank": 3
+    },
+    "qb_rush": {
+     "v": 3.2,
+     "rank": 32
+    },
+    "rb_yds": {
+     "v": 171.2,
+     "rank": 2
+    },
+    "wr_yds": {
+     "v": 139.0,
+     "rank": 18
+    },
+    "te_yds": {
+     "v": 64.3,
+     "rank": 7
+    },
+    "rz_trips": {
+     "v": 3.93,
+     "rank": 3
+    },
+    "epa": {
+     "v": 0.063,
+     "rank": 8
+    },
+    "success": {
+     "v": 0.494,
+     "rank": 4
+    },
+    "explosive": {
+     "v": 3.21,
+     "rank": 22
+    }
+   },
+   "def": {
+    "points": {
+     "v": 19.1,
+     "rank": 6
+    },
+    "tds": {
+     "v": 1.64,
+     "rank": 4
+    },
+    "yds": {
+     "v": 305.6,
+     "rank": 2
+    },
+    "pass_yds": {
+     "v": 207.2,
+     "rank": 4
+    },
+    "rush_yds": {
+     "v": 98.4,
+     "rank": 7
+    },
+    "qb_rush": {
+     "v": 23.4,
+     "rank": 30
+    },
+    "rb_yds": {
+     "v": 113.6,
+     "rank": 7
+    },
+    "wr_yds": {
+     "v": 123.9,
+     "rank": 4
+    },
+    "te_yds": {
+     "v": 41.1,
+     "rank": 3
+    },
+    "rz_trips": {
+     "v": 2.71,
+     "rank": 7
+    },
+    "epa": {
+     "v": -0.047,
+     "rank": 6
+    },
+    "success": {
+     "v": 0.427,
+     "rank": 11
+    },
+    "explosive": {
+     "v": 2.79,
+     "rank": 4
+    }
+   }
+  },
+  "LAC": {
+   "games": 14,
+   "off": {
+    "points": {
+     "v": 18.0,
+     "rank": 31
+    },
+    "tds": {
+     "v": 1.71,
+     "rank": 30
+    },
+    "yds": {
+     "v": 315.6,
+     "rank": 28
+    },
+    "pass_yds": {
+     "v": 200.5,
+     "rank": 28
+    },
+    "rush_yds": {
+     "v": 115.1,
+     "rank": 16
+    },
+    "qb_rush": {
+     "v": 27.1,
+     "rank": 4
+    },
+    "rb_yds": {
+     "v": 113.6,
+     "rank": 19
+    },
+    "wr_yds": {
+     "v": 128.5,
+     "rank": 26
+    },
+    "te_yds": {
+     "v": 45.2,
+     "rank": 21
+    },
+    "rz_trips": {
+     "v": 2.64,
+     "rank": 29
+    },
+    "epa": {
+     "v": -0.118,
+     "rank": 32
+    },
+    "success": {
+     "v": 0.393,
+     "rank": 30
+    },
+    "explosive": {
+     "v": 2.86,
      "rank": 27
     }
    },
@@ -2255,1002 +2033,1224 @@
      "rank": 25
     },
     "tds": {
-     "v": 2.77,
-     "rank": 18
-    },
-    "yds": {
-     "v": 345.6,
-     "rank": 13
-    },
-    "pass_yds": {
-     "v": 228.9,
-     "rank": 11
-    },
-    "rush_yds": {
-     "v": 116.7,
-     "rank": 17
-    },
-    "qb_rush": {
-     "v": 8.8,
-     "rank": 2
-    },
-    "rb_yds": {
-     "v": 142.8,
-     "rank": 27
-    },
-    "wr_yds": {
-     "v": 141.5,
-     "rank": 9
-    },
-    "te_yds": {
-     "v": 51.9,
-     "rank": 16
-    },
-    "rz_trips": {
-     "v": 3.77,
+     "v": 2.93,
      "rank": 26
     },
-    "epa": {
-     "v": 0.073,
+    "yds": {
+     "v": 364.3,
+     "rank": 25
+    },
+    "pass_yds": {
+     "v": 244.1,
+     "rank": 23
+    },
+    "rush_yds": {
+     "v": 120.1,
+     "rank": 19
+    },
+    "qb_rush": {
+     "v": 12.6,
+     "rank": 8
+    },
+    "rb_yds": {
+     "v": 136.6,
+     "rank": 23
+    },
+    "wr_yds": {
+     "v": 146.9,
+     "rank": 14
+    },
+    "te_yds": {
+     "v": 64.0,
      "rank": 27
     },
+    "rz_trips": {
+     "v": 4.0,
+     "rank": 28
+    },
+    "epa": {
+     "v": 0.052,
+     "rank": 26
+    },
     "success": {
-     "v": 0.483,
-     "rank": 29
+     "v": 0.444,
+     "rank": 16
     },
     "explosive": {
-     "v": 3.62,
-     "rank": 14
+     "v": 3.29,
+     "rank": 8
     }
    }
   },
-  "MIN": {
-   "games": 13,
+  "LV": {
+   "games": 14,
    "off": {
     "points": {
-     "v": 19.5,
-     "rank": 27
+     "v": 24.2,
+     "rank": 9
     },
     "tds": {
-     "v": 1.69,
-     "rank": 29
-    },
-    "yds": {
-     "v": 317.4,
-     "rank": 26
-    },
-    "pass_yds": {
-     "v": 210.9,
-     "rank": 25
-    },
-    "rush_yds": {
-     "v": 106.5,
-     "rank": 21
-    },
-    "qb_rush": {
-     "v": 15.9,
+     "v": 2.43,
      "rank": 16
     },
+    "yds": {
+     "v": 340.6,
+     "rank": 18
+    },
+    "pass_yds": {
+     "v": 251.2,
+     "rank": 10
+    },
+    "rush_yds": {
+     "v": 89.4,
+     "rank": 29
+    },
+    "qb_rush": {
+     "v": 12.2,
+     "rank": 21
+    },
     "rb_yds": {
-     "v": 109.2,
-     "rank": 24
+     "v": 132.4,
+     "rank": 12
     },
     "wr_yds": {
-     "v": 128.2,
-     "rank": 26
+     "v": 91.3,
+     "rank": 32
     },
     "te_yds": {
-     "v": 61.1,
-     "rank": 8
+     "v": 105.1,
+     "rank": 1
     },
     "rz_trips": {
-     "v": 2.77,
-     "rank": 27
+     "v": 3.71,
+     "rank": 7
     },
     "epa": {
-     "v": -0.06,
-     "rank": 27
+     "v": -0.009,
+     "rank": 19
     },
     "success": {
-     "v": 0.416,
-     "rank": 26
+     "v": 0.414,
+     "rank": 27
     },
     "explosive": {
-     "v": 3.23,
-     "rank": 23
+     "v": 3.79,
+     "rank": 9
     }
    },
    "def": {
     "points": {
-     "v": 15.5,
-     "rank": 1
+     "v": 29.4,
+     "rank": 30
     },
     "tds": {
-     "v": 1.46,
-     "rank": 2
+     "v": 3.5,
+     "rank": 32
     },
     "yds": {
-     "v": 306.2,
-     "rank": 2
+     "v": 392.6,
+     "rank": 30
     },
     "pass_yds": {
-     "v": 197.8,
-     "rank": 2
+     "v": 255.1,
+     "rank": 29
     },
     "rush_yds": {
-     "v": 108.5,
-     "rank": 13
+     "v": 137.6,
+     "rank": 31
     },
     "qb_rush": {
-     "v": 9.2,
-     "rank": 4
+     "v": 19.5,
+     "rank": 23
     },
     "rb_yds": {
-     "v": 117.7,
-     "rank": 14
+     "v": 145.6,
+     "rank": 30
     },
     "wr_yds": {
-     "v": 127.4,
-     "rank": 5
+     "v": 167.4,
+     "rank": 28
     },
     "te_yds": {
-     "v": 46.6,
+     "v": 56.5,
+     "rank": 20
+    },
+    "rz_trips": {
+     "v": 4.0,
+     "rank": 28
+    },
+    "epa": {
+     "v": 0.106,
+     "rank": 31
+    },
+    "success": {
+     "v": 0.504,
+     "rank": 32
+    },
+    "explosive": {
+     "v": 4.14,
+     "rank": 29
+    }
+   }
+  },
+  "MIA": {
+   "games": 14,
+   "off": {
+    "points": {
+     "v": 14.9,
+     "rank": 32
+    },
+    "tds": {
+     "v": 1.43,
+     "rank": 32
+    },
+    "yds": {
+     "v": 287.0,
+     "rank": 32
+    },
+    "pass_yds": {
+     "v": 185.1,
+     "rank": 31
+    },
+    "rush_yds": {
+     "v": 101.9,
+     "rank": 26
+    },
+    "qb_rush": {
+     "v": 22.4,
+     "rank": 7
+    },
+    "rb_yds": {
+     "v": 97.1,
+     "rank": 29
+    },
+    "wr_yds": {
+     "v": 127.1,
+     "rank": 27
+    },
+    "te_yds": {
+     "v": 33.9,
+     "rank": 29
+    },
+    "rz_trips": {
+     "v": 2.14,
+     "rank": 32
+    },
+    "epa": {
+     "v": -0.094,
+     "rank": 31
+    },
+    "success": {
+     "v": 0.362,
+     "rank": 32
+    },
+    "explosive": {
+     "v": 2.79,
+     "rank": 30
+    }
+   },
+   "def": {
+    "points": {
+     "v": 26.5,
+     "rank": 26
+    },
+    "tds": {
+     "v": 2.86,
+     "rank": 24
+    },
+    "yds": {
+     "v": 348.8,
+     "rank": 15
+    },
+    "pass_yds": {
+     "v": 228.7,
+     "rank": 9
+    },
+    "rush_yds": {
+     "v": 120.1,
+     "rank": 18
+    },
+    "qb_rush": {
+     "v": 11.6,
+     "rank": 6
+    },
+    "rb_yds": {
+     "v": 144.1,
+     "rank": 28
+    },
+    "wr_yds": {
+     "v": 142.9,
+     "rank": 10
+    },
+    "te_yds": {
+     "v": 49.1,
      "rank": 13
     },
     "rz_trips": {
-     "v": 2.31,
+     "v": 3.79,
+     "rank": 26
+    },
+    "epa": {
+     "v": 0.085,
+     "rank": 28
+    },
+    "success": {
+     "v": 0.485,
+     "rank": 30
+    },
+    "explosive": {
+     "v": 3.64,
+     "rank": 20
+    }
+   }
+  },
+  "MIN": {
+   "games": 14,
+   "off": {
+    "points": {
+     "v": 19.9,
+     "rank": 25
+    },
+    "tds": {
+     "v": 1.79,
+     "rank": 29
+    },
+    "yds": {
+     "v": 318.9,
+     "rank": 27
+    },
+    "pass_yds": {
+     "v": 214.6,
+     "rank": 27
+    },
+    "rush_yds": {
+     "v": 104.3,
+     "rank": 22
+    },
+    "qb_rush": {
+     "v": 15.0,
+     "rank": 16
+    },
+    "rb_yds": {
+     "v": 107.1,
+     "rank": 27
+    },
+    "wr_yds": {
+     "v": 132.4,
+     "rank": 23
+    },
+    "te_yds": {
+     "v": 60.4,
+     "rank": 9
+    },
+    "rz_trips": {
+     "v": 2.71,
+     "rank": 27
+    },
+    "epa": {
+     "v": -0.063,
+     "rank": 27
+    },
+    "success": {
+     "v": 0.425,
+     "rank": 21
+    },
+    "explosive": {
+     "v": 3.21,
+     "rank": 22
+    }
+   },
+   "def": {
+    "points": {
+     "v": 16.3,
+     "rank": 1
+    },
+    "tds": {
+     "v": 1.5,
+     "rank": 2
+    },
+    "yds": {
+     "v": 306.0,
+     "rank": 3
+    },
+    "pass_yds": {
+     "v": 195.6,
+     "rank": 2
+    },
+    "rush_yds": {
+     "v": 110.4,
+     "rank": 12
+    },
+    "qb_rush": {
+     "v": 8.6,
+     "rank": 2
+    },
+    "rb_yds": {
+     "v": 120.4,
+     "rank": 13
+    },
+    "wr_yds": {
+     "v": 126.9,
+     "rank": 6
+    },
+    "te_yds": {
+     "v": 45.3,
+     "rank": 8
+    },
+    "rz_trips": {
+     "v": 2.29,
      "rank": 1
     },
     "epa": {
-     "v": -0.081,
+     "v": -0.072,
      "rank": 4
     },
     "success": {
-     "v": 0.399,
-     "rank": 2
+     "v": 0.398,
+     "rank": 3
     },
     "explosive": {
-     "v": 2.69,
+     "v": 2.64,
      "rank": 3
     }
    }
   },
   "NE": {
-   "games": 13,
+   "games": 14,
    "off": {
     "points": {
      "v": 22.4,
-     "rank": 19
+     "rank": 17
     },
     "tds": {
-     "v": 2.54,
-     "rank": 13
-    },
-    "yds": {
-     "v": 353.8,
+     "v": 2.5,
      "rank": 14
     },
+    "yds": {
+     "v": 355.1,
+     "rank": 11
+    },
     "pass_yds": {
-     "v": 238.0,
-     "rank": 15
+     "v": 239.2,
+     "rank": 12
     },
     "rush_yds": {
-     "v": 115.8,
+     "v": 115.9,
      "rank": 15
     },
     "qb_rush": {
-     "v": 24.2,
-     "rank": 5
+     "v": 22.6,
+     "rank": 6
     },
     "rb_yds": {
-     "v": 121.5,
+     "v": 122.6,
      "rank": 18
     },
     "wr_yds": {
-     "v": 140.5,
-     "rank": 17
+     "v": 137.4,
+     "rank": 20
     },
     "te_yds": {
-     "v": 66.0,
-     "rank": 6
+     "v": 69.5,
+     "rank": 5
     },
     "rz_trips": {
-     "v": 2.92,
-     "rank": 22
+     "v": 2.86,
+     "rank": 24
     },
     "epa": {
-     "v": 0.014,
+     "v": 0.015,
      "rank": 14
     },
     "success": {
-     "v": 0.449,
-     "rank": 13
+     "v": 0.448,
+     "rank": 14
     },
     "explosive": {
-     "v": 4.15,
-     "rank": 3
+     "v": 3.93,
+     "rank": 7
     }
    },
    "def": {
     "points": {
-     "v": 22.0,
-     "rank": 14
+     "v": 21.9,
+     "rank": 12
     },
     "tds": {
-     "v": 2.46,
-     "rank": 15
+     "v": 2.43,
+     "rank": 14
     },
     "yds": {
-     "v": 357.2,
-     "rank": 20
+     "v": 351.0,
+     "rank": 16
     },
     "pass_yds": {
-     "v": 248.4,
-     "rank": 26
+     "v": 238.4,
+     "rank": 16
     },
     "rush_yds": {
-     "v": 108.8,
+     "v": 112.6,
      "rank": 14
     },
     "qb_rush": {
-     "v": 14.3,
+     "v": 14.8,
      "rank": 10
     },
     "rb_yds": {
-     "v": 128.8,
-     "rank": 20
+     "v": 129.4,
+     "rank": 19
     },
     "wr_yds": {
-     "v": 166.4,
-     "rank": 26
+     "v": 156.8,
+     "rank": 24
     },
     "te_yds": {
-     "v": 44.9,
-     "rank": 7
+     "v": 46.9,
+     "rank": 11
     },
     "rz_trips": {
-     "v": 3.31,
-     "rank": 16
+     "v": 3.29,
+     "rank": 17
     },
     "epa": {
-     "v": 0.015,
-     "rank": 16
+     "v": 0.007,
+     "rank": 14
     },
     "success": {
-     "v": 0.441,
-     "rank": 15
+     "v": 0.439,
+     "rank": 14
     },
     "explosive": {
-     "v": 3.77,
-     "rank": 23
+     "v": 3.5,
+     "rank": 14
     }
    }
   },
   "NO": {
-   "games": 13,
+   "games": 14,
    "off": {
     "points": {
-     "v": 21.5,
-     "rank": 21
+     "v": 22.2,
+     "rank": 19
     },
     "tds": {
-     "v": 2.46,
-     "rank": 14
-    },
-    "yds": {
-     "v": 337.6,
-     "rank": 20
-    },
-    "pass_yds": {
-     "v": 236.5,
-     "rank": 16
-    },
-    "rush_yds": {
-     "v": 101.2,
-     "rank": 26
-    },
-    "qb_rush": {
-     "v": 21.8,
-     "rank": 9
-    },
-    "rb_yds": {
-     "v": 109.2,
-     "rank": 24
-    },
-    "wr_yds": {
-     "v": 162.3,
-     "rank": 8
-    },
-    "te_yds": {
-     "v": 44.0,
-     "rank": 21
-    },
-    "rz_trips": {
-     "v": 3.46,
+     "v": 2.57,
      "rank": 13
     },
-    "epa": {
-     "v": -0.036,
+    "yds": {
+     "v": 339.6,
+     "rank": 19
+    },
+    "pass_yds": {
+     "v": 236.8,
+     "rank": 15
+    },
+    "rush_yds": {
+     "v": 102.8,
      "rank": 24
+    },
+    "qb_rush": {
+     "v": 21.4,
+     "rank": 10
+    },
+    "rb_yds": {
+     "v": 111.1,
+     "rank": 22
+    },
+    "wr_yds": {
+     "v": 161.0,
+     "rank": 10
+    },
+    "te_yds": {
+     "v": 46.0,
+     "rank": 20
+    },
+    "rz_trips": {
+     "v": 3.64,
+     "rank": 9
+    },
+    "epa": {
+     "v": -0.032,
+     "rank": 23
     },
     "success": {
-     "v": 0.42,
-     "rank": 24
+     "v": 0.415,
+     "rank": 26
     },
     "explosive": {
-     "v": 3.31,
-     "rank": 21
+     "v": 3.36,
+     "rank": 20
     }
    },
    "def": {
     "points": {
-     "v": 27.8,
+     "v": 27.2,
      "rank": 28
     },
     "tds": {
-     "v": 3.08,
+     "v": 3.0,
      "rank": 27
     },
     "yds": {
-     "v": 382.8,
+     "v": 377.3,
      "rank": 29
     },
     "pass_yds": {
-     "v": 247.9,
-     "rank": 25
+     "v": 242.1,
+     "rank": 19
     },
     "rush_yds": {
-     "v": 134.8,
+     "v": 135.1,
      "rank": 30
     },
     "qb_rush": {
-     "v": 16.4,
-     "rank": 15
+     "v": 17.5,
+     "rank": 19
     },
     "rb_yds": {
-     "v": 151.9,
-     "rank": 32
+     "v": 150.7,
+     "rank": 31
     },
     "wr_yds": {
-     "v": 148.2,
-     "rank": 16
+     "v": 144.1,
+     "rank": 12
     },
     "te_yds": {
-     "v": 62.5,
-     "rank": 27
+     "v": 60.9,
+     "rank": 24
     },
     "rz_trips": {
-     "v": 4.31,
+     "v": 4.36,
      "rank": 32
     },
     "epa": {
-     "v": 0.063,
-     "rank": 26
+     "v": 0.043,
+     "rank": 25
     },
     "success": {
-     "v": 0.457,
-     "rank": 21
+     "v": 0.456,
+     "rank": 23
     },
     "explosive": {
-     "v": 4.0,
-     "rank": 25
+     "v": 3.71,
+     "rank": 21
     }
    }
   },
   "NYG": {
-   "games": 13,
+   "games": 14,
    "off": {
     "points": {
-     "v": 22.5,
-     "rank": 18
+     "v": 22.4,
+     "rank": 17
     },
     "tds": {
-     "v": 2.31,
-     "rank": 19
+     "v": 2.36,
+     "rank": 17
     },
     "yds": {
-     "v": 341.8,
-     "rank": 18
+     "v": 339.6,
+     "rank": 19
     },
     "pass_yds": {
-     "v": 233.7,
-     "rank": 17
+     "v": 226.5,
+     "rank": 19
     },
     "rush_yds": {
-     "v": 108.1,
-     "rank": 20
-    },
-    "qb_rush": {
-     "v": 23.2,
-     "rank": 6
-    },
-    "rb_yds": {
-     "v": 101.8,
-     "rank": 28
-    },
-    "wr_yds": {
-     "v": 141.2,
-     "rank": 15
-    },
-    "te_yds": {
-     "v": 68.6,
-     "rank": 5
-    },
-    "rz_trips": {
-     "v": 3.15,
-     "rank": 18
-    },
-    "epa": {
-     "v": 0.0,
+     "v": 113.1,
      "rank": 17
     },
+    "qb_rush": {
+     "v": 22.2,
+     "rank": 8
+    },
+    "rb_yds": {
+     "v": 107.6,
+     "rank": 26
+    },
+    "wr_yds": {
+     "v": 138.2,
+     "rank": 19
+    },
+    "te_yds": {
+     "v": 65.1,
+     "rank": 6
+    },
+    "rz_trips": {
+     "v": 3.14,
+     "rank": 19
+    },
+    "epa": {
+     "v": 0.014,
+     "rank": 15
+    },
     "success": {
-     "v": 0.422,
-     "rank": 22
+     "v": 0.421,
+     "rank": 23
     },
     "explosive": {
-     "v": 3.77,
+     "v": 3.71,
      "rank": 12
     }
    },
    "def": {
     "points": {
-     "v": 24.2,
-     "rank": 20
+     "v": 23.4,
+     "rank": 18
     },
     "tds": {
-     "v": 2.85,
-     "rank": 22
+     "v": 2.71,
+     "rank": 19
     },
     "yds": {
-     "v": 342.2,
-     "rank": 12
+     "v": 339.6,
+     "rank": 11
     },
     "pass_yds": {
-     "v": 215.7,
+     "v": 215.1,
      "rank": 6
     },
     "rush_yds": {
-     "v": 126.5,
-     "rank": 25
+     "v": 124.4,
+     "rank": 23
     },
     "qb_rush": {
-     "v": 26.5,
+     "v": 26.1,
      "rank": 31
     },
     "rb_yds": {
-     "v": 124.7,
-     "rank": 17
-    },
-    "wr_yds": {
-     "v": 142.5,
-     "rank": 11
-    },
-    "te_yds": {
-     "v": 46.5,
-     "rank": 12
-    },
-    "rz_trips": {
-     "v": 3.15,
+     "v": 123.2,
      "rank": 15
     },
+    "wr_yds": {
+     "v": 137.0,
+     "rank": 7
+    },
+    "te_yds": {
+     "v": 51.3,
+     "rank": 18
+    },
+    "rz_trips": {
+     "v": 3.14,
+     "rank": 14
+    },
     "epa": {
-     "v": 0.031,
-     "rank": 19
+     "v": 0.022,
+     "rank": 18
     },
     "success": {
      "v": 0.44,
-     "rank": 14
+     "rank": 15
     },
     "explosive": {
-     "v": 3.54,
-     "rank": 13
+     "v": 3.5,
+     "rank": 14
     }
    }
   },
   "NYJ": {
-   "games": 13,
+   "games": 14,
    "off": {
     "points": {
-     "v": 20.5,
-     "rank": 24
+     "v": 21.5,
+     "rank": 22
     },
     "tds": {
-     "v": 1.77,
-     "rank": 28
+     "v": 1.93,
+     "rank": 25
     },
     "yds": {
-     "v": 337.5,
-     "rank": 21
-    },
-    "pass_yds": {
-     "v": 227.2,
-     "rank": 19
-    },
-    "rush_yds": {
-     "v": 110.3,
+     "v": 344.1,
      "rank": 17
     },
+    "pass_yds": {
+     "v": 232.6,
+     "rank": 16
+    },
+    "rush_yds": {
+     "v": 111.6,
+     "rank": 18
+    },
     "qb_rush": {
-     "v": 9.0,
-     "rank": 26
+     "v": 8.4,
+     "rank": 27
     },
     "rb_yds": {
-     "v": 133.2,
-     "rank": 12
+     "v": 134.2,
+     "rank": 11
     },
     "wr_yds": {
      "v": 140.6,
-     "rank": 16
+     "rank": 17
     },
     "te_yds": {
-     "v": 52.7,
-     "rank": 16
-    },
-    "rz_trips": {
-     "v": 2.92,
-     "rank": 22
-    },
-    "epa": {
-     "v": -0.001,
-     "rank": 18
-    },
-    "success": {
-     "v": 0.457,
+     "v": 59.2,
      "rank": 10
     },
+    "rz_trips": {
+     "v": 3.21,
+     "rank": 17
+    },
+    "epa": {
+     "v": 0.003,
+     "rank": 17
+    },
+    "success": {
+     "v": 0.458,
+     "rank": 9
+    },
     "explosive": {
-     "v": 3.31,
-     "rank": 21
+     "v": 3.5,
+     "rank": 18
     }
    },
    "def": {
     "points": {
-     "v": 24.2,
-     "rank": 19
-    },
-    "tds": {
-     "v": 2.77,
+     "v": 23.4,
      "rank": 18
     },
+    "tds": {
+     "v": 2.71,
+     "rank": 19
+    },
     "yds": {
-     "v": 340.8,
-     "rank": 11
+     "v": 342.6,
+     "rank": 13
     },
     "pass_yds": {
-     "v": 212.9,
-     "rank": 5
+     "v": 218.5,
+     "rank": 7
     },
     "rush_yds": {
-     "v": 127.9,
-     "rank": 26
+     "v": 124.1,
+     "rank": 21
     },
     "qb_rush": {
-     "v": 15.8,
-     "rank": 14
+     "v": 15.1,
+     "rank": 11
     },
     "rb_yds": {
-     "v": 140.2,
-     "rank": 26
+     "v": 136.1,
+     "rank": 22
     },
     "wr_yds": {
-     "v": 120.1,
-     "rank": 3
+     "v": 124.7,
+     "rank": 5
     },
     "te_yds": {
-     "v": 60.5,
-     "rank": 23
+     "v": 62.9,
+     "rank": 25
     },
     "rz_trips": {
-     "v": 3.31,
+     "v": 3.21,
      "rank": 16
     },
     "epa": {
-     "v": 0.043,
-     "rank": 23
+     "v": 0.027,
+     "rank": 20
     },
     "success": {
-     "v": 0.471,
+     "v": 0.468,
      "rank": 28
     },
     "explosive": {
-     "v": 3.15,
-     "rank": 7
+     "v": 3.29,
+     "rank": 8
     }
    }
   },
   "PHI": {
-   "games": 13,
+   "games": 14,
    "off": {
     "points": {
-     "v": 18.8,
+     "v": 18.6,
      "rank": 29
     },
     "tds": {
-     "v": 2.08,
+     "v": 2.07,
      "rank": 21
     },
     "yds": {
-     "v": 280.7,
-     "rank": 32
+     "v": 288.2,
+     "rank": 31
     },
     "pass_yds": {
-     "v": 191.0,
+     "v": 195.5,
      "rank": 29
     },
     "rush_yds": {
-     "v": 89.7,
-     "rank": 29
+     "v": 92.7,
+     "rank": 28
     },
     "qb_rush": {
-     "v": 18.0,
-     "rank": 14
+     "v": 20.6,
+     "rank": 11
     },
     "rb_yds": {
-     "v": 84.2,
+     "v": 84.3,
      "rank": 32
     },
     "wr_yds": {
-     "v": 137.4,
-     "rank": 21
+     "v": 140.8,
+     "rank": 16
     },
     "te_yds": {
-     "v": 39.2,
-     "rank": 25
+     "v": 40.0,
+     "rank": 24
     },
     "rz_trips": {
-     "v": 2.23,
-     "rank": 32
-    },
-    "epa": {
-     "v": -0.099,
+     "v": 2.29,
      "rank": 31
     },
+    "epa": {
+     "v": -0.085,
+     "rank": 30
+    },
     "success": {
-     "v": 0.372,
+     "v": 0.378,
      "rank": 31
     },
     "explosive": {
-     "v": 2.69,
-     "rank": 30
+     "v": 2.71,
+     "rank": 31
     }
    },
    "def": {
     "points": {
-     "v": 26.2,
-     "rank": 24
+     "v": 26.1,
+     "rank": 23
     },
     "tds": {
-     "v": 2.77,
-     "rank": 18
-    },
-    "yds": {
-     "v": 378.7,
-     "rank": 28
-    },
-    "pass_yds": {
-     "v": 245.6,
-     "rank": 22
-    },
-    "rush_yds": {
-     "v": 133.1,
-     "rank": 28
-    },
-    "qb_rush": {
-     "v": 21.2,
-     "rank": 27
-    },
-    "rb_yds": {
-     "v": 127.8,
+     "v": 2.71,
      "rank": 19
     },
+    "yds": {
+     "v": 376.6,
+     "rank": 27
+    },
+    "pass_yds": {
+     "v": 243.9,
+     "rank": 21
+    },
+    "rush_yds": {
+     "v": 132.8,
+     "rank": 29
+    },
+    "qb_rush": {
+     "v": 19.6,
+     "rank": 24
+    },
+    "rb_yds": {
+     "v": 129.6,
+     "rank": 20
+    },
     "wr_yds": {
-     "v": 182.5,
+     "v": 178.0,
      "rank": 31
     },
     "te_yds": {
-     "v": 43.8,
-     "rank": 5
+     "v": 44.8,
+     "rank": 7
     },
     "rz_trips": {
-     "v": 3.69,
-     "rank": 23
+     "v": 3.71,
+     "rank": 25
     },
     "epa": {
-     "v": 0.075,
-     "rank": 28
+     "v": 0.081,
+     "rank": 27
     },
     "success": {
-     "v": 0.447,
-     "rank": 18
+     "v": 0.453,
+     "rank": 21
     },
     "explosive": {
-     "v": 3.69,
-     "rank": 21
+     "v": 3.5,
+     "rank": 14
     }
    }
   },
   "PIT": {
-   "games": 13,
+   "games": 14,
    "off": {
     "points": {
-     "v": 20.2,
-     "rank": 25
+     "v": 19.7,
+     "rank": 26
     },
     "tds": {
-     "v": 1.69,
-     "rank": 29
+     "v": 1.64,
+     "rank": 31
     },
     "yds": {
-     "v": 328.5,
+     "v": 325.6,
      "rank": 24
     },
     "pass_yds": {
-     "v": 223.2,
-     "rank": 21
-    },
-    "rush_yds": {
-     "v": 105.3,
+     "v": 222.2,
      "rank": 22
     },
+    "rush_yds": {
+     "v": 103.4,
+     "rank": 23
+    },
     "qb_rush": {
-     "v": 6.4,
-     "rank": 29
+     "v": 7.4,
+     "rank": 28
     },
     "rb_yds": {
-     "v": 133.8,
-     "rank": 11
+     "v": 130.5,
+     "rank": 13
     },
     "wr_yds": {
-     "v": 129.5,
+     "v": 129.0,
      "rank": 25
     },
     "te_yds": {
-     "v": 56.8,
+     "v": 56.7,
      "rank": 13
     },
     "rz_trips": {
-     "v": 2.85,
+     "v": 2.79,
      "rank": 25
     },
     "epa": {
-     "v": -0.037,
+     "v": -0.047,
      "rank": 25
     },
     "success": {
-     "v": 0.406,
+     "v": 0.399,
      "rank": 29
     },
     "explosive": {
-     "v": 3.85,
-     "rank": 10
+     "v": 3.57,
+     "rank": 17
     }
    },
    "def": {
     "points": {
-     "v": 18.7,
+     "v": 18.3,
      "rank": 5
     },
     "tds": {
-     "v": 1.62,
-     "rank": 4
+     "v": 1.57,
+     "rank": 3
     },
     "yds": {
-     "v": 321.5,
+     "v": 316.6,
      "rank": 5
     },
     "pass_yds": {
-     "v": 236.0,
-     "rank": 14
+     "v": 232.1,
+     "rank": 13
     },
     "rush_yds": {
-     "v": 85.5,
-     "rank": 1
+     "v": 84.6,
+     "rank": 2
     },
     "qb_rush": {
-     "v": 11.0,
-     "rank": 5
+     "v": 10.4,
+     "rank": 4
     },
     "rb_yds": {
-     "v": 115.2,
+     "v": 115.1,
      "rank": 8
     },
     "wr_yds": {
-     "v": 150.2,
-     "rank": 19
+     "v": 147.1,
+     "rank": 15
     },
     "te_yds": {
-     "v": 44.5,
-     "rank": 6
+     "v": 43.6,
+     "rank": 5
     },
     "rz_trips": {
-     "v": 2.46,
+     "v": 2.36,
      "rank": 3
     },
     "epa": {
-     "v": -0.046,
-     "rank": 7
+     "v": -0.055,
+     "rank": 5
     },
     "success": {
-     "v": 0.424,
-     "rank": 10
+     "v": 0.418,
+     "rank": 9
     },
     "explosive": {
-     "v": 3.62,
-     "rank": 14
+     "v": 3.57,
+     "rank": 17
     }
    }
   },
   "SEA": {
-   "games": 13,
+   "games": 14,
    "off": {
     "points": {
      "v": 24.2,
-     "rank": 10
+     "rank": 9
     },
     "tds": {
-     "v": 2.77,
-     "rank": 10
+     "v": 2.71,
+     "rank": 11
     },
     "yds": {
-     "v": 347.8,
-     "rank": 16
+     "v": 347.9,
+     "rank": 15
     },
     "pass_yds": {
-     "v": 223.9,
+     "v": 223.7,
      "rank": 20
     },
     "rush_yds": {
-     "v": 123.8,
-     "rank": 10
+     "v": 124.2,
+     "rank": 9
     },
     "qb_rush": {
-     "v": 12.5,
-     "rank": 19
+     "v": 11.6,
+     "rank": 22
     },
     "rb_yds": {
-     "v": 134.4,
+     "v": 135.7,
      "rank": 10
     },
     "wr_yds": {
-     "v": 169.0,
-     "rank": 6
+     "v": 165.5,
+     "rank": 8
     },
     "te_yds": {
-     "v": 25.8,
+     "v": 28.1,
      "rank": 32
     },
     "rz_trips": {
-     "v": 3.31,
+     "v": 3.36,
      "rank": 15
     },
     "epa": {
-     "v": 0.016,
-     "rank": 13
+     "v": 0.026,
+     "rank": 12
     },
     "success": {
-     "v": 0.444,
-     "rank": 15
+     "v": 0.451,
+     "rank": 12
     },
     "explosive": {
-     "v": 3.38,
-     "rank": 19
+     "v": 3.21,
+     "rank": 22
     }
    },
    "def": {
     "points": {
-     "v": 16.5,
+     "v": 16.6,
      "rank": 2
     },
     "tds": {
-     "v": 1.62,
+     "v": 1.64,
      "rank": 4
     },
     "yds": {
-     "v": 262.8,
+     "v": 271.6,
      "rank": 1
     },
     "pass_yds": {
-     "v": 174.3,
+     "v": 180.0,
      "rank": 1
     },
     "rush_yds": {
-     "v": 88.5,
-     "rank": 3
+     "v": 91.6,
+     "rank": 4
     },
     "qb_rush": {
-     "v": 18.2,
-     "rank": 20
+     "v": 20.7,
+     "rank": 26
     },
     "rb_yds": {
-     "v": 92.5,
+     "v": 92.0,
      "rank": 1
     },
     "wr_yds": {
-     "v": 101.2,
+     "v": 107.2,
      "rank": 1
     },
     "te_yds": {
-     "v": 45.8,
-     "rank": 10
+     "v": 46.1,
+     "rank": 9
     },
     "rz_trips": {
-     "v": 2.38,
-     "rank": 2
+     "v": 2.43,
+     "rank": 4
     },
     "epa": {
-     "v": -0.086,
+     "v": -0.074,
      "rank": 2
     },
     "success": {
-     "v": 0.392,
+     "v": 0.396,
      "rank": 1
     },
     "explosive": {
-     "v": 2.15,
+     "v": 2.21,
      "rank": 1
     }
    }
   },
   "SF": {
-   "games": 13,
+   "games": 14,
    "off": {
     "points": {
      "v": 30.5,
      "rank": 1
     },
     "tds": {
-     "v": 3.69,
+     "v": 3.71,
      "rank": 1
     },
     "yds": {
-     "v": 397.9,
+     "v": 401.6,
      "rank": 2
     },
     "pass_yds": {
-     "v": 259.9,
-     "rank": 8
+     "v": 264.7,
+     "rank": 7
     },
     "rush_yds": {
-     "v": 138.0,
+     "v": 136.9,
      "rank": 4
     },
     "qb_rush": {
-     "v": 22.1,
-     "rank": 8
+     "v": 21.6,
+     "rank": 9
     },
     "rb_yds": {
-     "v": 152.0,
-     "rank": 5
+     "v": 156.1,
+     "rank": 4
     },
     "wr_yds": {
-     "v": 139.5,
-     "rank": 19
+     "v": 141.6,
+     "rank": 15
     },
     "te_yds": {
-     "v": 60.5,
-     "rank": 10
+     "v": 58.9,
+     "rank": 11
     },
     "rz_trips": {
-     "v": 3.69,
-     "rank": 7
+     "v": 3.79,
+     "rank": 6
     },
     "epa": {
-     "v": 0.194,
+     "v": 0.187,
      "rank": 1
     },
     "success": {
-     "v": 0.527,
+     "v": 0.522,
      "rank": 1
     },
     "explosive": {
-     "v": 4.08,
-     "rank": 5
+     "v": 4.0,
+     "rank": 6
     }
    },
    "def": {
     "points": {
-     "v": 19.8,
+     "v": 19.9,
      "rank": 7
     },
     "tds": {
@@ -3258,381 +3258,381 @@
      "rank": 7
     },
     "yds": {
-     "v": 322.3,
-     "rank": 6
+     "v": 324.2,
+     "rank": 7
     },
     "pass_yds": {
-     "v": 236.5,
-     "rank": 15
+     "v": 240.4,
+     "rank": 18
     },
     "rush_yds": {
-     "v": 85.8,
-     "rank": 2
+     "v": 83.8,
+     "rank": 1
     },
     "qb_rush": {
-     "v": 6.6,
+     "v": 6.7,
      "rank": 1
     },
     "rb_yds": {
-     "v": 108.0,
-     "rank": 5
+     "v": 105.6,
+     "rank": 3
     },
     "wr_yds": {
-     "v": 148.2,
-     "rank": 16
+     "v": 148.9,
+     "rank": 17
     },
     "te_yds": {
-     "v": 55.0,
-     "rank": 21
+     "v": 58.7,
+     "rank": 22
     },
     "rz_trips": {
-     "v": 3.08,
+     "v": 3.07,
      "rank": 12
     },
     "epa": {
-     "v": -0.029,
-     "rank": 9
+     "v": -0.04,
+     "rank": 8
     },
     "success": {
-     "v": 0.434,
-     "rank": 13
+     "v": 0.433,
+     "rank": 12
     },
     "explosive": {
-     "v": 2.85,
+     "v": 2.86,
      "rank": 5
     }
    }
   },
   "TB": {
-   "games": 13,
+   "games": 14,
    "off": {
     "points": {
-     "v": 22.8,
+     "v": 22.6,
      "rank": 16
     },
     "tds": {
-     "v": 2.23,
+     "v": 2.21,
      "rank": 20
     },
     "yds": {
-     "v": 339.3,
-     "rank": 19
+     "v": 336.9,
+     "rank": 23
     },
     "pass_yds": {
-     "v": 190.2,
-     "rank": 31
+     "v": 188.6,
+     "rank": 30
     },
     "rush_yds": {
-     "v": 149.1,
-     "rank": 1
+     "v": 148.4,
+     "rank": 2
     },
     "qb_rush": {
-     "v": 22.3,
-     "rank": 7
+     "v": 23.0,
+     "rank": 5
     },
     "rb_yds": {
-     "v": 156.3,
-     "rank": 4
+     "v": 154.8,
+     "rank": 5
     },
     "wr_yds": {
-     "v": 117.4,
+     "v": 115.5,
      "rank": 31
     },
     "te_yds": {
-     "v": 39.5,
-     "rank": 23
+     "v": 39.6,
+     "rank": 25
     },
     "rz_trips": {
-     "v": 3.31,
-     "rank": 15
+     "v": 3.43,
+     "rank": 12
     },
     "epa": {
-     "v": -0.03,
-     "rank": 23
+     "v": -0.043,
+     "rank": 24
     },
     "success": {
-     "v": 0.429,
+     "v": 0.43,
      "rank": 20
     },
     "explosive": {
-     "v": 3.08,
-     "rank": 25
+     "v": 2.86,
+     "rank": 27
     }
    },
    "def": {
     "points": {
-     "v": 22.4,
-     "rank": 15
+     "v": 23.1,
+     "rank": 17
     },
     "tds": {
-     "v": 2.15,
+     "v": 2.29,
      "rank": 11
     },
     "yds": {
-     "v": 333.0,
+     "v": 335.3,
      "rank": 8
     },
     "pass_yds": {
-     "v": 239.6,
-     "rank": 18
+     "v": 239.7,
+     "rank": 17
     },
     "rush_yds": {
-     "v": 93.4,
-     "rank": 5
+     "v": 95.6,
+     "rank": 6
     },
     "qb_rush": {
-     "v": 11.1,
-     "rank": 6
+     "v": 11.4,
+     "rank": 5
     },
     "rb_yds": {
-     "v": 106.4,
-     "rank": 3
+     "v": 108.5,
+     "rank": 5
     },
     "wr_yds": {
-     "v": 151.0,
-     "rank": 20
+     "v": 150.5,
+     "rank": 18
     },
     "te_yds": {
-     "v": 63.2,
-     "rank": 28
+     "v": 63.8,
+     "rank": 26
     },
     "rz_trips": {
-     "v": 2.92,
-     "rank": 10
+     "v": 3.14,
+     "rank": 14
     },
     "epa": {
-     "v": -0.046,
-     "rank": 6
+     "v": -0.041,
+     "rank": 7
     },
     "success": {
-     "v": 0.424,
-     "rank": 11
+     "v": 0.418,
+     "rank": 10
     },
     "explosive": {
-     "v": 3.23,
-     "rank": 10
+     "v": 3.29,
+     "rank": 8
     }
    }
   },
   "TEN": {
-   "games": 13,
+   "games": 14,
    "off": {
     "points": {
      "v": 20.6,
-     "rank": 22
+     "rank": 23
     },
     "tds": {
-     "v": 2.08,
+     "v": 2.07,
      "rank": 21
     },
     "yds": {
-     "v": 317.1,
-     "rank": 27
+     "v": 323.1,
+     "rank": 26
     },
     "pass_yds": {
-     "v": 212.0,
-     "rank": 24
+     "v": 214.6,
+     "rank": 26
     },
     "rush_yds": {
-     "v": 105.1,
-     "rank": 23
+     "v": 108.4,
+     "rank": 20
     },
     "qb_rush": {
-     "v": 18.5,
-     "rank": 12
+     "v": 17.9,
+     "rank": 15
     },
     "rb_yds": {
-     "v": 105.5,
-     "rank": 27
+     "v": 109.3,
+     "rank": 23
     },
     "wr_yds": {
-     "v": 161.9,
+     "v": 162.4,
      "rank": 9
     },
     "te_yds": {
-     "v": 30.1,
+     "v": 32.6,
      "rank": 31
     },
     "rz_trips": {
-     "v": 3.08,
-     "rank": 20
+     "v": 3.14,
+     "rank": 19
     },
     "epa": {
-     "v": -0.017,
-     "rank": 22
+     "v": -0.012,
+     "rank": 21
     },
     "success": {
-     "v": 0.457,
-     "rank": 9
+     "v": 0.461,
+     "rank": 8
     },
     "explosive": {
-     "v": 2.69,
-     "rank": 30
+     "v": 2.71,
+     "rank": 31
     }
    },
    "def": {
     "points": {
-     "v": 29.1,
+     "v": 28.0,
      "rank": 29
     },
     "tds": {
-     "v": 3.23,
+     "v": 3.14,
      "rank": 29
     },
     "yds": {
-     "v": 403.2,
-     "rank": 32
+     "v": 393.4,
+     "rank": 31
     },
     "pass_yds": {
-     "v": 281.0,
+     "v": 271.3,
      "rank": 32
     },
     "rush_yds": {
-     "v": 122.2,
-     "rank": 21
+     "v": 122.1,
+     "rank": 20
     },
     "qb_rush": {
-     "v": 19.5,
-     "rank": 25
+     "v": 21.4,
+     "rank": 27
     },
     "rb_yds": {
-     "v": 126.6,
-     "rank": 18
+     "v": 124.8,
+     "rank": 16
     },
     "wr_yds": {
-     "v": 202.0,
+     "v": 191.1,
      "rank": 32
     },
     "te_yds": {
-     "v": 42.5,
-     "rank": 4
+     "v": 44.1,
+     "rank": 6
     },
     "rz_trips": {
-     "v": 4.15,
-     "rank": 31
+     "v": 4.0,
+     "rank": 28
     },
     "epa": {
-     "v": 0.122,
-     "rank": 32
+     "v": 0.106,
+     "rank": 30
     },
     "success": {
-     "v": 0.496,
-     "rank": 31
+     "v": 0.483,
+     "rank": 29
     },
     "explosive": {
-     "v": 4.62,
+     "v": 4.5,
      "rank": 30
     }
    }
   },
   "WAS": {
-   "games": 13,
+   "games": 14,
    "off": {
     "points": {
-     "v": 22.1,
-     "rank": 20
+     "v": 22.0,
+     "rank": 21
     },
     "tds": {
-     "v": 2.08,
+     "v": 2.07,
      "rank": 21
     },
     "yds": {
-     "v": 342.4,
-     "rank": 17
+     "v": 339.0,
+     "rank": 21
     },
     "pass_yds": {
-     "v": 214.8,
-     "rank": 23
+     "v": 214.9,
+     "rank": 25
     },
     "rush_yds": {
-     "v": 127.5,
-     "rank": 8
+     "v": 124.1,
+     "rank": 10
     },
     "qb_rush": {
-     "v": 44.2,
+     "v": 42.5,
      "rank": 1
     },
     "rb_yds": {
-     "v": 109.4,
-     "rank": 23
-    },
-    "wr_yds": {
-     "v": 148.5,
-     "rank": 13
-    },
-    "te_yds": {
-     "v": 39.4,
+     "v": 108.2,
      "rank": 24
     },
+    "wr_yds": {
+     "v": 150.1,
+     "rank": 11
+    },
+    "te_yds": {
+     "v": 37.2,
+     "rank": 27
+    },
     "rz_trips": {
-     "v": 2.85,
-     "rank": 25
+     "v": 2.71,
+     "rank": 27
     },
     "epa": {
-     "v": 0.003,
-     "rank": 15
-    },
-    "success": {
-     "v": 0.433,
+     "v": 0.001,
      "rank": 18
     },
+    "success": {
+     "v": 0.43,
+     "rank": 19
+    },
     "explosive": {
-     "v": 4.0,
-     "rank": 8
+     "v": 4.07,
+     "rank": 5
     }
    },
    "def": {
     "points": {
-     "v": 23.5,
-     "rank": 17
+     "v": 23.4,
+     "rank": 18
     },
     "tds": {
-     "v": 2.62,
+     "v": 2.64,
      "rank": 17
     },
     "yds": {
-     "v": 359.8,
+     "v": 363.6,
      "rank": 24
     },
     "pass_yds": {
-     "v": 258.0,
+     "v": 261.6,
      "rank": 30
     },
     "rush_yds": {
-     "v": 101.8,
+     "v": 101.9,
      "rank": 9
     },
     "qb_rush": {
-     "v": 18.2,
-     "rank": 20
+     "v": 16.9,
+     "rank": 15
     },
     "rb_yds": {
-     "v": 116.5,
-     "rank": 10
+     "v": 120.5,
+     "rank": 14
     },
     "wr_yds": {
-     "v": 151.2,
+     "v": 152.8,
      "rank": 21
     },
     "te_yds": {
-     "v": 71.4,
+     "v": 71.1,
      "rank": 31
     },
     "rz_trips": {
-     "v": 3.46,
-     "rank": 19
+     "v": 3.5,
+     "rank": 21
     },
     "epa": {
-     "v": 0.019,
-     "rank": 17
+     "v": 0.018,
+     "rank": 15
     },
     "success": {
-     "v": 0.456,
-     "rank": 20
+     "v": 0.453,
+     "rank": 22
     },
     "explosive": {
-     "v": 3.31,
-     "rank": 11
+     "v": 3.29,
+     "rank": 8
     }
    }
   }

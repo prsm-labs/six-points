@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-21T12:01+00:00",
+ "generated_at": "2026-12-22T23:56+00:00",
  "season": 2026,
- "week": 15,
+ "week": 16,
  "liveFromWeek": 9,
  "rule": {
   "stat": "TD",
@@ -5659,6 +5659,12 @@
     }
    ],
    "updated_at": "2026-12-21T07:01-05:00"
+  },
+  {
+   "week": 16,
+   "replay": false,
+   "picks": [],
+   "updated_at": "2026-12-22T18:56-05:00"
   }
  ]
 }
