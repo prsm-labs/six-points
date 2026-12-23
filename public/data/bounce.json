@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-22T23:56+00:00",
+ "generated_at": "2026-12-23T12:03+00:00",
  "season": 2026,
- "week": 15,
+ "week": 16,
  "rule": {
   "z": 2.0,
   "window": 3,
@@ -59,9 +59,9 @@
   "naive": "last 3 <= 75% of his season, no model -> 69% above"
  },
  "live": {
-  "n": 65,
-  "hits": 54,
-  "void": 0
+  "n": 73,
+  "hits": 58,
+  "void": 1
  },
  "weeks": [
   {
@@ -2358,7 +2358,9 @@
       "28 a game lately vs 23 on the season"
      ],
      "track": 0.779,
-     "trackN": 386
+     "trackN": 386,
+     "actual": 93,
+     "result": "hit"
     },
     {
      "player_id": "00-0037840",
@@ -2394,7 +2396,9 @@
       "38 a game lately vs 77 on the season"
      ],
      "track": 0.779,
-     "trackN": 386
+     "trackN": 386,
+     "actual": 49,
+     "result": "hit"
     },
     {
      "player_id": "00-0040715",
@@ -2428,7 +2432,9 @@
       "54 a game lately vs 78 on the season"
      ],
      "track": 0.666,
-     "trackN": 742
+     "trackN": 742,
+     "actual": 122,
+     "result": "hit"
     },
     {
      "player_id": "00-0040583",
@@ -2464,7 +2470,9 @@
       "54 a game lately vs 56 on the season"
      ],
      "track": 0.666,
-     "trackN": 742
+     "trackN": 742,
+     "actual": 16,
+     "result": "miss"
     },
     {
      "player_id": "00-0036139",
@@ -2497,7 +2505,9 @@
       "27 a game lately vs 41 on the season"
      ],
      "track": 0.666,
-     "trackN": 742
+     "trackN": 742,
+     "actual": 58,
+     "result": "hit"
     },
     {
      "player_id": "00-0039424",
@@ -2533,7 +2543,9 @@
       "29 a game lately vs 42 on the season"
      ],
      "track": 0.666,
-     "trackN": 742
+     "trackN": 742,
+     "result": "void",
+     "actual": null
     },
     {
      "player_id": "00-0033921",
@@ -2568,7 +2580,9 @@
       "29 a game lately vs 31 on the season"
      ],
      "track": 0.666,
-     "trackN": 742
+     "trackN": 742,
+     "actual": 0,
+     "result": "miss"
     },
     {
      "player_id": "00-0033110",
@@ -2604,7 +2618,9 @@
       "28 a game lately vs 32 on the season"
      ],
      "track": 0.666,
-     "trackN": 742
+     "trackN": 742,
+     "actual": 4,
+     "result": "miss"
     },
     {
      "player_id": "00-0037228",
@@ -2640,10 +2656,267 @@
       "66 a game lately vs 97 on the season"
      ],
      "track": 0.666,
-     "trackN": 742
+     "trackN": 742,
+     "actual": 29,
+     "result": "miss"
     }
    ],
    "updated_at": "2026-12-22T18:56-05:00"
+  },
+  {
+   "week": 16,
+   "source": "live",
+   "picks": [
+    {
+     "player_id": "00-0040583",
+     "name": "Woody Marks",
+     "team": "HOU",
+     "opp": "PHI",
+     "pos": "RB",
+     "depth": "RB1",
+     "line": 43.3,
+     "est": 70.9,
+     "z": 3.27,
+     "games": [
+      40,
+      35,
+      21,
+      22,
+      85,
+      81,
+      81,
+      74,
+      65,
+      48,
+      59,
+      55,
+      16
+     ],
+     "last": [
+      59,
+      55,
+      16
+     ],
+     "why": [
+      "role up: +15 yds (teammates out / snaps)",
+      "43 a game lately vs 52 on the season"
+     ],
+     "track": 0.78,
+     "trackN": 388
+    },
+    {
+     "player_id": "00-0037840",
+     "name": "Kyren Williams",
+     "team": "LA",
+     "opp": "SEA",
+     "pos": "RB",
+     "depth": "RB2",
+     "line": 33.0,
+     "est": 57.0,
+     "z": 3.18,
+     "games": [
+      65,
+      97,
+      158,
+      147,
+      76,
+      67,
+      121,
+      59,
+      61,
+      32,
+      65,
+      15,
+      35,
+      49
+     ],
+     "last": [
+      15,
+      35,
+      49
+     ],
+     "why": [
+      "33 a game lately vs 75 on the season"
+     ],
+     "track": 0.78,
+     "trackN": 388
+    },
+    {
+     "player_id": "00-0038120",
+     "name": "Breece Hall",
+     "team": "NYJ",
+     "opp": "NE",
+     "pos": "RB",
+     "depth": "RB1",
+     "line": 42.7,
+     "est": 66.6,
+     "z": 2.93,
+     "games": [
+      118,
+      92,
+      55,
+      87,
+      108,
+      100,
+      23,
+      56,
+      49
+     ],
+     "last": [
+      23,
+      56,
+      49
+     ],
+     "why": [
+      "43 a game lately vs 76 on the season"
+     ],
+     "track": 0.663,
+     "trackN": 748
+    },
+    {
+     "player_id": "00-0037228",
+     "name": "Jaylen Warren",
+     "team": "PIT",
+     "opp": "CAR",
+     "pos": "RB",
+     "depth": "RB1",
+     "line": 60.0,
+     "est": 85.5,
+     "z": 2.76,
+     "games": [
+      73,
+      77,
+      176,
+      126,
+      188,
+      78,
+      137,
+      143,
+      41,
+      29,
+      46,
+      87,
+      64,
+      29
+     ],
+     "last": [
+      87,
+      64,
+      29
+     ],
+     "why": [
+      "60 a game lately vs 92 on the season"
+     ],
+     "track": 0.663,
+     "trackN": 748
+    },
+    {
+     "player_id": "00-0039410",
+     "name": "Ryan Flournoy",
+     "team": "DAL",
+     "opp": "JAX",
+     "pos": "WR",
+     "depth": "WR3",
+     "line": 25.3,
+     "est": 41.1,
+     "z": 2.46,
+     "games": [
+      22,
+      23,
+      22,
+      37,
+      90,
+      40,
+      70,
+      41,
+      53,
+      71,
+      11,
+      33,
+      32
+     ],
+     "last": [
+      11,
+      33,
+      32
+     ],
+     "why": [
+      "25 a game lately vs 42 on the season"
+     ],
+     "track": 0.663,
+     "trackN": 748
+    },
+    {
+     "player_id": "00-0033555",
+     "name": "Mack Hollins",
+     "team": "NE",
+     "opp": "NYJ",
+     "pos": "WR",
+     "depth": "WR2",
+     "line": 29.3,
+     "est": 43.9,
+     "z": 2.2,
+     "games": [
+      51,
+      18,
+      87,
+      53,
+      36,
+      48,
+      32,
+      42,
+      14,
+      32
+     ],
+     "last": [
+      42,
+      14,
+      32
+     ],
+     "why": [
+      "29 a game lately vs 41 on the season"
+     ],
+     "track": 0.663,
+     "trackN": 748
+    },
+    {
+     "player_id": "00-0039424",
+     "name": "Devaughn Vele",
+     "team": "NO",
+     "opp": "ARI",
+     "pos": "WR",
+     "depth": "WR3",
+     "line": 29.3,
+     "est": 43.2,
+     "z": 2.11,
+     "games": [
+      69,
+      64,
+      39,
+      54,
+      26,
+      42,
+      54,
+      17,
+      14,
+      76,
+      27,
+      30,
+      31
+     ],
+     "last": [
+      27,
+      30,
+      31
+     ],
+     "why": [
+      "29 a game lately vs 42 on the season"
+     ],
+     "track": 0.663,
+     "trackN": 748
+    }
+   ],
+   "updated_at": "2026-12-23T07:03-05:00"
   }
  ]
 }

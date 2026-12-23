@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-22T23:56+00:00",
+ "generated_at": "2026-12-23T12:03+00:00",
  "season": 2026,
- "week": 15,
+ "week": 16,
  "rule": {
   "floor": 0.7,
   "last_max": 0.75,
@@ -148,8 +148,8 @@
     ]
    },
    "live": {
-    "n": 45,
-    "hits": 23,
+    "n": 50,
+    "hits": 24,
     "void": 0
    }
   },
@@ -224,18 +224,18 @@
     ]
    },
    "live": {
-    "n": 45,
-    "hits": 8,
+    "n": 50,
+    "hits": 10,
     "void": 0
    }
   }
  },
  "paused": null,
  "live": {
-  "n": 15,
-  "hits": 12,
+  "n": 17,
+  "hits": 13,
   "void": 0,
-  "weeks": 8
+  "weeks": 9
  },
  "weeks": [
   {
@@ -2783,7 +2783,9 @@
      "depth": "RB2",
      "game": "NO-TB",
      "track": 0.765,
-     "trackN": 14
+     "trackN": 14,
+     "actual": 93,
+     "result": "hit"
     },
     {
      "player_id": "00-0033110",
@@ -2802,7 +2804,9 @@
      "depth": "TE1",
      "game": "DAL-LA",
      "track": 0.661,
-     "trackN": 31
+     "trackN": 31,
+     "actual": 4,
+     "result": "miss"
     }
    ],
    "nextGame": {
@@ -2839,7 +2843,9 @@
        2
       ],
       "track": 0.471,
-      "trackN": 110
+      "trackN": 110,
+      "actual": 18,
+      "result": "miss"
      },
      {
       "player_id": "00-0033293",
@@ -2859,7 +2865,9 @@
        2
       ],
       "track": 0.471,
-      "trackN": 110
+      "trackN": 110,
+      "actual": 53,
+      "result": "miss"
      },
      {
       "player_id": "00-0032764",
@@ -2879,7 +2887,9 @@
        2
       ],
       "track": 0.467,
-      "trackN": 110
+      "trackN": 110,
+      "actual": 44,
+      "result": "miss"
      },
      {
       "player_id": "00-0038597",
@@ -2899,7 +2909,9 @@
        2
       ],
       "track": 0.398,
-      "trackN": 77
+      "trackN": 77,
+      "actual": 0,
+      "result": "miss"
      },
      {
       "player_id": "00-0040715",
@@ -2919,7 +2931,9 @@
        2
       ],
       "track": 0.395,
-      "trackN": 77
+      "trackN": 77,
+      "actual": 1,
+      "result": "hit"
      }
     ],
     "long": [
@@ -2941,7 +2955,9 @@
        0
       ],
       "track": 0.289,
-      "trackN": 158
+      "trackN": 158,
+      "actual": 16,
+      "result": "miss"
      },
      {
       "player_id": "00-0033921",
@@ -2961,7 +2977,9 @@
        0
       ],
       "track": 0.289,
-      "trackN": 158
+      "trackN": 158,
+      "actual": 0,
+      "result": "miss"
      },
      {
       "player_id": "00-0040590",
@@ -2981,7 +2999,9 @@
        0
       ],
       "track": 0.178,
-      "trackN": 74
+      "trackN": 74,
+      "actual": 1,
+      "result": "hit"
      },
      {
       "player_id": "00-0040584",
@@ -3001,7 +3021,9 @@
        0
       ],
       "track": 0.177,
-      "trackN": 74
+      "trackN": 74,
+      "actual": 1,
+      "result": "hit"
      },
      {
       "player_id": "00-0038542",
@@ -3021,11 +3043,239 @@
        0
       ],
       "track": 0.118,
-      "trackN": 47
+      "trackN": 47,
+      "actual": 0,
+      "result": "miss"
      }
     ]
    },
    "updated_at": "2026-12-22T18:56-05:00"
+  },
+  {
+   "week": 16,
+   "source": "live",
+   "picks": [],
+   "nextGame": {
+    "teams": [
+     "HOU",
+     "PHI"
+    ],
+    "kickoff": "2026-12-24T20:15:00-05:00",
+    "label": "HOU @ PHI",
+    "closest": {
+     "name": "Dalton Schultz",
+     "team": "HOU",
+     "label": "30+ scrimmage yards",
+     "chance": 0.5389
+    }
+   },
+   "tiers": {
+    "mid": [
+     {
+      "player_id": "00-0032764",
+      "name": "Derrick Henry",
+      "team": "BAL",
+      "opp": "CLE",
+      "pos": "RB",
+      "est": 66.2,
+      "depth": "RB1",
+      "game": "BAL-CLE",
+      "stat": "YDS",
+      "line": 65,
+      "label": "65+ scrimmage yards",
+      "chance": 0.4115,
+      "last": [
+       8,
+       2
+      ],
+      "track": 0.457,
+      "trackN": 113
+     },
+     {
+      "player_id": "00-0040583",
+      "name": "Woody Marks",
+      "team": "HOU",
+      "opp": "PHI",
+      "pos": "RB",
+      "est": 70.9,
+      "depth": "RB1",
+      "game": "HOU-PHI",
+      "stat": "YDS",
+      "line": 75,
+      "label": "75+ scrimmage yards",
+      "chance": 0.3794,
+      "last": [
+       8,
+       2
+      ],
+      "track": 0.399,
+      "trackN": 79
+     },
+     {
+      "player_id": "00-0036322",
+      "name": "Justin Jefferson",
+      "team": "MIN",
+      "opp": "WAS",
+      "pos": "WR",
+      "est": 79.6,
+      "depth": "WR1",
+      "game": "MIN-WAS",
+      "stat": "YDS",
+      "line": 85,
+      "label": "85+ scrimmage yards",
+      "chance": 0.3794,
+      "last": [
+       8,
+       2
+      ],
+      "track": 0.399,
+      "trackN": 79
+     },
+     {
+      "player_id": "00-0039794",
+      "name": "Braelon Allen",
+      "team": "NYJ",
+      "opp": "NE",
+      "pos": "RB",
+      "est": 81.6,
+      "depth": "RB2",
+      "game": "NE-NYJ",
+      "stat": "TD",
+      "line": 1,
+      "label": "Anytime TD",
+      "chance": 0.3775,
+      "last": [
+       8,
+       2
+      ],
+      "track": 0.399,
+      "trackN": 79
+     },
+     {
+      "player_id": "00-0036973",
+      "name": "Travis Etienne",
+      "team": "NO",
+      "opp": "ARI",
+      "pos": "RB",
+      "est": 62.2,
+      "depth": "RB1",
+      "game": "ARI-NO",
+      "stat": "TD",
+      "line": 1,
+      "label": "Anytime TD",
+      "chance": 0.3514,
+      "last": [
+       8,
+       2
+      ],
+      "track": 0.389,
+      "trackN": 79
+     }
+    ],
+    "long": [
+     {
+      "player_id": "00-0039065",
+      "name": "Sam LaPorta",
+      "team": "DET",
+      "opp": "NYG",
+      "pos": "TE",
+      "est": 44.7,
+      "depth": "TE1",
+      "game": "DET-NYG",
+      "stat": "YDS",
+      "line": 65,
+      "label": "65+ scrimmage yards",
+      "chance": 0.168,
+      "last": [
+       8,
+       0
+      ],
+      "track": 0.198,
+      "trackN": 76
+     },
+     {
+      "player_id": "00-0034383",
+      "name": "Dalton Schultz",
+      "team": "HOU",
+      "opp": "PHI",
+      "pos": "TE",
+      "est": 35.6,
+      "depth": "TE1",
+      "game": "HOU-PHI",
+      "stat": "YDS",
+      "line": 50,
+      "label": "50+ scrimmage yards",
+      "chance": 0.168,
+      "last": [
+       8,
+       0
+      ],
+      "track": 0.198,
+      "trackN": 76
+     },
+     {
+      "player_id": "00-0033921",
+      "name": "Chris Godwin Jr.",
+      "team": "TB",
+      "opp": "ATL",
+      "pos": "WR",
+      "est": 27.4,
+      "depth": "WR5",
+      "game": "ATL-TB",
+      "stat": "TD",
+      "line": 1,
+      "label": "Anytime TD",
+      "chance": 0.1512,
+      "last": [
+       8,
+       0
+      ],
+      "track": 0.192,
+      "trackN": 76
+     },
+     {
+      "player_id": "00-0041489",
+      "name": "Germie Bernard",
+      "team": "PIT",
+      "opp": "CAR",
+      "pos": "WR",
+      "est": 36.6,
+      "depth": "WR2",
+      "game": "CAR-PIT",
+      "stat": "TD",
+      "line": 1,
+      "label": "Anytime TD",
+      "chance": 0.1469,
+      "last": [
+       8,
+       0
+      ],
+      "track": 0.137,
+      "trackN": 48
+     },
+     {
+      "player_id": "00-0040122",
+      "name": "Ashton Jeanty",
+      "team": "LV",
+      "opp": "TEN",
+      "pos": "RB",
+      "est": 90.8,
+      "depth": "RB1",
+      "game": "LV-TEN",
+      "stat": "TD2",
+      "line": 2,
+      "label": "2+ TDs",
+      "chance": 0.104,
+      "last": [
+       8,
+       0
+      ],
+      "track": 0.113,
+      "trackN": 48
+     }
+    ]
+   },
+   "updated_at": "2026-12-23T07:03-05:00"
   }
  ]
 }
