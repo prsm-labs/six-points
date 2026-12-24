@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T16:02+00:00",
+ "generated_at": "2026-12-24T12:03+00:00",
  "season": 2026,
  "week": 16,
  "rule": {
@@ -5948,36 +5948,9 @@
      ],
      "track": 0.715,
      "trackN": 690
-    },
-    {
-     "player_id": "00-0036912",
-     "name": "DeVonta Smith",
-     "team": "PHI",
-     "opp": "HOU",
-     "pos": "WR",
-     "depth": "WR1",
-     "line": 78.9,
-     "est": 62.7,
-     "z": 2.04,
-     "games": [
-      53,
-      117,
-      65,
-      75,
-      41,
-      200,
-      60,
-      0,
-      99
-     ],
-     "why": [
-      "one big game (200) lifts his average -- 64 a game in the others"
-     ],
-     "track": 0.715,
-     "trackN": 690
     }
    ],
-   "updated_at": "2026-12-23T11:02-05:00"
+   "updated_at": "2026-12-24T07:03-05:00"
   }
  ]
 }

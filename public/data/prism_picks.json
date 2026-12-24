@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T16:02+00:00",
+ "generated_at": "2026-12-24T12:03+00:00",
  "season": 2026,
  "week": 16,
  "rule": {
@@ -3054,7 +3054,27 @@
   {
    "week": 16,
    "source": "live",
-   "picks": [],
+   "picks": [
+    {
+     "player_id": "00-0038555",
+     "name": "Tank Bigsby",
+     "team": "PHI",
+     "opp": "HOU",
+     "pos": "RB",
+     "line": 25,
+     "label": "25+ scrimmage yards",
+     "chance": 0.7321,
+     "est": 50.0,
+     "last": [
+      8,
+      3
+     ],
+     "depth": "RB1",
+     "game": "HOU-PHI",
+     "track": 0.66,
+     "trackN": 32
+    }
+   ],
    "nextGame": {
     "teams": [
      "HOU",
@@ -3063,10 +3083,10 @@
     "kickoff": "2026-12-24T20:15:00-05:00",
     "label": "HOU @ PHI",
     "closest": {
-     "name": "Dalton Schultz",
-     "team": "HOU",
-     "label": "30+ scrimmage yards",
-     "chance": 0.5389
+     "name": "Tank Bigsby",
+     "team": "PHI",
+     "label": "25+ scrimmage yards",
+     "chance": 0.7321
     }
    },
    "tiers": {
@@ -3097,7 +3117,7 @@
       "team": "HOU",
       "opp": "PHI",
       "pos": "RB",
-      "est": 70.9,
+      "est": 71.0,
       "depth": "RB1",
       "game": "HOU-PHI",
       "stat": "YDS",
@@ -3174,6 +3194,26 @@
     ],
     "long": [
      {
+      "player_id": "00-0034383",
+      "name": "Dalton Schultz",
+      "team": "HOU",
+      "opp": "PHI",
+      "pos": "TE",
+      "est": 36.4,
+      "depth": "TE1",
+      "game": "HOU-PHI",
+      "stat": "YDS",
+      "line": 50,
+      "label": "50+ scrimmage yards",
+      "chance": 0.1834,
+      "last": [
+       8,
+       0
+      ],
+      "track": 0.205,
+      "trackN": 76
+     },
+     {
       "player_id": "00-0039065",
       "name": "Sam LaPorta",
       "team": "DET",
@@ -3185,26 +3225,6 @@
       "stat": "YDS",
       "line": 65,
       "label": "65+ scrimmage yards",
-      "chance": 0.168,
-      "last": [
-       8,
-       0
-      ],
-      "track": 0.198,
-      "trackN": 76
-     },
-     {
-      "player_id": "00-0034383",
-      "name": "Dalton Schultz",
-      "team": "HOU",
-      "opp": "PHI",
-      "pos": "TE",
-      "est": 35.6,
-      "depth": "TE1",
-      "game": "HOU-PHI",
-      "stat": "YDS",
-      "line": 50,
-      "label": "50+ scrimmage yards",
       "chance": 0.168,
       "last": [
        8,
@@ -3275,7 +3295,7 @@
      }
     ]
    },
-   "updated_at": "2026-12-23T11:02-05:00"
+   "updated_at": "2026-12-24T07:03-05:00"
   }
  ]
 }

@@ -14863,6 +14863,106 @@
         "status": "Questionable",
         "injury": "Knee"
       }
+    ],
+    "16": [
+      {
+        "team": "HOU",
+        "name": "Tommy Togiai",
+        "position": "DT",
+        "status": "Out",
+        "injury": "Hip"
+      },
+      {
+        "team": "HOU",
+        "name": "Ed Ingram",
+        "position": "G",
+        "status": "Out",
+        "injury": "Ankle"
+      },
+      {
+        "team": "HOU",
+        "name": "Henry To'oTo'o",
+        "position": "LB",
+        "status": "Out",
+        "injury": "Hand"
+      },
+      {
+        "team": "HOU",
+        "name": "Tank Dell",
+        "position": "WR",
+        "status": "Questionable",
+        "injury": "Abdomen"
+      },
+      {
+        "team": "HOU",
+        "name": "Marlin Klein",
+        "position": "TE",
+        "status": "Out",
+        "injury": "Concussion"
+      },
+      {
+        "team": "PHI",
+        "name": "Jonathan Jones",
+        "position": "CB",
+        "status": "Questionable",
+        "injury": "Ankle"
+      },
+      {
+        "team": "PHI",
+        "name": "Saquon Barkley",
+        "position": "RB",
+        "status": "Out",
+        "injury": "Neck"
+      },
+      {
+        "team": "PHI",
+        "name": "Riq Woolen",
+        "position": "CB",
+        "status": "Out",
+        "injury": "Quadricep"
+      },
+      {
+        "team": "PHI",
+        "name": "Jalen Carter",
+        "position": "DT",
+        "status": "Questionable",
+        "injury": "Neck"
+      },
+      {
+        "team": "PHI",
+        "name": "Byron Young",
+        "position": "DT",
+        "status": "Out",
+        "injury": "Pectoral"
+      },
+      {
+        "team": "PHI",
+        "name": "Kelee Ringo",
+        "position": "CB",
+        "status": "Questionable",
+        "injury": "Hamstring"
+      },
+      {
+        "team": "PHI",
+        "name": "Joe Milton III",
+        "position": "QB",
+        "status": "Out",
+        "injury": "Ankle"
+      },
+      {
+        "team": "PHI",
+        "name": "Will Shipley",
+        "position": "RB",
+        "status": "Out",
+        "injury": "Abdomen"
+      },
+      {
+        "team": "PHI",
+        "name": "Darius Cooper",
+        "position": "WR",
+        "status": "Out",
+        "injury": "Knee"
+      }
     ]
   }
 }

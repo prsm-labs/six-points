@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T16:02+00:00",
+ "generated_at": "2026-12-24T12:03+00:00",
  "season": 2026,
  "week": 16,
  "liveFromWeek": 10,
@@ -1503,7 +1503,7 @@
      "rzSeason": 0.67,
      "pct": 1.0,
      "rank": 1,
-     "of": 67,
+     "of": 66,
      "result": null
     },
     {
@@ -1517,25 +1517,9 @@
      "tch3": 6.0,
      "gp": 3,
      "rzSeason": 0.83,
-     "pct": 0.9916,
+     "pct": 0.9915,
      "rank": 2,
-     "of": 119,
-     "result": null
-    },
-    {
-     "player_id": "00-0039066",
-     "name": "Michael Mayer",
-     "team": "LV",
-     "opp": "TEN",
-     "pos": "TE",
-     "chance": 0.2558,
-     "rz3": 1.5,
-     "tch3": 5.5,
-     "gp": 2,
-     "rzSeason": 0.47,
-     "pct": 0.9851,
-     "rank": 2,
-     "of": 67,
+     "of": 118,
      "result": null
     },
     {
@@ -1549,9 +1533,9 @@
      "tch3": 6.7,
      "gp": 3,
      "rzSeason": 1.23,
-     "pct": 0.9701,
+     "pct": 0.9697,
      "rank": 3,
-     "of": 67,
+     "of": 66,
      "result": null
     },
     {
@@ -1565,9 +1549,9 @@
      "tch3": 6.0,
      "gp": 3,
      "rzSeason": 0.56,
-     "pct": 0.8992,
+     "pct": 0.8983,
      "rank": 13,
-     "of": 119,
+     "of": 118,
      "result": null
     },
     {
@@ -1581,9 +1565,9 @@
      "tch3": 6.7,
      "gp": 3,
      "rzSeason": 0.79,
-     "pct": 0.8824,
+     "pct": 0.8814,
      "rank": 15,
-     "of": 119,
+     "of": 118,
      "result": null
     },
     {
@@ -1597,9 +1581,9 @@
      "tch3": 6.3,
      "gp": 3,
      "rzSeason": 0.67,
-     "pct": 0.8806,
+     "pct": 0.8788,
      "rank": 9,
-     "of": 67,
+     "of": 66,
      "result": null
     },
     {
@@ -1613,13 +1597,29 @@
      "tch3": 5.3,
      "gp": 3,
      "rzSeason": 1.11,
-     "pct": 0.8739,
+     "pct": 0.8729,
      "rank": 16,
-     "of": 119,
+     "of": 118,
+     "result": null
+    },
+    {
+     "player_id": "00-0040242",
+     "name": "Jacory Croskey-Merritt",
+     "team": "WAS",
+     "opp": "MIN",
+     "pos": "RB",
+     "chance": 0.2892,
+     "rz3": 3.67,
+     "tch3": 15.0,
+     "gp": 3,
+     "rzSeason": 2.4,
+     "pct": 0.8514,
+     "rank": 12,
+     "of": 74,
      "result": null
     }
    ],
-   "updated_at": "2026-12-23T11:02-05:00"
+   "updated_at": "2026-12-24T07:03-05:00"
   }
  ]
 }
