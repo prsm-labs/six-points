@@ -1,0 +1,673 @@
+{
+ "_meta": {
+  "season": 2026,
+  "week": 16,
+  "market": "player_anytime_td",
+  "source": "The Odds API (region us)",
+  "fetches": [
+   {
+    "at": "2026-12-24T16:02:26+00:00",
+    "games": [
+     "HOU@PHI"
+    ],
+    "creditsLeft": 295
+   }
+  ],
+  "updated": "2026-12-24T16:02:26+00:00",
+  "creditsLeft": 295
+ },
+ "games": {
+  "HOU@PHI": {
+   "fetchedAt": "2026-12-24T16:02:26+00:00",
+   "eventId": "3f226ec5402c6ec4d84a59be80c2fa67",
+   "players": 26,
+   "books": [
+    "BOL",
+    "BOV",
+    "BR",
+    "DK",
+    "FD",
+    "MGM"
+   ]
+  }
+ },
+ "players": {
+  "00-0040583": {
+   "name": "Woody Marks",
+   "team": "HOU",
+   "game": "HOU@PHI",
+   "books": {
+    "DK": 165,
+    "FD": 170,
+    "MGM": 180,
+    "BOL": 160,
+    "BR": 170,
+    "BOV": 165
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA399215848%232412510276_13L88808Q11052217445Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635982496&selectionId=80633759",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44117-5164001-8782288&type=Single",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028825130?coupon={pickType}|4465781312|{wagerAmount}"
+   },
+   "best": 180,
+   "bestBook": "MGM",
+   "bestImplied": 35.7,
+   "medianImplied": 37.4,
+   "fetchedAt": "2026-12-24T16:02:26+00:00"
+  },
+  "00-0038555": {
+   "name": "Tank Bigsby",
+   "team": "PHI",
+   "game": "HOU@PHI",
+   "books": {
+    "DK": 170,
+    "FD": 185,
+    "MGM": 180,
+    "BOL": 150,
+    "BR": 135,
+    "BOV": 170
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA399215848%232412510250_13L88808Q1-1590192372Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635982496&selectionId=37105715",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44117-5163977-8782175&type=Single",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028825130?coupon={pickType}|4465781320|{wagerAmount}"
+   },
+   "best": 185,
+   "bestBook": "FD",
+   "bestImplied": 35.1,
+   "medianImplied": 37.0,
+   "fetchedAt": "2026-12-24T16:02:26+00:00"
+  },
+  "00-0036554": {
+   "name": "Nico Collins",
+   "team": "HOU",
+   "game": "HOU@PHI",
+   "books": {
+    "DK": 170,
+    "FD": 175,
+    "MGM": 170,
+    "BOL": 160,
+    "BR": 175,
+    "BOV": 170
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA399215848%232412510312_13L88808Q11759839095Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635982496&selectionId=26919599",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44117-5163998-8782282&type=Single",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028825130?coupon={pickType}|4465762149|{wagerAmount}"
+   },
+   "best": 175,
+   "bestBook": "FD",
+   "bestImplied": 36.4,
+   "medianImplied": 37.0,
+   "fetchedAt": "2026-12-24T16:02:26+00:00"
+  },
+  "00-0036912": {
+   "name": "DeVonta Smith",
+   "team": "PHI",
+   "game": "HOU@PHI",
+   "books": {
+    "DK": 260,
+    "FD": 270,
+    "MGM": 270,
+    "BOL": 250,
+    "BR": 260,
+    "BOV": 260
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA399215848%232412509733_13L88808Q1-911882280Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635982496&selectionId=16602548",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44117-5164022-8782330&type=Single",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028825130?coupon={pickType}|4465762163|{wagerAmount}"
+   },
+   "best": 270,
+   "bestBook": "FD",
+   "bestImplied": 27.0,
+   "medianImplied": 27.8,
+   "fetchedAt": "2026-12-24T16:02:26+00:00"
+  },
+  "00-0039849": {
+   "name": "Marvin Harrison Jr.",
+   "team": "HOU",
+   "game": "HOU@PHI",
+   "books": {
+    "DK": 370,
+    "FD": 380,
+    "MGM": 380,
+    "BOL": 350,
+    "BR": 410,
+    "BOV": 370
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA399215848%232412510341_13L88808Q12058064406Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635982496&selectionId=42323722",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44117-5164028-8782342&type=Single",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028825130?coupon={pickType}|4465762185|{wagerAmount}"
+   },
+   "best": 410,
+   "bestBook": "BR",
+   "bestImplied": 19.6,
+   "medianImplied": 21.1,
+   "fetchedAt": "2026-12-24T16:02:26+00:00"
+  },
+  "00-0038618": {
+   "name": "Xavier Hutchinson",
+   "team": "HOU",
+   "game": "HOU@PHI",
+   "books": {
+    "DK": 390,
+    "FD": 440,
+    "MGM": 400,
+    "BOL": 350,
+    "BR": 360,
+    "BOV": 390
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA399215848%232412510406_13L88808Q1-1444150535Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635982496&selectionId=37579239",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44117-5164007-8782300&type=Single",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028825130?coupon={pickType}|4465781314|{wagerAmount}"
+   },
+   "best": 440,
+   "bestBook": "FD",
+   "bestImplied": 18.5,
+   "medianImplied": 20.4,
+   "fetchedAt": "2026-12-24T16:02:26+00:00"
+  },
+  "00-0039405": {
+   "name": "Jawhar Jordan",
+   "team": "HOU",
+   "game": "HOU@PHI",
+   "books": {
+    "DK": 400,
+    "FD": 390,
+    "MGM": 333,
+    "BOL": 350,
+    "BR": 295,
+    "BOV": 400
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA399215848%232412528869_13L88808Q1-886948434Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635982496&selectionId=48273223",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44117-5164027-8782340&type=Single",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028825130?coupon={pickType}|4465781318|{wagerAmount}"
+   },
+   "best": 400,
+   "bestBook": "DK",
+   "bestImplied": 20.0,
+   "medianImplied": 21.3,
+   "fetchedAt": "2026-12-24T16:02:26+00:00"
+  },
+  "00-0034383": {
+   "name": "Dalton Schultz",
+   "team": "HOU",
+   "game": "HOU@PHI",
+   "books": {
+    "DK": 425,
+    "FD": 400,
+    "MGM": 450,
+    "BOL": 350,
+    "BR": 380,
+    "BOV": 420
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA399215848%232412510322_13L88808Q12038958166Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635982496&selectionId=10680465",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44117-5164014-8782314&type=Single",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028825130?coupon={pickType}|4465762155|{wagerAmount}"
+   },
+   "best": 450,
+   "bestBook": "MGM",
+   "bestImplied": 18.2,
+   "medianImplied": 19.6,
+   "fetchedAt": "2026-12-24T16:02:26+00:00"
+  },
+  "00-0038977": {
+   "name": "Tank Dell",
+   "team": "HOU",
+   "game": "HOU@PHI",
+   "books": {
+    "DK": 425,
+    "FD": 420,
+    "MGM": 400,
+    "BOL": 350,
+    "BR": 340,
+    "BOV": 420
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA399215848%232412510362_13L88808Q11057552796Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635982496&selectionId=59506276",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44117-5164011-8782308&type=Single",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028825130?coupon={pickType}|4465762177|{wagerAmount}"
+   },
+   "best": 425,
+   "bestBook": "DK",
+   "bestImplied": 19.0,
+   "medianImplied": 19.6,
+   "fetchedAt": "2026-12-24T16:02:26+00:00"
+  },
+  "00-0034351": {
+   "name": "Dallas Goedert",
+   "team": "PHI",
+   "game": "HOU@PHI",
+   "books": {
+    "DK": 550,
+    "FD": 550,
+    "MGM": 475,
+    "BOL": 450,
+    "BR": 575,
+    "BOV": 525
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA399215848%232412556319_13L88808Q1-1879851941Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635982496&selectionId=18545062",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44117-5163983-8782189&type=Single",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028825130?coupon={pickType}|4465762167|{wagerAmount}"
+   },
+   "best": 575,
+   "bestBook": "BR",
+   "bestImplied": 14.8,
+   "medianImplied": 15.7,
+   "fetchedAt": "2026-12-24T16:02:26+00:00"
+  },
+  "00-0040867": {
+   "name": "Makai Lemon",
+   "team": "PHI",
+   "game": "HOU@PHI",
+   "books": {
+    "DK": 600,
+    "FD": 600,
+    "MGM": 650,
+    "BOL": 550,
+    "BR": 600,
+    "BOV": 600
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA399215848%232412509805_13L88808Q11792281206Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635982496&selectionId=82342249",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44117-5163969-8782157&type=Single",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028825130?coupon={pickType}|4465762143|{wagerAmount}"
+   },
+   "best": 650,
+   "bestBook": "MGM",
+   "bestImplied": 13.3,
+   "medianImplied": 14.3,
+   "fetchedAt": "2026-12-24T16:02:26+00:00"
+  },
+  "00-0039163": {
+   "name": "C.J. Stroud",
+   "team": "HOU",
+   "game": "HOU@PHI",
+   "books": {
+    "DK": 750,
+    "FD": 750,
+    "MGM": 725,
+    "BOL": 700,
+    "BR": 700,
+    "BOV": 725
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA399215848%232412510429_13L88808Q1242387080Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635982496&selectionId=55432689",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44117-5164004-8782294&type=Single",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028825130?coupon={pickType}|4465781306|{wagerAmount}"
+   },
+   "best": 750,
+   "bestBook": "DK",
+   "bestImplied": 11.8,
+   "medianImplied": 12.1,
+   "fetchedAt": "2026-12-24T16:02:26+00:00"
+  },
+  "00-0036265": {
+   "name": "AJ Dillon",
+   "team": "PHI",
+   "game": "HOU@PHI",
+   "books": {
+    "DK": 950,
+    "FD": 850,
+    "MGM": 950,
+    "BOL": 800,
+    "BR": 1000,
+    "BOV": 900
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA399215848%232412509908_13L88808Q1-84575987Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635982496&selectionId=16545764",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44117-5220010-8897406&type=Single",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028825130?coupon={pickType}|4469013069|{wagerAmount}"
+   },
+   "best": 1000,
+   "bestBook": "BR",
+   "bestImplied": 9.1,
+   "medianImplied": 9.8,
+   "fetchedAt": "2026-12-24T16:02:26+00:00"
+  },
+  "00-0041483": {
+   "name": "Eli Stowers",
+   "team": "PHI",
+   "game": "HOU@PHI",
+   "books": {
+    "DK": 1000,
+    "FD": 1100,
+    "MGM": 1000,
+    "BOL": 900,
+    "BR": 700,
+    "BOV": 1000
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA399215848%232412509998_13L88808Q1-2073655602Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635982496&selectionId=95394742",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44117-5164009-8782304&type=Single",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028825130?coupon={pickType}|4465781304|{wagerAmount}"
+   },
+   "best": 1100,
+   "bestBook": "FD",
+   "bestImplied": 8.3,
+   "medianImplied": 9.1,
+   "fetchedAt": "2026-12-24T16:02:26+00:00"
+  },
+  "00-0038400": {
+   "name": "Tanner McKee",
+   "team": "PHI",
+   "game": "HOU@PHI",
+   "books": {
+    "DK": 1200,
+    "FD": 1300,
+    "MGM": 1150,
+    "BOL": 1100,
+    "BR": 850,
+    "BOV": 1200
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA399215848%232412509967_13L88808Q1-70220447Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635982496&selectionId=42323728",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44117-5164032-8782350&type=Single",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028825130?coupon={pickType}|4465762181|{wagerAmount}"
+   },
+   "best": 1300,
+   "bestBook": "FD",
+   "bestImplied": 7.1,
+   "medianImplied": 7.8,
+   "fetchedAt": "2026-12-24T16:02:26+00:00"
+  },
+  "00-0034981": {
+   "name": "Foster Moreau",
+   "team": "HOU",
+   "game": "HOU@PHI",
+   "books": {
+    "DK": 1200,
+    "FD": 1200,
+    "MGM": 1100,
+    "BOL": 1100,
+    "BR": 1200,
+    "BOV": 1200
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA399215848%232412510411_13L88808Q1-1461677560Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635982496&selectionId=23736044",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44117-5164023-8782332&type=Single",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028825130?coupon={pickType}|4465781308|{wagerAmount}"
+   },
+   "best": 1200,
+   "bestBook": "DK",
+   "bestImplied": 7.7,
+   "medianImplied": 7.7,
+   "fetchedAt": "2026-12-24T16:02:26+00:00"
+  },
+  "00-0038608": {
+   "name": "Kayshon Boutte",
+   "team": "HOU",
+   "game": "HOU@PHI",
+   "books": {
+    "DK": 1200,
+    "FD": 1200,
+    "MGM": 1250,
+    "BOL": 1100,
+    "BR": 1200,
+    "BOV": 1200
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA399215848%232412528872_13L88808Q1401138925Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635982496&selectionId=42323731",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44117-5164018-8782322&type=Single",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028825130?coupon={pickType}|4465762187|{wagerAmount}"
+   },
+   "best": 1250,
+   "bestBook": "MGM",
+   "bestImplied": 7.4,
+   "medianImplied": 7.7,
+   "fetchedAt": "2026-12-24T16:02:26+00:00"
+  },
+  "00-0036980": {
+   "name": "Elijah Moore",
+   "team": "PHI",
+   "game": "HOU@PHI",
+   "books": {
+    "DK": 1300,
+    "FD": 1300,
+    "MGM": 1300,
+    "BOL": 1100,
+    "BR": 1400,
+    "BOV": 1300
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA399215848%232412510068_13L88808Q1278563167Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635982496&selectionId=39323492",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44117-5163963-8782147&type=Single",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028825130?coupon={pickType}|4465784242|{wagerAmount}"
+   },
+   "best": 1400,
+   "bestBook": "BR",
+   "bestImplied": 6.7,
+   "medianImplied": 7.1,
+   "fetchedAt": "2026-12-24T16:02:26+00:00"
+  },
+  "00-0039359": {
+   "name": "Cade Stover",
+   "team": "HOU",
+   "game": "HOU@PHI",
+   "books": {
+    "DK": 1400,
+    "FD": 1200,
+    "MGM": 1750,
+    "BOL": 1100,
+    "BR": 1600,
+    "BOV": 1400
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA399215848%232412510470_13L88808Q1611489861Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635982496&selectionId=42217796",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44117-5226483-8910898&type=Single",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028825130?coupon={pickType}|4465762209|{wagerAmount}"
+   },
+   "best": 1750,
+   "bestBook": "MGM",
+   "bestImplied": 5.4,
+   "medianImplied": 6.7,
+   "fetchedAt": "2026-12-24T16:02:26+00:00"
+  },
+  "00-0038705": {
+   "name": "Emari Demercado",
+   "team": "HOU",
+   "game": "HOU@PHI",
+   "books": {
+    "DK": 1600,
+    "FD": 1200,
+    "MGM": 1850,
+    "BOL": 1100,
+    "BR": 2500,
+    "BOV": 1600
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA399215848%232412510382_13L88808Q1-1148361646Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635982496&selectionId=48141496",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44117-5163967-8782155&type=Single",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028825130?coupon={pickType}|4465762173|{wagerAmount}"
+   },
+   "best": 2500,
+   "bestBook": "BR",
+   "bestImplied": 3.8,
+   "medianImplied": 5.9,
+   "fetchedAt": "2026-12-24T16:02:26+00:00"
+  },
+  "00-0038519": {
+   "name": "Nikko Remigio",
+   "team": "HOU",
+   "game": "HOU@PHI",
+   "books": {
+    "DK": 2500,
+    "FD": 3000,
+    "MGM": 2000,
+    "BOL": 1900,
+    "BR": 1400,
+    "BOV": 2500
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA399215848%232412510446_13L88808Q11489584874Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635982496&selectionId=48502406",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44117-5163982-8782191&type=Single",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028825130?coupon={pickType}|4465781342|{wagerAmount}"
+   },
+   "best": 3000,
+   "bestBook": "FD",
+   "bestImplied": 3.2,
+   "medianImplied": 4.3,
+   "fetchedAt": "2026-12-24T16:02:26+00:00"
+  },
+  "00-0036556": {
+   "name": "Brevin Jordan",
+   "team": "HOU",
+   "game": "HOU@PHI",
+   "books": {
+    "DK": 2500,
+    "FD": 2200,
+    "MGM": 2200,
+    "BOL": 1900,
+    "BR": 2200,
+    "BOV": 2500
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA399215848%232412510458_13L88808Q1-1709852967Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635982496&selectionId=37461956",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44117-5226482-8910896&type=Single",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028825130?coupon={pickType}|4465762151|{wagerAmount}"
+   },
+   "best": 2500,
+   "bestBook": "DK",
+   "bestImplied": 3.8,
+   "medianImplied": 4.3,
+   "fetchedAt": "2026-12-24T16:02:26+00:00"
+  },
+  "00-0030061": {
+   "name": "Zach Ertz",
+   "team": "PHI",
+   "game": "HOU@PHI",
+   "books": {
+    "DK": 2800,
+    "FD": 2500,
+    "MGM": 2200,
+    "BOL": 1700,
+    "BR": 1200,
+    "BOV": 2800
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA399215848%232412588222_13L88808Q1-1119514719Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635982496&selectionId=7927235",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44117-5220018-8897422&type=Single",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028825130?coupon={pickType}|4465762175|{wagerAmount}"
+   },
+   "best": 2800,
+   "bestBook": "DK",
+   "bestImplied": 3.4,
+   "medianImplied": 4.1,
+   "fetchedAt": "2026-12-24T16:02:26+00:00"
+  },
+  "00-0037132": {
+   "name": "Britain Covey",
+   "team": "PHI",
+   "game": "HOU@PHI",
+   "books": {
+    "DK": 3000,
+    "FD": 2200,
+    "MGM": 3000,
+    "BOL": 2400,
+    "BR": 4000,
+    "BOV": 2800
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA399215848%232412510104_13L88808Q11205947555Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635982496&selectionId=41915986",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44117-5163964-8782149&type=Single",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028825130?coupon={pickType}|4465762203|{wagerAmount}"
+   },
+   "best": 4000,
+   "bestBook": "BR",
+   "bestImplied": 2.4,
+   "medianImplied": 3.3,
+   "fetchedAt": "2026-12-24T16:02:26+00:00"
+  },
+  "00-0033246": {
+   "name": "Johnny Mundt",
+   "team": "PHI",
+   "game": "HOU@PHI",
+   "books": {
+    "DK": 3500,
+    "FD": 3300,
+    "MGM": 3500,
+    "BOL": 2900,
+    "BR": 1800,
+    "BOV": 3300
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA399215848%232412510181_13L88808Q1880735665Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635982496&selectionId=9147098",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44117-5205579-8869190&type=Single",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028825130?coupon={pickType}|4465781316|{wagerAmount}"
+   },
+   "best": 3500,
+   "bestBook": "DK",
+   "bestImplied": 2.8,
+   "medianImplied": 2.9,
+   "fetchedAt": "2026-12-24T16:02:26+00:00"
+  },
+  "00-0037086": {
+   "name": "Grant Calcaterra",
+   "team": "PHI",
+   "game": "HOU@PHI",
+   "books": {
+    "DK": 3500,
+    "FD": 3300,
+    "BOL": 2900,
+    "BR": 2400,
+    "BOV": 3300
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA399215848%232412510222_13L88808Q11005476786Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635982496&selectionId=16602373",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028825130?coupon={pickType}|4465762189|{wagerAmount}"
+   },
+   "best": 3500,
+   "bestBook": "DK",
+   "bestImplied": 2.8,
+   "medianImplied": 2.9,
+   "fetchedAt": "2026-12-24T16:02:26+00:00"
+  }
+ },
+ "unmatched": [],
+ "dst": {
+  "HOU": {
+   "DK": 380,
+   "FD": 600,
+   "MGM": 390,
+   "BOV": 380
+  },
+  "PHI": {
+   "DK": 450,
+   "FD": 1000,
+   "MGM": 625,
+   "BOV": 440
+  }
+ }
+}
