@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T16:02+00:00",
+ "generated_at": "2026-12-25T20:07+00:00",
  "season": 2026,
  "week": 16,
  "rule": {
@@ -3077,16 +3077,16 @@
    ],
    "nextGame": {
     "teams": [
-     "CHI",
-     "GB"
+     "BUF",
+     "DEN"
     ],
-    "kickoff": "2026-12-25T13:00:00-05:00",
-    "label": "GB @ CHI",
+    "kickoff": "2026-12-25T16:30:00-05:00",
+    "label": "BUF @ DEN",
     "closest": {
-     "name": "MarShawn Lloyd",
-     "team": "GB",
+     "name": "Keon Coleman",
+     "team": "BUF",
      "label": "25+ scrimmage yards",
-     "chance": 0.5284
+     "chance": 0.4825
     }
    },
    "tiers": {
@@ -3295,7 +3295,7 @@
      }
     ]
    },
-   "updated_at": "2026-12-25T11:02-05:00"
+   "updated_at": "2026-12-25T15:07-05:00"
   }
  ]
 }
