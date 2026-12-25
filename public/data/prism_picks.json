@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T00:07+00:00",
+ "generated_at": "2026-12-25T12:02+00:00",
  "season": 2026,
  "week": 16,
  "rule": {
@@ -3077,16 +3077,16 @@
    ],
    "nextGame": {
     "teams": [
-     "HOU",
-     "PHI"
+     "CHI",
+     "GB"
     ],
-    "kickoff": "2026-12-24T20:15:00-05:00",
-    "label": "HOU @ PHI",
+    "kickoff": "2026-12-25T13:00:00-05:00",
+    "label": "GB @ CHI",
     "closest": {
-     "name": "Tank Bigsby",
-     "team": "PHI",
+     "name": "MarShawn Lloyd",
+     "team": "GB",
      "label": "25+ scrimmage yards",
-     "chance": 0.7321
+     "chance": 0.5284
     }
    },
    "tiers": {
@@ -3194,26 +3194,6 @@
     ],
     "long": [
      {
-      "player_id": "00-0038797",
-      "name": "Emanuel Wilson",
-      "team": "SEA",
-      "opp": "LA",
-      "pos": "RB",
-      "est": 94.6,
-      "depth": "RB2",
-      "game": "LA-SEA",
-      "stat": "YDS",
-      "line": 125,
-      "label": "125+ scrimmage yards",
-      "chance": 0.1834,
-      "last": [
-       8,
-       0
-      ],
-      "track": 0.205,
-      "trackN": 76
-     },
-     {
       "player_id": "00-0034383",
       "name": "Dalton Schultz",
       "team": "HOU",
@@ -3225,6 +3205,26 @@
       "stat": "YDS",
       "line": 50,
       "label": "50+ scrimmage yards",
+      "chance": 0.1834,
+      "last": [
+       8,
+       0
+      ],
+      "track": 0.205,
+      "trackN": 76
+     },
+     {
+      "player_id": "00-0038797",
+      "name": "Emanuel Wilson",
+      "team": "SEA",
+      "opp": "LA",
+      "pos": "RB",
+      "est": 94.6,
+      "depth": "RB2",
+      "game": "LA-SEA",
+      "stat": "YDS",
+      "line": 125,
+      "label": "125+ scrimmage yards",
       "chance": 0.1834,
       "last": [
        8,
@@ -3295,7 +3295,7 @@
      }
     ]
    },
-   "updated_at": "2026-12-24T19:07-05:00"
+   "updated_at": "2026-12-25T07:02-05:00"
   }
  ]
 }
