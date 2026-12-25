@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T20:07+00:00",
+ "generated_at": "2026-12-25T00:07+00:00",
  "season": 2026,
  "week": 16,
  "rule": {
@@ -5609,38 +5609,6 @@
      "trackN": 552
     },
     {
-     "player_id": "00-0038543",
-     "name": "Jaxon Smith-Njigba",
-     "team": "SEA",
-     "opp": "LA",
-     "pos": "WR",
-     "depth": "WR1",
-     "line": 117.3,
-     "est": 86.8,
-     "z": 3.27,
-     "games": [
-      122,
-      155,
-      128,
-      76,
-      118,
-      134,
-      163,
-      118,
-      51,
-      171,
-      138,
-      32,
-      171,
-      65
-     ],
-     "why": [
-      "his usage (10.1 touches a game) projects below what he's averaged"
-     ],
-     "track": 0.812,
-     "trackN": 552
-    },
-    {
      "player_id": "00-0041013",
      "name": "Emmett Johnson",
      "team": "KC",
@@ -5723,6 +5691,38 @@
      "trackN": 552
     },
     {
+     "player_id": "00-0038543",
+     "name": "Jaxon Smith-Njigba",
+     "team": "SEA",
+     "opp": "LA",
+     "pos": "WR",
+     "depth": "WR1",
+     "line": 117.3,
+     "est": 89.1,
+     "z": 2.99,
+     "games": [
+      122,
+      155,
+      128,
+      76,
+      118,
+      134,
+      163,
+      118,
+      51,
+      171,
+      138,
+      32,
+      171,
+      65
+     ],
+     "why": [
+      "his usage (10.1 touches a game) projects below what he's averaged"
+     ],
+     "track": 0.715,
+     "trackN": 690
+    },
+    {
      "player_id": "00-0036020",
      "name": "Salvon Ahmed",
      "team": "CHI",
@@ -5798,34 +5798,6 @@
      ],
      "why": [
       "one big game (86) lifts his average -- 37 a game in the others"
-     ],
-     "track": 0.715,
-     "trackN": 690
-    },
-    {
-     "player_id": "00-0038797",
-     "name": "Emanuel Wilson",
-     "team": "SEA",
-     "opp": "LA",
-     "pos": "RB",
-     "depth": "RB2",
-     "line": 72.8,
-     "est": 54.9,
-     "z": 2.42,
-     "games": [
-      3,
-      92,
-      14,
-      120,
-      72,
-      52,
-      115,
-      102,
-      72,
-      86
-     ],
-     "why": [
-      "one big game (120) lifts his average -- 68 a game in the others"
      ],
      "track": 0.715,
      "trackN": 690
@@ -5950,7 +5922,7 @@
      "trackN": 690
     }
    ],
-   "updated_at": "2026-12-24T15:07-05:00"
+   "updated_at": "2026-12-24T19:07-05:00"
   }
  ]
 }

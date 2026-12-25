@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T20:07+00:00",
+ "generated_at": "2026-12-25T00:07+00:00",
  "season": 2026,
  "week": 16,
  "rule": {
@@ -2675,8 +2675,8 @@
      "pos": "RB",
      "depth": "RB1",
      "line": 43.3,
-     "est": 71.0,
-     "z": 3.28,
+     "est": 72.6,
+     "z": 3.43,
      "games": [
       40,
       35,
@@ -2698,7 +2698,7 @@
       16
      ],
      "why": [
-      "role up: +15 yds (teammates out / snaps)",
+      "role up: +16 yds (teammates out / snaps)",
       "43 a game lately vs 52 on the season"
      ],
      "track": 0.78,
@@ -2847,6 +2847,42 @@
      "trackN": 748
     },
     {
+     "player_id": "00-0036554",
+     "name": "Nico Collins",
+     "team": "HOU",
+     "opp": "PHI",
+     "pos": "WR",
+     "depth": "WR1",
+     "line": 45.0,
+     "est": 63.0,
+     "z": 2.27,
+     "games": [
+      82,
+      118,
+      56,
+      79,
+      6,
+      55,
+      94,
+      58,
+      102,
+      15,
+      83,
+      37
+     ],
+     "last": [
+      15,
+      83,
+      37
+     ],
+     "why": [
+      "role up: +5 yds (teammates out / snaps)",
+      "45 a game lately vs 65 on the season"
+     ],
+     "track": 0.663,
+     "trackN": 748
+    },
+    {
      "player_id": "00-0033555",
      "name": "Mack Hollins",
      "team": "NE",
@@ -2916,7 +2952,7 @@
      "trackN": 748
     }
    ],
-   "updated_at": "2026-12-24T15:07-05:00"
+   "updated_at": "2026-12-24T19:07-05:00"
   }
  ]
 }

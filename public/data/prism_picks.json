@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T20:07+00:00",
+ "generated_at": "2026-12-25T00:07+00:00",
  "season": 2026,
  "week": 16,
  "rule": {
@@ -3092,6 +3092,26 @@
    "tiers": {
     "mid": [
      {
+      "player_id": "00-0033293",
+      "name": "Aaron Jones",
+      "team": "MIN",
+      "opp": "WAS",
+      "pos": "RB",
+      "est": 63.5,
+      "depth": "RB2",
+      "game": "MIN-WAS",
+      "stat": "YDS",
+      "line": 60,
+      "label": "60+ scrimmage yards",
+      "chance": 0.4258,
+      "last": [
+       8,
+       2
+      ],
+      "track": 0.461,
+      "trackN": 113
+     },
+     {
       "player_id": "00-0032764",
       "name": "Derrick Henry",
       "team": "BAL",
@@ -3117,38 +3137,18 @@
       "team": "HOU",
       "opp": "PHI",
       "pos": "RB",
-      "est": 71.0,
+      "est": 72.6,
       "depth": "RB1",
       "game": "HOU-PHI",
       "stat": "YDS",
       "line": 75,
       "label": "75+ scrimmage yards",
-      "chance": 0.3794,
+      "chance": 0.3972,
       "last": [
        8,
        2
       ],
-      "track": 0.399,
-      "trackN": 79
-     },
-     {
-      "player_id": "00-0036322",
-      "name": "Justin Jefferson",
-      "team": "MIN",
-      "opp": "WAS",
-      "pos": "WR",
-      "est": 79.6,
-      "depth": "WR1",
-      "game": "MIN-WAS",
-      "stat": "YDS",
-      "line": 85,
-      "label": "85+ scrimmage yards",
-      "chance": 0.3794,
-      "last": [
-       8,
-       2
-      ],
-      "track": 0.399,
+      "track": 0.406,
       "trackN": 79
      },
      {
@@ -3194,12 +3194,32 @@
     ],
     "long": [
      {
+      "player_id": "00-0038797",
+      "name": "Emanuel Wilson",
+      "team": "SEA",
+      "opp": "LA",
+      "pos": "RB",
+      "est": 94.6,
+      "depth": "RB2",
+      "game": "LA-SEA",
+      "stat": "YDS",
+      "line": 125,
+      "label": "125+ scrimmage yards",
+      "chance": 0.1834,
+      "last": [
+       8,
+       0
+      ],
+      "track": 0.205,
+      "trackN": 76
+     },
+     {
       "player_id": "00-0034383",
       "name": "Dalton Schultz",
       "team": "HOU",
       "opp": "PHI",
       "pos": "TE",
-      "est": 36.4,
+      "est": 38.2,
       "depth": "TE1",
       "game": "HOU-PHI",
       "stat": "YDS",
@@ -3211,26 +3231,6 @@
        0
       ],
       "track": 0.205,
-      "trackN": 76
-     },
-     {
-      "player_id": "00-0039065",
-      "name": "Sam LaPorta",
-      "team": "DET",
-      "opp": "NYG",
-      "pos": "TE",
-      "est": 44.7,
-      "depth": "TE1",
-      "game": "DET-NYG",
-      "stat": "YDS",
-      "line": 65,
-      "label": "65+ scrimmage yards",
-      "chance": 0.168,
-      "last": [
-       8,
-       0
-      ],
-      "track": 0.198,
       "trackN": 76
      },
      {
@@ -3295,7 +3295,7 @@
      }
     ]
    },
-   "updated_at": "2026-12-24T15:07-05:00"
+   "updated_at": "2026-12-24T19:07-05:00"
   }
  ]
 }

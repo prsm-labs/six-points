@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T20:07+00:00",
+ "generated_at": "2026-12-25T00:07+00:00",
  "season": 2026,
  "week": 16,
  "liveFromWeek": 9,
@@ -5680,12 +5680,12 @@
      "team": "HOU",
      "opp": "PHI",
      "pos": "RB",
-     "chance": 0.3245,
+     "chance": 0.3386,
      "hits": 0,
      "n": 8,
      "own": 0.0,
-     "lift": 0.3245,
-     "est": 71.0,
+     "lift": 0.3386,
+     "est": 72.6,
      "recent": [
       [
        "2026-10-25",
@@ -5724,7 +5724,7 @@
       ]
      ],
      "why": [
-      "+5.7 touches a game from teammates who are out",
+      "+6.2 touches a game from teammates who are out",
       "2.5 red-zone touches a game",
       "scored in 0 of his last 8 games"
      ],
@@ -6225,7 +6225,7 @@
      "result": null
     }
    ],
-   "updated_at": "2026-12-24T15:07-05:00"
+   "updated_at": "2026-12-24T19:07-05:00"
   }
  ]
 }
