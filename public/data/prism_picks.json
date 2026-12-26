@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T00:07+00:00",
+ "generated_at": "2026-12-26T12:03+00:00",
  "season": 2026,
  "week": 16,
  "rule": {
@@ -3096,16 +3096,16 @@
    ],
    "nextGame": {
     "teams": [
-     "LA",
-     "SEA"
+     "CIN",
+     "IND"
     ],
-    "kickoff": "2026-12-25T20:15:00-05:00",
-    "label": "LA @ SEA",
+    "kickoff": "2026-12-26T16:30:00-05:00",
+    "label": "CIN @ IND",
     "closest": {
-     "name": "Tyler Higbee",
-     "team": "LA",
-     "label": "25+ scrimmage yards",
-     "chance": 0.6448
+     "name": "Tyler Warren",
+     "team": "IND",
+     "label": "40+ scrimmage yards",
+     "chance": 0.6098
     }
    },
    "tiers": {
@@ -3314,7 +3314,7 @@
      }
     ]
    },
-   "updated_at": "2026-12-25T19:07-05:00"
+   "updated_at": "2026-12-26T07:03-05:00"
   }
  ]
 }
