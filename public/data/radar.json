@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T20:07+00:00",
+ "generated_at": "2026-12-26T00:07+00:00",
  "season": 2026,
  "week": 16,
  "liveFromWeek": 9,
@@ -5841,6 +5841,62 @@
      "result": null
     },
     {
+     "player_id": "00-0037746",
+     "name": "Brian Robinson",
+     "team": "ATL",
+     "opp": "TB",
+     "pos": "RB",
+     "chance": 0.4295,
+     "hits": 2,
+     "n": 8,
+     "own": 0.25,
+     "lift": 0.1795,
+     "est": 82.6,
+     "recent": [
+      [
+       "2026-09-13",
+       "PIT",
+       0
+      ],
+      [
+       "2026-09-20",
+       "CAR",
+       0
+      ],
+      [
+       "2026-09-24",
+       "GB",
+       1
+      ],
+      [
+       "2026-10-05",
+       "NO",
+       3
+      ],
+      [
+       "2026-10-11",
+       "BAL",
+       0
+      ],
+      [
+       "2026-10-18",
+       "CHI",
+       0
+      ],
+      [
+       "2026-12-20",
+       "WAS",
+       0
+      ]
+     ],
+     "why": [
+      "+15.5 touches a game from teammates who are out",
+      "1.3 red-zone touches a game",
+      "scored in 2 of his last 8 games"
+     ],
+     "result": null
+    },
+    {
      "player_id": "00-0039794",
      "name": "Braelon Allen",
      "team": "NYJ",
@@ -5907,7 +5963,7 @@
      "n": 8,
      "own": 0.125,
      "lift": 0.1561,
-     "est": 38.6,
+     "est": 39.7,
      "recent": [
       [
        "2026-10-25",
@@ -5946,6 +6002,62 @@
       ]
      ],
      "why": [
+      "+1.2 touches a game from teammates who are out",
+      "scored in 1 of his last 8 games"
+     ],
+     "result": null
+    },
+    {
+     "player_id": "00-0040584",
+     "name": "Gunnar Helm",
+     "team": "TEN",
+     "opp": "LV",
+     "pos": "TE",
+     "chance": 0.2768,
+     "hits": 1,
+     "n": 8,
+     "own": 0.125,
+     "lift": 0.1518,
+     "est": 39.2,
+     "recent": [
+      [
+       "2026-11-01",
+       "CIN",
+       0
+      ],
+      [
+       "2026-11-15",
+       "JAX",
+       0
+      ],
+      [
+       "2026-11-22",
+       "DAL",
+       0
+      ],
+      [
+       "2026-11-29",
+       "JAX",
+       0
+      ],
+      [
+       "2026-12-06",
+       "WAS",
+       0
+      ],
+      [
+       "2026-12-13",
+       "DET",
+       0
+      ],
+      [
+       "2026-12-20",
+       "IND",
+       1
+      ]
+     ],
+     "why": [
+      "+1.5 touches a game from teammates who are out",
       "scored in 1 of his last 8 games"
      ],
      "result": null
@@ -6060,61 +6172,6 @@
      "result": null
     },
     {
-     "player_id": "00-0040584",
-     "name": "Gunnar Helm",
-     "team": "TEN",
-     "opp": "LV",
-     "pos": "TE",
-     "chance": 0.2528,
-     "hits": 1,
-     "n": 8,
-     "own": 0.125,
-     "lift": 0.1278,
-     "est": 35.5,
-     "recent": [
-      [
-       "2026-11-01",
-       "CIN",
-       0
-      ],
-      [
-       "2026-11-15",
-       "JAX",
-       0
-      ],
-      [
-       "2026-11-22",
-       "DAL",
-       0
-      ],
-      [
-       "2026-11-29",
-       "JAX",
-       0
-      ],
-      [
-       "2026-12-06",
-       "WAS",
-       0
-      ],
-      [
-       "2026-12-13",
-       "DET",
-       0
-      ],
-      [
-       "2026-12-20",
-       "IND",
-       1
-      ]
-     ],
-     "why": [
-      "+1.8 touches a game from teammates who are out",
-      "scored in 1 of his last 8 games"
-     ],
-     "result": null
-    },
-    {
      "player_id": "00-0040128",
      "name": "Tyler Warren",
      "team": "IND",
@@ -6168,64 +6225,9 @@
       "scored in 1 of his last 8 games"
      ],
      "result": null
-    },
-    {
-     "player_id": "00-0037239",
-     "name": "Chris Olave",
-     "team": "NO",
-     "opp": "ARI",
-     "pos": "WR",
-     "chance": 0.366,
-     "hits": 2,
-     "n": 8,
-     "own": 0.25,
-     "lift": 0.116,
-     "est": 74.9,
-     "recent": [
-      [
-       "2026-11-08",
-       "CLE",
-       0
-      ],
-      [
-       "2026-11-15",
-       "CAR",
-       0
-      ],
-      [
-       "2026-11-22",
-       "CHI",
-       0
-      ],
-      [
-       "2026-11-29",
-       "CIN",
-       0
-      ],
-      [
-       "2026-12-06",
-       "GB",
-       0
-      ],
-      [
-       "2026-12-13",
-       "CAR",
-       1
-      ],
-      [
-       "2026-12-20",
-       "TB",
-       1
-      ]
-     ],
-     "why": [
-      "+1.2 touches a game from teammates who are out",
-      "scored in 2 of his last 8 games"
-     ],
-     "result": null
     }
    ],
-   "updated_at": "2026-12-25T15:07-05:00"
+   "updated_at": "2026-12-25T19:07-05:00"
   }
  ]
 }

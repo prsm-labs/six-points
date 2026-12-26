@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T20:07+00:00",
+ "generated_at": "2026-12-26T00:07+00:00",
  "season": 2026,
  "week": 16,
  "rule": {
@@ -3056,6 +3056,25 @@
    "source": "live",
    "picks": [
     {
+     "player_id": "00-0037746",
+     "name": "Brian Robinson",
+     "team": "ATL",
+     "opp": "TB",
+     "pos": "RB",
+     "line": 40,
+     "label": "40+ scrimmage yards",
+     "chance": 0.7831,
+     "est": 82.6,
+     "last": [
+      8,
+      4
+     ],
+     "depth": "RB2",
+     "game": "ATL-TB",
+     "track": 0.694,
+     "trackN": 44
+    },
+    {
      "player_id": "00-0038555",
      "name": "Tank Bigsby",
      "team": "PHI",
@@ -3077,20 +3096,40 @@
    ],
    "nextGame": {
     "teams": [
-     "BUF",
-     "DEN"
+     "LA",
+     "SEA"
     ],
-    "kickoff": "2026-12-25T16:30:00-05:00",
-    "label": "BUF @ DEN",
+    "kickoff": "2026-12-25T20:15:00-05:00",
+    "label": "LA @ SEA",
     "closest": {
-     "name": "Keon Coleman",
-     "team": "BUF",
+     "name": "Tyler Higbee",
+     "team": "LA",
      "label": "25+ scrimmage yards",
-     "chance": 0.4825
+     "chance": 0.6448
     }
    },
    "tiers": {
     "mid": [
+     {
+      "player_id": "00-0041027",
+      "name": "Jeremiyah Love",
+      "team": "ARI",
+      "opp": "NO",
+      "pos": "RB",
+      "est": 58.0,
+      "depth": "RB2",
+      "game": "ARI-NO",
+      "stat": "YDS",
+      "line": 55,
+      "label": "55+ scrimmage yards",
+      "chance": 0.4346,
+      "last": [
+       6,
+       2
+      ],
+      "track": 0.464,
+      "trackN": 113
+     },
      {
       "player_id": "00-0033293",
       "name": "Aaron Jones",
@@ -3109,26 +3148,6 @@
        2
       ],
       "track": 0.461,
-      "trackN": 113
-     },
-     {
-      "player_id": "00-0032764",
-      "name": "Derrick Henry",
-      "team": "BAL",
-      "opp": "CLE",
-      "pos": "RB",
-      "est": 66.2,
-      "depth": "RB1",
-      "game": "BAL-CLE",
-      "stat": "YDS",
-      "line": 65,
-      "label": "65+ scrimmage yards",
-      "chance": 0.4115,
-      "last": [
-       8,
-       2
-      ],
-      "track": 0.457,
       "trackN": 113
      },
      {
@@ -3279,23 +3298,23 @@
       "team": "LV",
       "opp": "TEN",
       "pos": "RB",
-      "est": 90.8,
+      "est": 93.6,
       "depth": "RB1",
       "game": "LV-TEN",
       "stat": "TD2",
       "line": 2,
       "label": "2+ TDs",
-      "chance": 0.104,
+      "chance": 0.1058,
       "last": [
        8,
        0
       ],
-      "track": 0.113,
+      "track": 0.114,
       "trackN": 48
      }
     ]
    },
-   "updated_at": "2026-12-25T15:07-05:00"
+   "updated_at": "2026-12-25T19:07-05:00"
   }
  ]
 }

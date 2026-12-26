@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T20:07+00:00",
+ "generated_at": "2026-12-26T00:07+00:00",
  "season": 2026,
  "week": 16,
  "liveFromWeek": 10,
@@ -1491,22 +1491,6 @@
    "replay": false,
    "picks": [
     {
-     "player_id": "00-0040584",
-     "name": "Gunnar Helm",
-     "team": "TEN",
-     "opp": "LV",
-     "pos": "TE",
-     "chance": 0.2727,
-     "rz3": 1.67,
-     "tch3": 6.0,
-     "gp": 3,
-     "rzSeason": 0.67,
-     "pct": 1.0,
-     "rank": 1,
-     "of": 66,
-     "result": null
-    },
-    {
      "player_id": "00-0041048",
      "name": "Ted Hurst III",
      "team": "TB",
@@ -1517,9 +1501,9 @@
      "tch3": 6.0,
      "gp": 3,
      "rzSeason": 0.83,
-     "pct": 0.9915,
-     "rank": 2,
-     "of": 117,
+     "pct": 1.0,
+     "rank": 1,
+     "of": 113,
      "result": null
     },
     {
@@ -1533,9 +1517,25 @@
      "tch3": 6.7,
      "gp": 3,
      "rzSeason": 1.23,
-     "pct": 0.9697,
-     "rank": 3,
-     "of": 66,
+     "pct": 0.9846,
+     "rank": 2,
+     "of": 65,
+     "result": null
+    },
+    {
+     "player_id": "00-0040172",
+     "name": "Jordan Watkins",
+     "team": "SF",
+     "opp": "KC",
+     "pos": "WR",
+     "chance": 0.1369,
+     "rz3": 1.5,
+     "tch3": 3.0,
+     "gp": 2,
+     "rzSeason": 0.16,
+     "pct": 0.9381,
+     "rank": 8,
+     "of": 113,
      "result": null
     },
     {
@@ -1549,25 +1549,9 @@
      "tch3": 6.0,
      "gp": 3,
      "rzSeason": 0.56,
-     "pct": 0.8974,
-     "rank": 13,
-     "of": 117,
-     "result": null
-    },
-    {
-     "player_id": "00-0039915",
-     "name": "Ladd McConkey",
-     "team": "LAC",
-     "opp": "MIA",
-     "pos": "WR",
-     "chance": 0.2625,
-     "rz3": 1.33,
-     "tch3": 6.7,
-     "gp": 3,
-     "rzSeason": 0.79,
-     "pct": 0.8803,
-     "rank": 15,
-     "of": 117,
+     "pct": 0.9027,
+     "rank": 12,
+     "of": 113,
      "result": null
     },
     {
@@ -1581,9 +1565,25 @@
      "tch3": 6.3,
      "gp": 3,
      "rzSeason": 0.67,
-     "pct": 0.8788,
-     "rank": 9,
-     "of": 66,
+     "pct": 0.8923,
+     "rank": 8,
+     "of": 65,
+     "result": null
+    },
+    {
+     "player_id": "00-0039915",
+     "name": "Ladd McConkey",
+     "team": "LAC",
+     "opp": "MIA",
+     "pos": "WR",
+     "chance": 0.2625,
+     "rz3": 1.33,
+     "tch3": 6.7,
+     "gp": 3,
+     "rzSeason": 0.79,
+     "pct": 0.885,
+     "rank": 14,
+     "of": 113,
      "result": null
     },
     {
@@ -1597,9 +1597,9 @@
      "tch3": 5.3,
      "gp": 3,
      "rzSeason": 1.11,
-     "pct": 0.8718,
-     "rank": 16,
-     "of": 117,
+     "pct": 0.8761,
+     "rank": 15,
+     "of": 113,
      "result": null
     },
     {
@@ -1613,13 +1613,13 @@
      "tch3": 15.0,
      "gp": 3,
      "rzSeason": 2.4,
-     "pct": 0.8611,
-     "rank": 11,
-     "of": 72,
+     "pct": 0.8732,
+     "rank": 10,
+     "of": 71,
      "result": null
     }
    ],
-   "updated_at": "2026-12-25T15:07-05:00"
+   "updated_at": "2026-12-25T19:07-05:00"
   }
  ]
 }
