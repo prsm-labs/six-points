@@ -14937,6 +14937,13 @@
       },
       {
         "team": "BAL",
+        "name": "Jaylinn Hawkins",
+        "position": "S",
+        "status": "Out",
+        "injury": "Back"
+      },
+      {
+        "team": "BAL",
         "name": "Kyle Hamilton",
         "position": "S",
         "status": "Questionable",
@@ -15154,13 +15161,6 @@
       },
       {
         "team": "CLE",
-        "name": "Quincy Williams",
-        "position": "LB",
-        "status": "Questionable",
-        "injury": "Concussion"
-      },
-      {
-        "team": "CLE",
         "name": "Tyson Campbell",
         "position": "CB",
         "status": "Out",
@@ -15221,6 +15221,62 @@
         "position": "LB",
         "status": "Out",
         "injury": "Ankle"
+      },
+      {
+        "team": "DET",
+        "name": "Amon-Ra St. Brown",
+        "position": "WR",
+        "status": "Questionable",
+        "injury": "Ribs"
+      },
+      {
+        "team": "DET",
+        "name": "Isiah Pacheco",
+        "position": "RB",
+        "status": "Questionable",
+        "injury": "Ankle"
+      },
+      {
+        "team": "DET",
+        "name": "Devin Cochran",
+        "position": "T",
+        "status": "Questionable",
+        "injury": "Knee"
+      },
+      {
+        "team": "DET",
+        "name": "Trevor Nowaske",
+        "position": "LB",
+        "status": "Questionable",
+        "injury": "Illness"
+      },
+      {
+        "team": "DET",
+        "name": "Tyler Lacy",
+        "position": "DE",
+        "status": "Questionable",
+        "injury": "Shoulder"
+      },
+      {
+        "team": "DET",
+        "name": "Giovanni Manu",
+        "position": "T",
+        "status": "Out",
+        "injury": "Achilles"
+      },
+      {
+        "team": "DET",
+        "name": "Thomas Harper",
+        "position": "S",
+        "status": "Out",
+        "injury": "Ankle"
+      },
+      {
+        "team": "DET",
+        "name": "Blake Miller",
+        "position": "T",
+        "status": "Out",
+        "injury": "Knee"
       },
       {
         "team": "GB",
@@ -15504,6 +15560,13 @@
       },
       {
         "team": "NE",
+        "name": "Christian Gonzalez",
+        "position": "CB",
+        "status": "Questionable",
+        "injury": "Illness"
+      },
+      {
+        "team": "NE",
         "name": "Drake Maye",
         "position": "QB",
         "status": "Out",
@@ -15532,6 +15595,13 @@
       },
       {
         "team": "NO",
+        "name": "Vernon Broughton",
+        "position": "DT",
+        "status": "Questionable",
+        "injury": "Illness"
+      },
+      {
+        "team": "NO",
         "name": "Tyler Shough",
         "position": "QB",
         "status": "Out",
@@ -15545,10 +15615,38 @@
         "injury": "Knee"
       },
       {
+        "team": "NYG",
+        "name": "Jon Runyan",
+        "position": "G",
+        "status": "Out",
+        "injury": "Knee"
+      },
+      {
+        "team": "NYG",
+        "name": "Darnell Mooney",
+        "position": "WR",
+        "status": "Out",
+        "injury": "Knee"
+      },
+      {
+        "team": "NYG",
+        "name": "Paulson Adebo",
+        "position": "CB",
+        "status": "Out",
+        "injury": "Shoulder"
+      },
+      {
+        "team": "NYG",
+        "name": "Deonte Banks",
+        "position": "CB",
+        "status": "Out",
+        "injury": "Concussion"
+      },
+      {
         "team": "NYJ",
         "name": "Dylan Parham",
         "position": "G",
-        "status": "Questionable",
+        "status": "Doubtful",
         "injury": "Knee"
       },
       {
@@ -15644,13 +15742,6 @@
       },
       {
         "team": "PIT",
-        "name": "Chris Boswell",
-        "position": "K",
-        "status": "Questionable",
-        "injury": "Back"
-      },
-      {
-        "team": "PIT",
         "name": "Mason Rudolph",
         "position": "QB",
         "status": "Out",
@@ -15667,15 +15758,8 @@
         "team": "PIT",
         "name": "Pat Freiermuth",
         "position": "TE",
-        "status": "Questionable",
+        "status": "Out",
         "injury": "Knee"
-      },
-      {
-        "team": "PIT",
-        "name": "Nick Herbig",
-        "position": "LB",
-        "status": "Questionable",
-        "injury": "Ribs"
       },
       {
         "team": "PIT",

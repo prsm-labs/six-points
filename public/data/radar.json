@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T16:02+00:00",
+ "generated_at": "2026-12-27T12:02+00:00",
  "season": 2026,
  "week": 16,
  "liveFromWeek": 9,
@@ -5736,12 +5736,12 @@
      "team": "PIT",
      "opp": "CAR",
      "pos": "RB",
-     "chance": 0.3405,
+     "chance": 0.3409,
      "hits": 1,
      "n": 8,
      "own": 0.125,
-     "lift": 0.2155,
-     "est": 85.5,
+     "lift": 0.2159,
+     "est": 87.0,
      "recent": [
       [
        "2026-11-01",
@@ -5780,7 +5780,6 @@
       ]
      ],
      "why": [
-      "+1.3 touches a game from teammates who are out",
       "1.7 red-zone touches a game",
       "scored in 1 of his last 8 games"
      ],
@@ -6227,7 +6226,7 @@
      "result": null
     }
    ],
-   "updated_at": "2026-12-26T11:02-05:00"
+   "updated_at": "2026-12-27T07:02-05:00"
   }
  ]
 }

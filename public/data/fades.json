@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T16:02+00:00",
+ "generated_at": "2026-12-27T12:02+00:00",
  "season": 2026,
  "week": 16,
  "rule": {
@@ -5527,8 +5527,8 @@
      "pos": "WR",
      "depth": "WR5",
      "line": 42.7,
-     "est": 18.0,
-     "z": 5.81,
+     "est": 19.7,
+     "z": 5.17,
      "games": [
       61,
       56,
@@ -5641,34 +5641,6 @@
      "trackN": 552
     },
     {
-     "player_id": "00-0039739",
-     "name": "Roman Wilson",
-     "team": "PIT",
-     "opp": "CAR",
-     "pos": "WR",
-     "depth": "WR4",
-     "line": 31.9,
-     "est": 18.4,
-     "z": 3.15,
-     "games": [
-      26,
-      28,
-      60,
-      74,
-      0,
-      43,
-      37,
-      31,
-      20,
-      0
-     ],
-     "why": [
-      "one big game (74) lifts his average -- 27 a game in the others"
-     ],
-     "track": 0.812,
-     "trackN": 552
-    },
-    {
      "player_id": "00-0039798",
      "name": "Isaiah Davis",
      "team": "NYJ",
@@ -5772,6 +5744,34 @@
      ],
      "why": [
       "one big game (195) lifts his average -- 89 a game in the others"
+     ],
+     "track": 0.715,
+     "trackN": 690
+    },
+    {
+     "player_id": "00-0039739",
+     "name": "Roman Wilson",
+     "team": "PIT",
+     "opp": "CAR",
+     "pos": "WR",
+     "depth": "WR4",
+     "line": 31.9,
+     "est": 19.7,
+     "z": 2.75,
+     "games": [
+      26,
+      28,
+      60,
+      74,
+      0,
+      43,
+      37,
+      31,
+      20,
+      0
+     ],
+     "why": [
+      "one big game (74) lifts his average -- 27 a game in the others"
      ],
      "track": 0.715,
      "trackN": 690
@@ -5896,7 +5896,7 @@
      "trackN": 690
     }
    ],
-   "updated_at": "2026-12-26T11:02-05:00"
+   "updated_at": "2026-12-27T07:02-05:00"
   }
  ]
 }
