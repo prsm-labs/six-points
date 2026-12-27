@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T16:01+00:00",
+ "generated_at": "2026-12-27T16:51+00:00",
  "season": 2026,
  "week": 16,
  "rule": {
@@ -5527,8 +5527,8 @@
      "pos": "WR",
      "depth": "WR5",
      "line": 42.7,
-     "est": 19.7,
-     "z": 5.17,
+     "est": 19.9,
+     "z": 5.1,
      "games": [
       61,
       56,
@@ -5541,22 +5541,28 @@
      "trackN": 552
     },
     {
-     "player_id": "00-0040782",
-     "name": "Isaiah Bond",
-     "team": "CLE",
-     "opp": "BAL",
-     "pos": "WR",
-     "depth": "WR7",
-     "line": 28.7,
-     "est": 14.0,
-     "z": 3.92,
+     "player_id": "00-0039391",
+     "name": "Kimani Vidal",
+     "team": "LAC",
+     "opp": "MIA",
+     "pos": "RB",
+     "depth": "RB3",
+     "line": 36.1,
+     "est": 17.0,
+     "z": 4.64,
      "games": [
-      10,
-      2,
-      74
+      20,
+      36,
+      56,
+      40,
+      30,
+      36,
+      14,
+      54,
+      39
      ],
      "why": [
-      "one big game (74) lifts his average -- 6 a game in the others"
+      "his usage (10.5 touches a game) projects below what he's averaged"
      ],
      "track": 0.812,
      "trackN": 552
@@ -5749,6 +5755,37 @@
      "trackN": 690
     },
     {
+     "player_id": "00-0039491",
+     "name": "Jalen Coker",
+     "team": "CAR",
+     "opp": "PIT",
+     "pos": "WR",
+     "depth": "WR2",
+     "line": 55.3,
+     "est": 38.2,
+     "z": 2.77,
+     "games": [
+      138,
+      66,
+      18,
+      97,
+      9,
+      35,
+      26,
+      3,
+      47,
+      162,
+      10,
+      90,
+      18
+     ],
+     "why": [
+      "one big game (162) lifts his average -- 46 a game in the others"
+     ],
+     "track": 0.715,
+     "trackN": 690
+    },
+    {
      "player_id": "00-0039739",
      "name": "Roman Wilson",
      "team": "PIT",
@@ -5756,8 +5793,8 @@
      "pos": "WR",
      "depth": "WR4",
      "line": 31.9,
-     "est": 19.7,
-     "z": 2.75,
+     "est": 19.9,
+     "z": 2.69,
      "games": [
       26,
       28,
@@ -5896,7 +5933,7 @@
      "trackN": 690
     }
    ],
-   "updated_at": "2026-12-27T11:01-05:00"
+   "updated_at": "2026-12-27T11:51-05:00"
   }
  ]
 }

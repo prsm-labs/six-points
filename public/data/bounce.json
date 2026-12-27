@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T16:01+00:00",
+ "generated_at": "2026-12-27T16:51+00:00",
  "season": 2026,
  "week": 16,
  "rule": {
@@ -2668,6 +2668,35 @@
    "source": "live",
    "picks": [
     {
+     "player_id": "00-0041027",
+     "name": "Jeremiyah Love",
+     "team": "ARI",
+     "opp": "NO",
+     "pos": "RB",
+     "depth": "RB2",
+     "line": 33.3,
+     "est": 60.0,
+     "z": 3.44,
+     "games": [
+      50,
+      45,
+      109,
+      55,
+      22,
+      23
+     ],
+     "last": [
+      55,
+      22,
+      23
+     ],
+     "why": [
+      "33 a game lately vs 51 on the season"
+     ],
+     "track": 0.78,
+     "trackN": 388
+    },
+    {
      "player_id": "00-0040583",
      "name": "Woody Marks",
      "team": "HOU",
@@ -2700,35 +2729,6 @@
      "why": [
       "role up: +16 yds (teammates out / snaps)",
       "43 a game lately vs 52 on the season"
-     ],
-     "track": 0.78,
-     "trackN": 388
-    },
-    {
-     "player_id": "00-0041027",
-     "name": "Jeremiyah Love",
-     "team": "ARI",
-     "opp": "NO",
-     "pos": "RB",
-     "depth": "RB2",
-     "line": 33.3,
-     "est": 57.8,
-     "z": 3.22,
-     "games": [
-      50,
-      45,
-      109,
-      55,
-      22,
-      23
-     ],
-     "last": [
-      55,
-      22,
-      23
-     ],
-     "why": [
-      "33 a game lately vs 51 on the season"
      ],
      "track": 0.78,
      "trackN": 388
@@ -2810,8 +2810,8 @@
      "pos": "RB",
      "depth": "RB1",
      "line": 60.0,
-     "est": 87.0,
-     "z": 2.89,
+     "est": 87.2,
+     "z": 2.91,
      "games": [
       73,
       77,
@@ -2883,8 +2883,8 @@
      "pos": "WR",
      "depth": "WR2",
      "line": 25.0,
-     "est": 39.3,
-     "z": 2.28,
+     "est": 39.6,
+     "z": 2.32,
      "games": [
       35,
       14,
@@ -2906,6 +2906,7 @@
       46
      ],
      "why": [
+      "role up: +3 yds (teammates out / snaps)",
       "25 a game lately vs 36 on the season"
      ],
      "track": 0.663,
@@ -3017,7 +3018,7 @@
      "trackN": 748
     }
    ],
-   "updated_at": "2026-12-27T11:01-05:00"
+   "updated_at": "2026-12-27T11:51-05:00"
   }
  ]
 }

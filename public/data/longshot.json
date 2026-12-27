@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T16:02+00:00",
+ "generated_at": "2026-12-27T16:51+00:00",
  "season": 2026,
  "week": 16,
  "liveFromWeek": 10,
@@ -1565,9 +1565,9 @@
      "tch3": 6.3,
      "gp": 3,
      "rzSeason": 0.67,
-     "pct": 0.8906,
+     "pct": 0.8889,
      "rank": 8,
-     "of": 64,
+     "of": 63,
      "result": null
     },
     {
@@ -1619,7 +1619,7 @@
      "result": null
     }
    ],
-   "updated_at": "2026-12-27T11:02-05:00"
+   "updated_at": "2026-12-27T11:51-05:00"
   }
  ]
 }
