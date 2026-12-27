@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T16:51+00:00",
+ "generated_at": "2026-12-27T20:06+00:00",
  "season": 2026,
  "week": 16,
  "rule": {
@@ -3096,26 +3096,16 @@
    ],
    "nextGame": {
     "teams": [
-     "ARI",
-     "ATL",
-     "BAL",
-     "CAR",
-     "CLE",
-     "LAC",
-     "MIA",
-     "NE",
-     "NO",
-     "NYJ",
-     "PIT",
-     "TB"
+     "LV",
+     "TEN"
     ],
-    "kickoff": "2026-12-27T13:00:00-05:00",
-    "label": "TB @ ATL",
+    "kickoff": "2026-12-27T16:05:00-05:00",
+    "label": "TEN @ LV",
     "closest": {
-     "name": "Brian Robinson",
-     "team": "ATL",
-     "label": "40+ scrimmage yards",
-     "chance": 0.7831
+     "name": "Gunnar Helm",
+     "team": "TEN",
+     "label": "25+ scrimmage yards",
+     "chance": 0.6797
     }
    },
    "tiers": {
@@ -3308,13 +3298,13 @@
       "team": "LV",
       "opp": "TEN",
       "pos": "RB",
-      "est": 93.6,
+      "est": 93.8,
       "depth": "RB1",
       "game": "LV-TEN",
       "stat": "TD2",
       "line": 2,
       "label": "2+ TDs",
-      "chance": 0.1058,
+      "chance": 0.1061,
       "last": [
        8,
        0
@@ -3324,7 +3314,7 @@
      }
     ]
    },
-   "updated_at": "2026-12-27T11:51-05:00"
+   "updated_at": "2026-12-27T15:06-05:00"
   }
  ]
 }
