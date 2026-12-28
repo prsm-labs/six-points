@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T00:06+00:00",
+ "generated_at": "2026-12-28T12:01+00:00",
  "season": 2026,
  "week": 16,
  "rule": {
@@ -3096,16 +3096,16 @@
    ],
    "nextGame": {
     "teams": [
-     "DAL",
-     "JAX"
+     "DET",
+     "NYG"
     ],
-    "kickoff": "2026-12-27T20:20:00-05:00",
-    "label": "JAX @ DAL",
+    "kickoff": "2026-12-28T20:15:00-05:00",
+    "label": "NYG @ DET",
     "closest": {
-     "name": "Brenton Strange",
-     "team": "JAX",
-     "label": "25+ scrimmage yards",
-     "chance": 0.5
+     "name": "Sam LaPorta",
+     "team": "DET",
+     "label": "30+ scrimmage yards",
+     "chance": 0.6448
     }
    },
    "tiers": {
@@ -3314,7 +3314,7 @@
      }
     ]
    },
-   "updated_at": "2026-12-27T19:06-05:00"
+   "updated_at": "2026-12-28T07:01-05:00"
   }
  ]
 }
