@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T20:06+00:00",
+ "generated_at": "2026-12-28T00:06+00:00",
  "season": 2026,
  "week": 16,
  "rule": {
@@ -5520,6 +5520,30 @@
    "source": "live",
    "fades": [
     {
+     "player_id": "00-0037120",
+     "name": "Tyler Goodson",
+     "team": "DAL",
+     "opp": "JAX",
+     "pos": "RB",
+     "depth": "RB2",
+     "line": 31.0,
+     "est": 8.0,
+     "z": 8.13,
+     "games": [
+      17,
+      12,
+      9,
+      38,
+      33,
+      77
+     ],
+     "why": [
+      "one big game (77) lifts his average -- 22 a game in the others"
+     ],
+     "track": 0.812,
+     "trackN": 552
+    },
+    {
      "player_id": "00-0040618",
      "name": "Max Hurleman",
      "team": "PIT",
@@ -5933,7 +5957,7 @@
      "trackN": 690
     }
    ],
-   "updated_at": "2026-12-27T15:06-05:00"
+   "updated_at": "2026-12-27T19:06-05:00"
   }
  ]
 }

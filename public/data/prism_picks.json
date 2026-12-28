@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T20:06+00:00",
+ "generated_at": "2026-12-28T00:06+00:00",
  "season": 2026,
  "week": 16,
  "rule": {
@@ -3096,16 +3096,16 @@
    ],
    "nextGame": {
     "teams": [
-     "LV",
-     "TEN"
+     "DAL",
+     "JAX"
     ],
-    "kickoff": "2026-12-27T16:05:00-05:00",
-    "label": "TEN @ LV",
+    "kickoff": "2026-12-27T20:20:00-05:00",
+    "label": "JAX @ DAL",
     "closest": {
-     "name": "Gunnar Helm",
-     "team": "TEN",
+     "name": "Brenton Strange",
+     "team": "JAX",
      "label": "25+ scrimmage yards",
-     "chance": 0.6797
+     "chance": 0.5
     }
    },
    "tiers": {
@@ -3314,7 +3314,7 @@
      }
     ]
    },
-   "updated_at": "2026-12-27T15:06-05:00"
+   "updated_at": "2026-12-27T19:06-05:00"
   }
  ]
 }
