@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T20:06+00:00",
+ "generated_at": "2026-12-29T00:06+00:00",
  "season": 2026,
  "week": 16,
  "liveFromWeek": 9,
@@ -6008,6 +6008,60 @@
      "result": null
     },
     {
+     "player_id": "00-0039065",
+     "name": "Sam LaPorta",
+     "team": "DET",
+     "opp": "NYG",
+     "pos": "TE",
+     "chance": 0.2779,
+     "hits": 1,
+     "n": 8,
+     "own": 0.125,
+     "lift": 0.1529,
+     "est": 45.7,
+     "recent": [
+      [
+       "2026-11-08",
+       "MIA",
+       0
+      ],
+      [
+       "2026-11-15",
+       "NE",
+       0
+      ],
+      [
+       "2026-11-22",
+       "TB",
+       0
+      ],
+      [
+       "2026-11-26",
+       "CHI",
+       1
+      ],
+      [
+       "2026-12-06",
+       "ATL",
+       0
+      ],
+      [
+       "2026-12-13",
+       "TEN",
+       0
+      ],
+      [
+       "2026-12-20",
+       "MIN",
+       0
+      ]
+     ],
+     "why": [
+      "scored in 1 of his last 8 games"
+     ],
+     "result": null
+    },
+    {
      "player_id": "00-0040584",
      "name": "Gunnar Helm",
      "team": "TEN",
@@ -6058,60 +6112,6 @@
      ],
      "why": [
       "+1.5 touches a game from teammates who are out",
-      "scored in 1 of his last 8 games"
-     ],
-     "result": null
-    },
-    {
-     "player_id": "00-0039065",
-     "name": "Sam LaPorta",
-     "team": "DET",
-     "opp": "NYG",
-     "pos": "TE",
-     "chance": 0.2742,
-     "hits": 1,
-     "n": 8,
-     "own": 0.125,
-     "lift": 0.1492,
-     "est": 44.7,
-     "recent": [
-      [
-       "2026-11-08",
-       "MIA",
-       0
-      ],
-      [
-       "2026-11-15",
-       "NE",
-       0
-      ],
-      [
-       "2026-11-22",
-       "TB",
-       0
-      ],
-      [
-       "2026-11-26",
-       "CHI",
-       1
-      ],
-      [
-       "2026-12-06",
-       "ATL",
-       0
-      ],
-      [
-       "2026-12-13",
-       "TEN",
-       0
-      ],
-      [
-       "2026-12-20",
-       "MIN",
-       0
-      ]
-     ],
-     "why": [
       "scored in 1 of his last 8 games"
      ],
      "result": null
@@ -6227,7 +6227,7 @@
      "result": null
     }
    ],
-   "updated_at": "2026-12-28T15:06-05:00"
+   "updated_at": "2026-12-28T19:06-05:00"
   }
  ]
 }

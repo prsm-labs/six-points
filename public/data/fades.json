@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T20:06+00:00",
+ "generated_at": "2026-12-29T00:06+00:00",
  "season": 2026,
  "week": 16,
  "rule": {
@@ -5894,37 +5894,6 @@
      "trackN": 690
     },
     {
-     "player_id": "00-0039139",
-     "name": "Jahmyr Gibbs",
-     "team": "DET",
-     "opp": "NYG",
-     "pos": "RB",
-     "depth": "RB1",
-     "line": 155.2,
-     "est": 128.6,
-     "z": 2.34,
-     "games": [
-      186,
-      113,
-      164,
-      68,
-      207,
-      143,
-      168,
-      74,
-      252,
-      118,
-      247,
-      125,
-      152
-     ],
-     "why": [
-      "one big game (252) lifts his average -- 147 a game in the others"
-     ],
-     "track": 0.715,
-     "trackN": 690
-    },
-    {
      "player_id": "00-0037248",
      "name": "James Cook",
      "team": "BUF",
@@ -5955,9 +5924,40 @@
      ],
      "track": 0.715,
      "trackN": 690
+    },
+    {
+     "player_id": "00-0039139",
+     "name": "Jahmyr Gibbs",
+     "team": "DET",
+     "opp": "NYG",
+     "pos": "RB",
+     "depth": "RB1",
+     "line": 155.2,
+     "est": 129.6,
+     "z": 2.24,
+     "games": [
+      186,
+      113,
+      164,
+      68,
+      207,
+      143,
+      168,
+      74,
+      252,
+      118,
+      247,
+      125,
+      152
+     ],
+     "why": [
+      "one big game (252) lifts his average -- 147 a game in the others"
+     ],
+     "track": 0.715,
+     "trackN": 690
     }
    ],
-   "updated_at": "2026-12-28T15:06-05:00"
+   "updated_at": "2026-12-28T19:06-05:00"
   }
  ]
 }
