@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-29T00:06+00:00",
+ "generated_at": "2026-12-29T12:03+00:00",
  "season": 2026,
- "week": 16,
+ "week": 17,
  "liveFromWeek": 10,
  "rule": {
   "positions": [
@@ -48,14 +48,14 @@
  },
  "record": {
   "all": {
-   "n": 78,
-   "hits": 21,
-   "said": 0.2298
+   "n": 86,
+   "hits": 23,
+   "said": 0.2309
   },
   "live": {
-   "n": 46,
-   "hits": 9,
-   "said": 0.2316
+   "n": 54,
+   "hits": 11,
+   "said": 0.2331
   }
  },
  "weeks": [
@@ -1504,7 +1504,8 @@
      "pct": 1.0,
      "rank": 1,
      "of": 112,
-     "result": null
+     "result": "miss",
+     "actual": 0
     },
     {
      "player_id": "00-0036244",
@@ -1520,7 +1521,8 @@
      "pct": 0.9846,
      "rank": 2,
      "of": 65,
-     "result": null
+     "result": "miss",
+     "actual": 0
     },
     {
      "player_id": "00-0040172",
@@ -1536,7 +1538,8 @@
      "pct": 0.9375,
      "rank": 8,
      "of": 112,
-     "result": null
+     "result": "miss",
+     "actual": 0
     },
     {
      "player_id": "00-0040590",
@@ -1552,7 +1555,8 @@
      "pct": 0.9027,
      "rank": 12,
      "of": 113,
-     "result": null
+     "result": "miss",
+     "actual": 0
     },
     {
      "player_id": "00-0037005",
@@ -1568,7 +1572,8 @@
      "pct": 0.8889,
      "rank": 8,
      "of": 63,
-     "result": null
+     "result": "miss",
+     "actual": 0
     },
     {
      "player_id": "00-0039915",
@@ -1584,7 +1589,8 @@
      "pct": 0.8839,
      "rank": 14,
      "of": 112,
-     "result": null
+     "result": "miss",
+     "actual": 0
     },
     {
      "player_id": "00-0040129",
@@ -1600,7 +1606,8 @@
      "pct": 0.875,
      "rank": 15,
      "of": 112,
-     "result": null
+     "result": "hit",
+     "actual": 1
     },
     {
      "player_id": "00-0040242",
@@ -1616,10 +1623,146 @@
      "pct": 0.8732,
      "rank": 10,
      "of": 71,
-     "result": null
+     "result": "hit",
+     "actual": 1
     }
    ],
    "updated_at": "2026-12-28T19:06-05:00"
+  },
+  {
+   "week": 17,
+   "replay": false,
+   "picks": [
+    {
+     "player_id": "00-0041048",
+     "name": "Ted Hurst III",
+     "team": "TB",
+     "opp": "LA",
+     "pos": "WR",
+     "chance": 0.2422,
+     "rz3": 2.33,
+     "tch3": 7.7,
+     "gp": 3,
+     "rzSeason": 0.84,
+     "pct": 1.0,
+     "rank": 1,
+     "of": 118,
+     "result": null
+    },
+    {
+     "player_id": "00-0040590",
+     "name": "Konata Mumpfield",
+     "team": "LA",
+     "opp": "TB",
+     "pos": "WR",
+     "chance": 0.285,
+     "rz3": 2.0,
+     "tch3": 8.7,
+     "gp": 3,
+     "rzSeason": 0.64,
+     "pct": 0.9915,
+     "rank": 2,
+     "of": 118,
+     "result": null
+    },
+    {
+     "player_id": "00-0040584",
+     "name": "Gunnar Helm",
+     "team": "TEN",
+     "opp": "PIT",
+     "pos": "TE",
+     "chance": 0.2622,
+     "rz3": 1.67,
+     "tch3": 7.0,
+     "gp": 3,
+     "rzSeason": 0.64,
+     "pct": 0.9683,
+     "rank": 3,
+     "of": 63,
+     "result": null
+    },
+    {
+     "player_id": "00-0038544",
+     "name": "Quentin Johnston",
+     "team": "LAC",
+     "opp": "KC",
+     "pos": "WR",
+     "chance": 0.274,
+     "rz3": 1.67,
+     "tch3": 8.0,
+     "gp": 3,
+     "rzSeason": 0.66,
+     "pct": 0.9407,
+     "rank": 8,
+     "of": 118,
+     "result": null
+    },
+    {
+     "player_id": "00-0037005",
+     "name": "Tommy Tremble",
+     "team": "CAR",
+     "opp": "SEA",
+     "pos": "TE",
+     "chance": 0.2801,
+     "rz3": 1.33,
+     "tch3": 6.0,
+     "gp": 3,
+     "rzSeason": 0.73,
+     "pct": 0.9206,
+     "rank": 6,
+     "of": 63,
+     "result": null
+    },
+    {
+     "player_id": "00-0034829",
+     "name": "Mike Gesicki",
+     "team": "CIN",
+     "opp": "BAL",
+     "pos": "TE",
+     "chance": 0.1609,
+     "rz3": 1.33,
+     "tch3": 3.0,
+     "gp": 3,
+     "rzSeason": 0.78,
+     "pct": 0.9048,
+     "rank": 7,
+     "of": 63,
+     "result": null
+    },
+    {
+     "player_id": "00-0035229",
+     "name": "T.J. Hockenson",
+     "team": "MIN",
+     "opp": "NYJ",
+     "pos": "TE",
+     "chance": 0.2449,
+     "rz3": 1.33,
+     "tch3": 8.3,
+     "gp": 3,
+     "rzSeason": 1.11,
+     "pct": 0.8889,
+     "rank": 8,
+     "of": 63,
+     "result": null
+    },
+    {
+     "player_id": "00-0040134",
+     "name": "Pat Bryant",
+     "team": "DEN",
+     "opp": "NE",
+     "pos": "WR",
+     "chance": 0.296,
+     "rz3": 1.33,
+     "tch3": 8.7,
+     "gp": 3,
+     "rzSeason": 0.89,
+     "pct": 0.8559,
+     "rank": 18,
+     "of": 118,
+     "result": null
+    }
+   ],
+   "updated_at": "2026-12-29T07:03-05:00"
   }
  ]
 }

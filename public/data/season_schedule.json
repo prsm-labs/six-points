@@ -1,7 +1,7 @@
 {
   "season": 2026,
-  "latest_week": 16,
-  "generated_at": "2026-12-22T23:56:20.011855+00:00",
+  "latest_week": 17,
+  "generated_at": "2026-12-29T11:01:15.492659+00:00",
   "games": [
     {
       "game_id": "2026_01_NE_SEA",
@@ -2475,8 +2475,8 @@
       "gameday": "2026-12-24",
       "gametime": "20:15",
       "roof": "outdoors",
-      "home_score": null,
-      "away_score": null
+      "home_score": 13,
+      "away_score": 17
     },
     {
       "game_id": "2026_16_GB_CHI",
@@ -2486,8 +2486,8 @@
       "gameday": "2026-12-25",
       "gametime": "13:00",
       "roof": "outdoors",
-      "home_score": null,
-      "away_score": null
+      "home_score": 21,
+      "away_score": 19
     },
     {
       "game_id": "2026_16_BUF_DEN",
@@ -2497,8 +2497,8 @@
       "gameday": "2026-12-25",
       "gametime": "16:30",
       "roof": "outdoors",
-      "home_score": null,
-      "away_score": null
+      "home_score": 20,
+      "away_score": 24
     },
     {
       "game_id": "2026_16_LA_SEA",
@@ -2508,8 +2508,8 @@
       "gameday": "2026-12-25",
       "gametime": "20:15",
       "roof": "outdoors",
-      "home_score": null,
-      "away_score": null
+      "home_score": 20,
+      "away_score": 13
     },
     {
       "game_id": "2026_16_CIN_IND",
@@ -2518,9 +2518,9 @@
       "away_team": "CIN",
       "gameday": "2026-12-26",
       "gametime": "16:30",
-      "roof": null,
-      "home_score": null,
-      "away_score": null
+      "roof": "closed",
+      "home_score": 23,
+      "away_score": 41
     },
     {
       "game_id": "2026_16_WAS_MIN",
@@ -2530,8 +2530,8 @@
       "gameday": "2026-12-26",
       "gametime": "20:00",
       "roof": "dome",
-      "home_score": null,
-      "away_score": null
+      "home_score": 10,
+      "away_score": 17
     },
     {
       "game_id": "2026_16_TB_ATL",
@@ -2540,9 +2540,9 @@
       "away_team": "TB",
       "gameday": "2026-12-27",
       "gametime": "13:00",
-      "roof": null,
-      "home_score": null,
-      "away_score": null
+      "roof": "closed",
+      "home_score": 9,
+      "away_score": 26
     },
     {
       "game_id": "2026_16_CLE_BAL",
@@ -2552,8 +2552,8 @@
       "gameday": "2026-12-27",
       "gametime": "13:00",
       "roof": "outdoors",
-      "home_score": null,
-      "away_score": null
+      "home_score": 23,
+      "away_score": 20
     },
     {
       "game_id": "2026_16_LAC_MIA",
@@ -2563,8 +2563,8 @@
       "gameday": "2026-12-27",
       "gametime": "13:00",
       "roof": "outdoors",
-      "home_score": null,
-      "away_score": null
+      "home_score": 20,
+      "away_score": 22
     },
     {
       "game_id": "2026_16_ARI_NO",
@@ -2574,8 +2574,8 @@
       "gameday": "2026-12-27",
       "gametime": "13:00",
       "roof": "dome",
-      "home_score": null,
-      "away_score": null
+      "home_score": 41,
+      "away_score": 16
     },
     {
       "game_id": "2026_16_NE_NYJ",
@@ -2585,8 +2585,8 @@
       "gameday": "2026-12-27",
       "gametime": "13:00",
       "roof": "outdoors",
-      "home_score": null,
-      "away_score": null
+      "home_score": 34,
+      "away_score": 0
     },
     {
       "game_id": "2026_16_CAR_PIT",
@@ -2596,8 +2596,8 @@
       "gameday": "2026-12-27",
       "gametime": "13:00",
       "roof": "outdoors",
-      "home_score": null,
-      "away_score": null
+      "home_score": 6,
+      "away_score": 16
     },
     {
       "game_id": "2026_16_TEN_LV",
@@ -2607,8 +2607,8 @@
       "gameday": "2026-12-27",
       "gametime": "16:05",
       "roof": "dome",
-      "home_score": null,
-      "away_score": null
+      "home_score": 16,
+      "away_score": 10
     },
     {
       "game_id": "2026_16_SF_KC",
@@ -2618,8 +2618,8 @@
       "gameday": "2026-12-27",
       "gametime": "16:25",
       "roof": "outdoors",
-      "home_score": null,
-      "away_score": null
+      "home_score": 20,
+      "away_score": 9
     },
     {
       "game_id": "2026_16_JAX_DAL",
@@ -2628,9 +2628,9 @@
       "away_team": "JAX",
       "gameday": "2026-12-27",
       "gametime": "20:20",
-      "roof": null,
-      "home_score": null,
-      "away_score": null
+      "roof": "closed",
+      "home_score": 24,
+      "away_score": 30
     },
     {
       "game_id": "2026_16_NYG_DET",
@@ -2640,8 +2640,8 @@
       "gameday": "2026-12-28",
       "gametime": "20:15",
       "roof": "dome",
-      "home_score": null,
-      "away_score": null
+      "home_score": 17,
+      "away_score": 10
     },
     {
       "game_id": "2026_17_BAL_CIN",
@@ -2651,6 +2651,28 @@
       "gameday": "2026-12-31",
       "gametime": "20:15",
       "roof": "outdoors",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "game_id": "2026_17_WAS_JAX",
+      "week": 17,
+      "home_team": "JAX",
+      "away_team": "WAS",
+      "gameday": "2027-01-02",
+      "gametime": "16:30",
+      "roof": "outdoors",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "game_id": "2026_17_KC_LAC",
+      "week": 17,
+      "home_team": "LAC",
+      "away_team": "KC",
+      "gameday": "2027-01-02",
+      "gametime": "20:00",
+      "roof": "dome",
       "home_score": null,
       "away_score": null
     },
@@ -2699,43 +2721,10 @@
       "away_score": null
     },
     {
-      "game_id": "2026_17_WAS_JAX",
-      "week": 17,
-      "home_team": "JAX",
-      "away_team": "WAS",
-      "gameday": "2027-01-03",
-      "gametime": "13:00",
-      "roof": "outdoors",
-      "home_score": null,
-      "away_score": null
-    },
-    {
-      "game_id": "2026_17_KC_LAC",
-      "week": 17,
-      "home_team": "LAC",
-      "away_team": "KC",
-      "gameday": "2027-01-03",
-      "gametime": "13:00",
-      "roof": "dome",
-      "home_score": null,
-      "away_score": null
-    },
-    {
       "game_id": "2026_17_BUF_MIA",
       "week": 17,
       "home_team": "MIA",
       "away_team": "BUF",
-      "gameday": "2027-01-03",
-      "gametime": "13:00",
-      "roof": "outdoors",
-      "home_score": null,
-      "away_score": null
-    },
-    {
-      "game_id": "2026_17_DEN_NE",
-      "week": 17,
-      "home_team": "NE",
-      "away_team": "DEN",
       "gameday": "2027-01-03",
       "gametime": "13:00",
       "roof": "outdoors",
@@ -2802,6 +2791,17 @@
       "week": 17,
       "home_team": "SF",
       "away_team": "PHI",
+      "gameday": "2027-01-03",
+      "gametime": "16:25",
+      "roof": "outdoors",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "game_id": "2026_17_DEN_NE",
+      "week": 17,
+      "home_team": "NE",
+      "away_team": "DEN",
       "gameday": "2027-01-03",
       "gametime": "20:20",
       "roof": "outdoors",

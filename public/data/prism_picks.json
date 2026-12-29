@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-29T00:05+00:00",
+ "generated_at": "2026-12-29T12:03+00:00",
  "season": 2026,
- "week": 16,
+ "week": 17,
  "rule": {
   "floor": 0.7,
   "last_max": 0.75,
@@ -148,8 +148,8 @@
     ]
    },
    "live": {
-    "n": 50,
-    "hits": 24,
+    "n": 55,
+    "hits": 28,
     "void": 0
    }
   },
@@ -224,7 +224,7 @@
     ]
    },
    "live": {
-    "n": 50,
+    "n": 55,
     "hits": 10,
     "void": 0
    }
@@ -232,10 +232,10 @@
  },
  "paused": null,
  "live": {
-  "n": 17,
-  "hits": 13,
+  "n": 19,
+  "hits": 14,
   "void": 0,
-  "weeks": 9
+  "weeks": 10
  },
  "weeks": [
   {
@@ -3072,7 +3072,9 @@
      "depth": "RB2",
      "game": "ATL-TB",
      "track": 0.694,
-     "trackN": 44
+     "trackN": 44,
+     "actual": 32,
+     "result": "miss"
     },
     {
      "player_id": "00-0038555",
@@ -3091,7 +3093,9 @@
      "depth": "RB1",
      "game": "HOU-PHI",
      "track": 0.66,
-     "trackN": 32
+     "trackN": 32,
+     "actual": 57,
+     "result": "hit"
     }
    ],
    "nextGame": {
@@ -3128,7 +3132,9 @@
        2
       ],
       "track": 0.468,
-      "trackN": 113
+      "trackN": 113,
+      "actual": 108,
+      "result": "hit"
      },
      {
       "player_id": "00-0033293",
@@ -3148,7 +3154,9 @@
        2
       ],
       "track": 0.461,
-      "trackN": 113
+      "trackN": 113,
+      "actual": 95,
+      "result": "hit"
      },
      {
       "player_id": "00-0040583",
@@ -3168,7 +3176,9 @@
        2
       ],
       "track": 0.406,
-      "trackN": 79
+      "trackN": 79,
+      "actual": 79,
+      "result": "hit"
      },
      {
       "player_id": "00-0039794",
@@ -3188,7 +3198,9 @@
        2
       ],
       "track": 0.399,
-      "trackN": 79
+      "trackN": 79,
+      "actual": 1,
+      "result": "hit"
      },
      {
       "player_id": "00-0036973",
@@ -3208,7 +3220,9 @@
        2
       ],
       "track": 0.389,
-      "trackN": 79
+      "trackN": 79,
+      "actual": 0,
+      "result": "miss"
      }
     ],
     "long": [
@@ -3230,7 +3244,9 @@
        0
       ],
       "track": 0.205,
-      "trackN": 76
+      "trackN": 76,
+      "actual": 0,
+      "result": "miss"
      },
      {
       "player_id": "00-0038797",
@@ -3250,7 +3266,9 @@
        0
       ],
       "track": 0.205,
-      "trackN": 76
+      "trackN": 76,
+      "actual": 119,
+      "result": "miss"
      },
      {
       "player_id": "00-0041489",
@@ -3270,7 +3288,9 @@
        0
       ],
       "track": 0.195,
-      "trackN": 76
+      "trackN": 76,
+      "actual": 0,
+      "result": "miss"
      },
      {
       "player_id": "00-0033921",
@@ -3290,7 +3310,9 @@
        0
       ],
       "track": 0.192,
-      "trackN": 76
+      "trackN": 76,
+      "actual": 0,
+      "result": "miss"
      },
      {
       "player_id": "00-0040122",
@@ -3310,11 +3332,239 @@
        0
       ],
       "track": 0.114,
-      "trackN": 48
+      "trackN": 48,
+      "actual": 1,
+      "result": "miss"
      }
     ]
    },
    "updated_at": "2026-12-28T19:05-05:00"
+  },
+  {
+   "week": 17,
+   "source": "live",
+   "picks": [],
+   "nextGame": {
+    "teams": [
+     "BAL",
+     "CIN"
+    ],
+    "kickoff": "2026-12-31T20:15:00-05:00",
+    "label": "BAL @ CIN",
+    "closest": {
+     "name": "Mark Andrews",
+     "team": "BAL",
+     "label": "25+ scrimmage yards",
+     "chance": 0.5389
+    }
+   },
+   "tiers": {
+    "mid": [
+     {
+      "player_id": "00-0037228",
+      "name": "Jaylen Warren",
+      "team": "PIT",
+      "opp": "TEN",
+      "pos": "RB",
+      "est": 77.0,
+      "depth": "RB1",
+      "game": "PIT-TEN",
+      "stat": "YDS",
+      "line": 65,
+      "label": "65+ scrimmage yards",
+      "chance": 0.4476,
+      "last": [
+       8,
+       2
+      ],
+      "track": 0.476,
+      "trackN": 115
+     },
+     {
+      "player_id": "00-0041027",
+      "name": "Jeremiyah Love",
+      "team": "ARI",
+      "opp": "LV",
+      "pos": "RB",
+      "est": 64.3,
+      "depth": "RB1",
+      "game": "ARI-LV",
+      "stat": "YDS",
+      "line": 60,
+      "label": "60+ scrimmage yards",
+      "chance": 0.4364,
+      "last": [
+       7,
+       2
+      ],
+      "track": 0.473,
+      "trackN": 115
+     },
+     {
+      "player_id": "00-0037840",
+      "name": "Kyren Williams",
+      "team": "LA",
+      "opp": "TB",
+      "pos": "RB",
+      "est": 64.6,
+      "depth": "RB2",
+      "game": "LA-TB",
+      "stat": "YDS",
+      "line": 60,
+      "label": "60+ scrimmage yards",
+      "chance": 0.4258,
+      "last": [
+       8,
+       2
+      ],
+      "track": 0.47,
+      "trackN": 115
+     },
+     {
+      "player_id": "00-0038597",
+      "name": "Chase Brown",
+      "team": "CIN",
+      "opp": "BAL",
+      "pos": "RB",
+      "est": 80.3,
+      "depth": "RB1",
+      "game": "BAL-CIN",
+      "stat": "TD",
+      "line": 1,
+      "label": "Anytime TD",
+      "chance": 0.3788,
+      "last": [
+       8,
+       2
+      ],
+      "track": 0.407,
+      "trackN": 82
+     },
+     {
+      "player_id": "00-0037240",
+      "name": "Jameson Williams",
+      "team": "DET",
+      "opp": "CHI",
+      "pos": "WR",
+      "est": 68.9,
+      "depth": "WR2",
+      "game": "CHI-DET",
+      "stat": "TD",
+      "line": 1,
+      "label": "Anytime TD",
+      "chance": 0.362,
+      "last": [
+       8,
+       2
+      ],
+      "track": 0.401,
+      "trackN": 82
+     }
+    ],
+    "long": [
+     {
+      "player_id": "00-0037744",
+      "name": "Trey McBride",
+      "team": "ARI",
+      "opp": "LV",
+      "pos": "TE",
+      "est": 73.3,
+      "depth": "TE1",
+      "game": "ARI-LV",
+      "stat": "YDS",
+      "line": 85,
+      "label": "85+ scrimmage yards",
+      "chance": 0.2399,
+      "last": [
+       8,
+       0
+      ],
+      "track": 0.286,
+      "trackN": 160
+     },
+     {
+      "player_id": "00-0040583",
+      "name": "Woody Marks",
+      "team": "HOU",
+      "opp": "GB",
+      "pos": "RB",
+      "est": 59.5,
+      "depth": "RB1",
+      "game": "GB-HOU",
+      "stat": "TD",
+      "line": 1,
+      "label": "Anytime TD",
+      "chance": 0.2376,
+      "last": [
+       8,
+       0
+      ],
+      "track": 0.286,
+      "trackN": 160
+     },
+     {
+      "player_id": "00-0033090",
+      "name": "Hunter Henry",
+      "team": "NE",
+      "opp": "DEN",
+      "pos": "TE",
+      "est": 37.7,
+      "depth": "TE1",
+      "game": "DEN-NE",
+      "stat": "YDS",
+      "line": 50,
+      "label": "50+ scrimmage yards",
+      "chance": 0.1834,
+      "last": [
+       8,
+       0
+      ],
+      "track": 0.197,
+      "trackN": 80
+     },
+     {
+      "player_id": "00-0041489",
+      "name": "Germie Bernard",
+      "team": "PIT",
+      "opp": "TEN",
+      "pos": "WR",
+      "est": 40.2,
+      "depth": "WR2",
+      "game": "PIT-TEN",
+      "stat": "TD",
+      "line": 1,
+      "label": "Anytime TD",
+      "chance": 0.1513,
+      "last": [
+       8,
+       0
+      ],
+      "track": 0.184,
+      "trackN": 80
+     },
+     {
+      "player_id": "00-0040122",
+      "name": "Ashton Jeanty",
+      "team": "LV",
+      "opp": "ARI",
+      "pos": "RB",
+      "est": 96.1,
+      "depth": "RB1",
+      "game": "ARI-LV",
+      "stat": "TD2",
+      "line": 2,
+      "label": "2+ TDs",
+      "chance": 0.1122,
+      "last": [
+       8,
+       0
+      ],
+      "track": 0.116,
+      "trackN": 49
+     }
+    ]
+   },
+   "updated_at": "2026-12-29T07:03-05:00"
   }
  ]
 }
