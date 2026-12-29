@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T12:03+00:00",
+ "generated_at": "2026-12-29T16:02+00:00",
  "season": 2026,
  "week": 17,
  "rule": {
@@ -3121,45 +3121,6 @@
      "trackN": 391
     },
     {
-     "player_id": "00-0033288",
-     "name": "George Kittle",
-     "team": "SF",
-     "opp": "PHI",
-     "pos": "TE",
-     "depth": "TE1",
-     "line": 28.3,
-     "est": 48.4,
-     "z": 2.88,
-     "games": [
-      12,
-      80,
-      82,
-      70,
-      24,
-      69,
-      88,
-      58,
-      74,
-      34,
-      55,
-      58,
-      20,
-      38,
-      27
-     ],
-     "last": [
-      20,
-      38,
-      27
-     ],
-     "why": [
-      "role up: +4 yds (teammates out / snaps)",
-      "28 a game lately vs 53 on the season"
-     ],
-     "track": 0.661,
-     "trackN": 754
-    },
-    {
      "player_id": "00-0037840",
      "name": "Kyren Williams",
      "team": "LA",
@@ -3232,6 +3193,44 @@
      "why": [
       "role up: +15 yds (teammates out / snaps)",
       "52 a game lately vs 61 on the season"
+     ],
+     "track": 0.661,
+     "trackN": 754
+    },
+    {
+     "player_id": "00-0033288",
+     "name": "George Kittle",
+     "team": "SF",
+     "opp": "PHI",
+     "pos": "TE",
+     "depth": "TE1",
+     "line": 28.3,
+     "est": 44.4,
+     "z": 2.41,
+     "games": [
+      12,
+      80,
+      82,
+      70,
+      24,
+      69,
+      88,
+      58,
+      74,
+      34,
+      55,
+      58,
+      20,
+      38,
+      27
+     ],
+     "last": [
+      20,
+      38,
+      27
+     ],
+     "why": [
+      "28 a game lately vs 53 on the season"
      ],
      "track": 0.661,
      "trackN": 754
@@ -3383,7 +3382,7 @@
      "trackN": 754
     }
    ],
-   "updated_at": "2026-12-29T07:03-05:00"
+   "updated_at": "2026-12-29T11:02-05:00"
   }
  ]
 }
