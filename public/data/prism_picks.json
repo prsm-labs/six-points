@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T16:02+00:00",
+ "generated_at": "2026-12-30T12:03+00:00",
  "season": 2026,
  "week": 17,
  "rule": {
@@ -3401,17 +3401,17 @@
       "trackN": 115
      },
      {
-      "player_id": "00-0037840",
-      "name": "Kyren Williams",
-      "team": "LA",
-      "opp": "TB",
+      "player_id": "00-0036275",
+      "name": "D'Andre Swift",
+      "team": "CHI",
+      "opp": "DET",
       "pos": "RB",
-      "est": 64.6,
-      "depth": "RB2",
-      "game": "LA-TB",
+      "est": 93.3,
+      "depth": "RB1",
+      "game": "CHI-DET",
       "stat": "YDS",
-      "line": 60,
-      "label": "60+ scrimmage yards",
+      "line": 85,
+      "label": "85+ scrimmage yards",
       "chance": 0.4258,
       "last": [
        8,
@@ -3446,22 +3446,42 @@
       "team": "DET",
       "opp": "CHI",
       "pos": "WR",
-      "est": 68.9,
+      "est": 70.4,
       "depth": "WR2",
       "game": "CHI-DET",
       "stat": "TD",
       "line": 1,
       "label": "Anytime TD",
-      "chance": 0.362,
+      "chance": 0.375,
       "last": [
        8,
        2
       ],
-      "track": 0.401,
+      "track": 0.406,
       "trackN": 82
      }
     ],
     "long": [
+     {
+      "player_id": "00-0037840",
+      "name": "Kyren Williams",
+      "team": "LA",
+      "opp": "TB",
+      "pos": "RB",
+      "est": 64.6,
+      "depth": "RB2",
+      "game": "LA-TB",
+      "stat": "YDS",
+      "line": 75,
+      "label": "75+ scrimmage yards",
+      "chance": 0.2399,
+      "last": [
+       8,
+       0
+      ],
+      "track": 0.286,
+      "trackN": 160
+     },
      {
       "player_id": "00-0037744",
       "name": "Trey McBride",
@@ -3501,26 +3521,6 @@
       ],
       "track": 0.286,
       "trackN": 160
-     },
-     {
-      "player_id": "00-0033090",
-      "name": "Hunter Henry",
-      "team": "NE",
-      "opp": "DEN",
-      "pos": "TE",
-      "est": 37.7,
-      "depth": "TE1",
-      "game": "DEN-NE",
-      "stat": "YDS",
-      "line": 50,
-      "label": "50+ scrimmage yards",
-      "chance": 0.1834,
-      "last": [
-       8,
-       0
-      ],
-      "track": 0.197,
-      "trackN": 80
      },
      {
       "player_id": "00-0041489",
@@ -3564,7 +3564,7 @@
      }
     ]
    },
-   "updated_at": "2026-12-29T11:02-05:00"
+   "updated_at": "2026-12-30T07:03-05:00"
   }
  ]
 }

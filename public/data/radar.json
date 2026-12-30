@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T16:02+00:00",
+ "generated_at": "2026-12-30T12:03+00:00",
  "season": 2026,
  "week": 17,
  "liveFromWeek": 9,
@@ -6522,6 +6522,60 @@
      "result": null
     },
     {
+     "player_id": "00-0037240",
+     "name": "Jameson Williams",
+     "team": "DET",
+     "opp": "CHI",
+     "pos": "WR",
+     "chance": 0.4037,
+     "hits": 2,
+     "n": 8,
+     "own": 0.25,
+     "lift": 0.1537,
+     "est": 70.4,
+     "recent": [
+      [
+       "2026-11-15",
+       "NE",
+       0
+      ],
+      [
+       "2026-11-22",
+       "TB",
+       1
+      ],
+      [
+       "2026-11-26",
+       "CHI",
+       0
+      ],
+      [
+       "2026-12-06",
+       "ATL",
+       0
+      ],
+      [
+       "2026-12-13",
+       "TEN",
+       2
+      ],
+      [
+       "2026-12-20",
+       "MIN",
+       0
+      ],
+      [
+       "2026-12-28",
+       "NYG",
+       0
+      ]
+     ],
+     "why": [
+      "scored in 2 of his last 8 games"
+     ],
+     "result": null
+    },
+    {
      "player_id": "00-0038129",
      "name": "Cade Otton",
      "team": "TB",
@@ -6688,71 +6742,17 @@
      "result": null
     },
     {
-     "player_id": "00-0037240",
-     "name": "Jameson Williams",
-     "team": "DET",
-     "opp": "CHI",
-     "pos": "WR",
-     "chance": 0.3828,
-     "hits": 2,
-     "n": 8,
-     "own": 0.25,
-     "lift": 0.1328,
-     "est": 68.9,
-     "recent": [
-      [
-       "2026-11-15",
-       "NE",
-       0
-      ],
-      [
-       "2026-11-22",
-       "TB",
-       1
-      ],
-      [
-       "2026-11-26",
-       "CHI",
-       0
-      ],
-      [
-       "2026-12-06",
-       "ATL",
-       0
-      ],
-      [
-       "2026-12-13",
-       "TEN",
-       2
-      ],
-      [
-       "2026-12-20",
-       "MIN",
-       0
-      ],
-      [
-       "2026-12-28",
-       "NYG",
-       0
-      ]
-     ],
-     "why": [
-      "scored in 2 of his last 8 games"
-     ],
-     "result": null
-    },
-    {
      "player_id": "00-0039065",
      "name": "Sam LaPorta",
      "team": "DET",
      "opp": "CHI",
      "pos": "TE",
-     "chance": 0.2571,
+     "chance": 0.2614,
      "hits": 1,
      "n": 8,
      "own": 0.125,
-     "lift": 0.1321,
-     "est": 42.2,
+     "lift": 0.1364,
+     "est": 42.8,
      "recent": [
       [
        "2026-11-15",
@@ -6796,7 +6796,7 @@
      "result": null
     }
    ],
-   "updated_at": "2026-12-29T11:02-05:00"
+   "updated_at": "2026-12-30T07:03-05:00"
   }
  ]
 }

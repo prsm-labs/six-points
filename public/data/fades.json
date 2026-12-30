@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T16:02+00:00",
+ "generated_at": "2026-12-30T12:03+00:00",
  "season": 2026,
  "week": 17,
  "rule": {
@@ -6087,28 +6087,6 @@
      "trackN": 557
     },
     {
-     "player_id": "00-0036020",
-     "name": "Salvon Ahmed",
-     "team": "CHI",
-     "opp": "DET",
-     "pos": "RB",
-     "depth": "RB4",
-     "line": 36.2,
-     "est": 21.4,
-     "z": 3.21,
-     "games": [
-      25,
-      33,
-      67,
-      20
-     ],
-     "why": [
-      "one big game (67) lifts his average -- 26 a game in the others"
-     ],
-     "track": 0.812,
-     "trackN": 557
-    },
-    {
      "player_id": "00-0041511",
      "name": "Omar Cooper Jr.",
      "team": "NYJ",
@@ -6223,29 +6201,6 @@
      "trackN": 697
     },
     {
-     "player_id": "00-0039021",
-     "name": "Roschon Johnson",
-     "team": "CHI",
-     "opp": "DET",
-     "pos": "RB",
-     "depth": "RB3",
-     "line": 35.4,
-     "est": 23.1,
-     "z": 2.56,
-     "games": [
-      23,
-      40,
-      73,
-      13,
-      28
-     ],
-     "why": [
-      "one big game (73) lifts his average -- 26 a game in the others"
-     ],
-     "track": 0.716,
-     "trackN": 697
-    },
-    {
      "player_id": "00-0038543",
      "name": "Jaxon Smith-Njigba",
      "team": "SEA",
@@ -6310,7 +6265,7 @@
      "trackN": 697
     }
    ],
-   "updated_at": "2026-12-29T11:02-05:00"
+   "updated_at": "2026-12-30T07:03-05:00"
   }
  ]
 }

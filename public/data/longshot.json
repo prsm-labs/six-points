@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T16:02+00:00",
+ "generated_at": "2026-12-30T12:03+00:00",
  "season": 2026,
  "week": 17,
  "liveFromWeek": 10,
@@ -1676,9 +1676,9 @@
      "tch3": 7.0,
      "gp": 3,
      "rzSeason": 0.64,
-     "pct": 0.9692,
+     "pct": 0.9688,
      "rank": 3,
-     "of": 65,
+     "of": 64,
      "result": null
     },
     {
@@ -1708,9 +1708,9 @@
      "tch3": 6.0,
      "gp": 3,
      "rzSeason": 0.73,
-     "pct": 0.9077,
-     "rank": 7,
-     "of": 65,
+     "pct": 0.9219,
+     "rank": 6,
+     "of": 64,
      "result": null
     },
     {
@@ -1724,9 +1724,9 @@
      "tch3": 3.0,
      "gp": 3,
      "rzSeason": 0.78,
-     "pct": 0.8923,
-     "rank": 8,
-     "of": 65,
+     "pct": 0.9062,
+     "rank": 7,
+     "of": 64,
      "result": null
     },
     {
@@ -1740,9 +1740,9 @@
      "tch3": 8.3,
      "gp": 3,
      "rzSeason": 1.11,
-     "pct": 0.8769,
-     "rank": 9,
-     "of": 65,
+     "pct": 0.8906,
+     "rank": 8,
+     "of": 64,
      "result": null
     },
     {
@@ -1762,7 +1762,7 @@
      "result": null
     }
    ],
-   "updated_at": "2026-12-29T11:02-05:00"
+   "updated_at": "2026-12-30T07:03-05:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T16:02+00:00",
+ "generated_at": "2026-12-30T12:03+00:00",
  "season": 2026,
  "week": 17,
  "rule": {
@@ -3121,6 +3121,44 @@
      "trackN": 391
     },
     {
+     "player_id": "00-0036275",
+     "name": "D'Andre Swift",
+     "team": "CHI",
+     "opp": "DET",
+     "pos": "RB",
+     "depth": "RB1",
+     "line": 60.0,
+     "est": 93.3,
+     "z": 3.45,
+     "games": [
+      134,
+      99,
+      88,
+      74,
+      73,
+      70,
+      90,
+      79,
+      31,
+      59,
+      162,
+      35,
+      65,
+      80
+     ],
+     "last": [
+      35,
+      65,
+      80
+     ],
+     "why": [
+      "role up: +22 yds (teammates out / snaps)",
+      "60 a game lately vs 81 on the season"
+     ],
+     "track": 0.782,
+     "trackN": 391
+    },
+    {
      "player_id": "00-0037840",
      "name": "Kyren Williams",
      "team": "LA",
@@ -3382,7 +3420,7 @@
      "trackN": 754
     }
    ],
-   "updated_at": "2026-12-29T11:02-05:00"
+   "updated_at": "2026-12-30T07:03-05:00"
   }
  ]
 }
