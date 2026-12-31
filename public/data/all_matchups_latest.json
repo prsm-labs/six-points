@@ -3,7 +3,7 @@
   "week": 17,
   "generated_at": "2026-12-29T11:01:15.492659+00:00",
   "roster_source": "espn",
-  "roster_checked_at": "2026-12-31T12:00:42.947610+00:00",
+  "roster_checked_at": "2026-12-31T16:00:51.151737+00:00",
   "role_td_league": {
     "RB1": 0.604,
     "WR1": 0.358,
@@ -48427,7 +48427,7 @@
       "role_gain_rz": 0.09,
       "role_gain_new": 0.0,
       "role_yds": 0.6,
-      "depth_label": "TE4",
+      "depth_label": "TE3",
       "week_status": null,
       "vac_from": null,
       "played_last": false,

@@ -1,0 +1,631 @@
+{
+ "_meta": {
+  "season": 2026,
+  "week": 17,
+  "market": "player_anytime_td",
+  "source": "The Odds API (region us)",
+  "fetches": [
+   {
+    "at": "2026-12-31T16:02:35+00:00",
+    "games": [
+     "BAL@CIN"
+    ],
+    "creditsLeft": 249
+   }
+  ],
+  "updated": "2026-12-31T16:02:35+00:00",
+  "creditsLeft": 249
+ },
+ "games": {
+  "BAL@CIN": {
+   "fetchedAt": "2026-12-31T16:02:35+00:00",
+   "eventId": "be268ce293cf4fad1c0c867a3ca4c257",
+   "players": 24,
+   "books": [
+    "BOL",
+    "BOV",
+    "BR",
+    "DK",
+    "FD",
+    "MGM"
+   ]
+  }
+ },
+ "players": {
+  "00-0036900": {
+   "name": "Ja'Marr Chase",
+   "team": "CIN",
+   "game": "BAL@CIN",
+   "books": {
+    "DK": -155,
+    "FD": -155,
+    "BOL": -167,
+    "BR": -177,
+    "MGM": -155,
+    "BOV": -157
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA400363674%232418487626_13L88808Q11365449708Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637248607&selectionId=26809165",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028825221?coupon={pickType}|4473688114|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44132-5294617-9057121&type=Single"
+   },
+   "best": -155,
+   "bestBook": "DK",
+   "bestImplied": 60.8,
+   "medianImplied": 60.9,
+   "fetchedAt": "2026-12-31T16:02:35+00:00"
+  },
+  "00-0038597": {
+   "name": "Chase Brown",
+   "team": "CIN",
+   "game": "BAL@CIN",
+   "books": {
+    "DK": -120,
+    "FD": -115,
+    "BOL": -125,
+    "BR": -150,
+    "MGM": -118,
+    "BOV": -122
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA400363674%232418487785_13L88808Q1-203805330Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637248607&selectionId=48289051",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028825221?coupon={pickType}|4473676468|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44132-5294614-9057115&type=Single"
+   },
+   "best": -115,
+   "bestBook": "FD",
+   "bestImplied": 53.5,
+   "medianImplied": 54.8,
+   "fetchedAt": "2026-12-31T16:02:35+00:00"
+  },
+  "00-0036410": {
+   "name": "Tee Higgins",
+   "team": "CIN",
+   "game": "BAL@CIN",
+   "books": {
+    "DK": -110,
+    "FD": -115,
+    "BOL": -125,
+    "BR": -117,
+    "MGM": -115,
+    "BOV": -114
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA400363674%232418487849_13L88808Q1106346443Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637248607&selectionId=16602538",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028825221?coupon={pickType}|4473676470|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44132-5294662-9057209&type=Single"
+   },
+   "best": -110,
+   "bestBook": "DK",
+   "bestImplied": 52.4,
+   "medianImplied": 53.5,
+   "fetchedAt": "2026-12-31T16:02:35+00:00"
+  },
+  "00-0033526": {
+   "name": "Samaje Perine",
+   "team": "CIN",
+   "game": "BAL@CIN",
+   "books": {
+    "DK": 120,
+    "FD": 120,
+    "BOL": 110,
+    "BR": 123,
+    "MGM": 125,
+    "BOV": 120
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA400363674%232418487950_13L88808Q11111630045Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637248607&selectionId=10676534",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028825221?coupon={pickType}|4473644243|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44132-5294664-9057215&type=Single"
+   },
+   "best": 125,
+   "bestBook": "MGM",
+   "bestImplied": 44.4,
+   "medianImplied": 45.5,
+   "fetchedAt": "2026-12-31T16:02:35+00:00"
+  },
+  "00-0032764": {
+   "name": "Derrick Henry",
+   "team": "BAL",
+   "game": "BAL@CIN",
+   "books": {
+    "DK": 120,
+    "FD": 120,
+    "BOL": 110,
+    "BR": 115,
+    "MGM": 120,
+    "BOV": 120
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA400363674%232418488662_13L88808Q1-660534674Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637248607&selectionId=8776315",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028825221?coupon={pickType}|4473688118|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44132-5294620-9057123&type=Single"
+   },
+   "best": 120,
+   "bestBook": "DK",
+   "bestImplied": 45.5,
+   "medianImplied": 45.5,
+   "fetchedAt": "2026-12-31T16:02:35+00:00"
+  },
+  "00-0034975": {
+   "name": "Justice Hill",
+   "team": "BAL",
+   "game": "BAL@CIN",
+   "books": {
+    "DK": 205,
+    "FD": 210,
+    "BOL": 190,
+    "BR": 165,
+    "MGM": 210,
+    "BOV": 205
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA400363674%232418488758_13L88808Q11994625172Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637248607&selectionId=16552616",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028825221?coupon={pickType}|4473641366|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44132-5294652-9057191&type=Single"
+   },
+   "best": 210,
+   "bestBook": "FD",
+   "bestImplied": 32.3,
+   "medianImplied": 32.8,
+   "fetchedAt": "2026-12-31T16:02:35+00:00"
+  },
+  "00-0039064": {
+   "name": "Zay Flowers",
+   "team": "BAL",
+   "game": "BAL@CIN",
+   "books": {
+    "DK": 215,
+    "FD": 200,
+    "BOL": 190,
+    "BR": 160,
+    "MGM": 195,
+    "BOV": 215
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA400363674%232418488723_13L88808Q12018204784Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637248607&selectionId=38093936",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028825221?coupon={pickType}|4473676584|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44132-5294613-9057113&type=Single"
+   },
+   "best": 215,
+   "bestBook": "DK",
+   "bestImplied": 31.7,
+   "medianImplied": 33.6,
+   "fetchedAt": "2026-12-31T16:02:35+00:00"
+  },
+  "00-0034829": {
+   "name": "Mike Gesicki",
+   "team": "CIN",
+   "game": "BAL@CIN",
+   "books": {
+    "DK": 245,
+    "FD": 250,
+    "BOL": 240,
+    "BR": 310,
+    "MGM": 270,
+    "BOV": 245
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA400363674%232418488025_13L88808Q1-1846552455Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637248607&selectionId=16580193",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028825221?coupon={pickType}|4473676464|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44132-5294661-9057211&type=Single"
+   },
+   "best": 310,
+   "bestBook": "BR",
+   "bestImplied": 24.4,
+   "medianImplied": 28.8,
+   "fetchedAt": "2026-12-31T16:02:35+00:00"
+  },
+  "00-0040870": {
+   "name": "Ja'Kobi Lane",
+   "team": "BAL",
+   "game": "BAL@CIN",
+   "books": {
+    "DK": 280,
+    "FD": 270,
+    "BOL": 260,
+    "BR": 255,
+    "MGM": 270,
+    "BOV": 280
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA400363674%232418488883_13L88808Q1-419779727Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637248607&selectionId=95394228",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028825221?coupon={pickType}|4473644229|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44132-5294618-9057125&type=Single"
+   },
+   "best": 280,
+   "bestBook": "DK",
+   "bestImplied": 26.3,
+   "medianImplied": 27.0,
+   "fetchedAt": "2026-12-31T16:02:35+00:00"
+  },
+  "00-0034753": {
+   "name": "Mark Andrews",
+   "team": "BAL",
+   "game": "BAL@CIN",
+   "books": {
+    "DK": 390,
+    "FD": 380,
+    "BOL": 350,
+    "BR": 310,
+    "MGM": 380,
+    "BOV": 390
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA400363674%232418488824_13L88808Q1-1031442765Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637248607&selectionId=10676533",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028825221?coupon={pickType}|4473644171|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44132-5294597-9057067&type=Single"
+   },
+   "best": 390,
+   "bestBook": "DK",
+   "bestImplied": 20.4,
+   "medianImplied": 20.8,
+   "fetchedAt": "2026-12-31T16:02:35+00:00"
+  },
+  "00-0038619": {
+   "name": "Andrei Iosivas",
+   "team": "CIN",
+   "game": "BAL@CIN",
+   "books": {
+    "DK": 400,
+    "FD": 390,
+    "BOL": 350,
+    "BR": 390,
+    "MGM": 425,
+    "BOV": 400
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA400363674%232418488189_13L88808Q1900314307Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637248607&selectionId=53171835",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028825221?coupon={pickType}|4473644157|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44132-5333500-9138082&type=Single"
+   },
+   "best": 425,
+   "bestBook": "MGM",
+   "bestImplied": 19.0,
+   "medianImplied": 20.2,
+   "fetchedAt": "2026-12-31T16:02:35+00:00"
+  },
+  "00-0036442": {
+   "name": "Joe Burrow",
+   "team": "CIN",
+   "game": "BAL@CIN",
+   "books": {
+    "DK": 500,
+    "FD": 490,
+    "BOL": 400,
+    "BR": 450,
+    "MGM": 450,
+    "BOV": 500
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA400363674%232418488269_13L88808Q1219777051Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637248607&selectionId=22502304",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028825221?coupon={pickType}|4473676474|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44132-5294660-9057207&type=Single"
+   },
+   "best": 500,
+   "bestBook": "DK",
+   "bestImplied": 16.7,
+   "medianImplied": 17.6,
+   "fetchedAt": "2026-12-31T16:02:35+00:00"
+  },
+  "00-0041116": {
+   "name": "Jack Endries",
+   "team": "CIN",
+   "game": "BAL@CIN",
+   "books": {
+    "DK": 550,
+    "FD": 550,
+    "BOL": 500,
+    "BR": 600,
+    "MGM": 550,
+    "BOV": 525
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA400363674%232418488350_13L88808Q11452425719Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637248607&selectionId=60315430",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028825221?coupon={pickType}|4473644173|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44132-5294582-9057009&type=Single"
+   },
+   "best": 600,
+   "bestBook": "BR",
+   "bestImplied": 14.3,
+   "medianImplied": 15.4,
+   "fetchedAt": "2026-12-31T16:02:35+00:00"
+  },
+  "00-0035631": {
+   "name": "Drew Sample",
+   "team": "CIN",
+   "game": "BAL@CIN",
+   "books": {
+    "DK": 650,
+    "FD": 550,
+    "BOL": 550,
+    "BR": 700,
+    "MGM": 700,
+    "BOV": 625
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA400363674%232418488458_13L88808Q1-409986828Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637248607&selectionId=12302554",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028825221?coupon={pickType}|4473676510|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44132-5294586-9057023&type=Single"
+   },
+   "best": 700,
+   "bestBook": "BR",
+   "bestImplied": 12.5,
+   "medianImplied": 13.6,
+   "fetchedAt": "2026-12-31T16:02:35+00:00"
+  },
+  "00-0033119": {
+   "name": "Jacoby Brissett",
+   "team": "BAL",
+   "game": "BAL@CIN",
+   "books": {
+    "DK": 800,
+    "FD": 900,
+    "BOL": 800,
+    "BR": 700,
+    "MGM": 900,
+    "BOV": 800
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA400363674%232418489104_13L88808Q11698530898Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637248607&selectionId=11825444",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028825221?coupon={pickType}|4473641374|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44132-5294635-9057157&type=Single"
+   },
+   "best": 900,
+   "bestBook": "FD",
+   "bestImplied": 10.0,
+   "medianImplied": 11.1,
+   "fetchedAt": "2026-12-31T16:02:35+00:00"
+  },
+  "00-0040785": {
+   "name": "Dohnte Meyers",
+   "team": "CIN",
+   "game": "BAL@CIN",
+   "books": {
+    "DK": 850,
+    "FD": 850,
+    "BOL": 750,
+    "BR": 575,
+    "MGM": 600,
+    "BOV": 825
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA400363674%232418488119_13L88808Q1-1404735829Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637248607&selectionId=72434638",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028825221?coupon={pickType}|4473641354|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44132-5294632-9057149&type=Single"
+   },
+   "best": 850,
+   "bestBook": "DK",
+   "bestImplied": 10.5,
+   "medianImplied": 11.3,
+   "fetchedAt": "2026-12-31T16:02:35+00:00"
+  },
+  "00-0040879": {
+   "name": "Matthew Hibner",
+   "team": "BAL",
+   "game": "BAL@CIN",
+   "books": {
+    "DK": 850,
+    "FD": 750,
+    "BOL": 700,
+    "BR": 575,
+    "MGM": 825,
+    "BOV": 825
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA400363674%232418489009_13L88808Q1-700661814Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637248607&selectionId=95394741",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028825221?coupon={pickType}|4473641378|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44132-5294601-9057087&type=Single"
+   },
+   "best": 850,
+   "bestBook": "DK",
+   "bestImplied": 10.5,
+   "medianImplied": 11.3,
+   "fetchedAt": "2026-12-31T16:02:35+00:00"
+  },
+  "00-0040876": {
+   "name": "Elijah Sarratt",
+   "team": "BAL",
+   "game": "BAL@CIN",
+   "books": {
+    "DK": 950,
+    "FD": 1000,
+    "BOL": 800,
+    "BR": 1300,
+    "MGM": 1150,
+    "BOV": 900
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA400363674%232418489141_13L88808Q1202378433Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637248607&selectionId=72056133",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028825221?coupon={pickType}|4473676512|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44132-5294569-9056985&type=Single"
+   },
+   "best": 1300,
+   "bestBook": "BR",
+   "bestImplied": 7.1,
+   "medianImplied": 9.3,
+   "fetchedAt": "2026-12-31T16:02:35+00:00"
+  },
+  "00-0040887": {
+   "name": "Josh Cuevas",
+   "team": "BAL",
+   "game": "BAL@CIN",
+   "books": {
+    "DK": 1000,
+    "FD": 900,
+    "BOL": 800,
+    "BR": 1300,
+    "MGM": 1000,
+    "BOV": 1000
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA400363674%232418488940_13L88808Q11714132096Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637248607&selectionId=95394746",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028825221?coupon={pickType}|4473676482|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44132-5294588-9057019&type=Single"
+   },
+   "best": 1300,
+   "bestBook": "BR",
+   "bestImplied": 7.1,
+   "medianImplied": 9.1,
+   "fetchedAt": "2026-12-31T16:02:35+00:00"
+  },
+  "00-0036331": {
+   "name": "Devin Duvernay",
+   "team": "BAL",
+   "game": "BAL@CIN",
+   "books": {
+    "DK": 1100,
+    "FD": 1400,
+    "BOL": 1100,
+    "BR": 1800,
+    "BOV": 1100
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA400363674%232418489054_13L88808Q11903023544Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637248607&selectionId=16545864",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028825221?coupon={pickType}|4473644133|{wagerAmount}"
+   },
+   "best": 1800,
+   "bestBook": "BR",
+   "bestImplied": 5.3,
+   "medianImplied": 8.3,
+   "fetchedAt": "2026-12-31T16:02:35+00:00"
+  },
+  "00-0041069": {
+   "name": "Colbie Young",
+   "team": "CIN",
+   "game": "BAL@CIN",
+   "books": {
+    "DK": 1700,
+    "FD": 1900,
+    "BOL": 1400,
+    "BR": 750,
+    "MGM": 1450,
+    "BOV": 1700
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA400363674%232418488556_13L88808Q11974991558Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637248607&selectionId=49579031",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028825221?coupon={pickType}|4473676458|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44132-5294634-9057155&type=Single"
+   },
+   "best": 1900,
+   "bestBook": "FD",
+   "bestImplied": 5.0,
+   "medianImplied": 6.0,
+   "fetchedAt": "2026-12-31T16:02:35+00:00"
+  },
+  "00-0040208": {
+   "name": "Tahj Brooks",
+   "team": "CIN",
+   "game": "BAL@CIN",
+   "books": {
+    "DK": 1800,
+    "FD": 2200,
+    "BOL": 1400,
+    "BR": 1200,
+    "BOV": 1800
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA400363674%232418488627_13L88808Q1-287412241Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637248607&selectionId=48301350",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028825221?coupon={pickType}|4473676530|{wagerAmount}"
+   },
+   "best": 2200,
+   "bestBook": "FD",
+   "bestImplied": 4.3,
+   "medianImplied": 5.3,
+   "fetchedAt": "2026-12-31T16:02:35+00:00"
+  },
+  "00-0039796": {
+   "name": "Rasheen Ali",
+   "team": "BAL",
+   "game": "BAL@CIN",
+   "books": {
+    "DK": 2200,
+    "FD": 3300,
+    "BOL": 1900,
+    "BR": 2400,
+    "MGM": 3500,
+    "BOV": 2200
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA400363674%232418489185_13L88808Q11574112063Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637248607&selectionId=51122069",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028825221?coupon={pickType}|4473644155|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44132-5294641-9057169&type=Single"
+   },
+   "best": 3500,
+   "bestBook": "MGM",
+   "bestImplied": 2.8,
+   "medianImplied": 4.2,
+   "fetchedAt": "2026-12-31T16:02:35+00:00"
+  },
+  "00-0039631": {
+   "name": "Cam Grandy",
+   "team": "CIN",
+   "game": "BAL@CIN",
+   "books": {
+    "DK": 2800,
+    "FD": 1800,
+    "BOL": 1400,
+    "BR": 1400,
+    "MGM": 3000,
+    "BOV": 2800
+   },
+   "links": {
+    "DK": "https://sportsbook.draftkings.com/?outcomes=0QA400363674%232418488497_13L88808Q1637780841Q20",
+    "FD": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637248607&selectionId=76095038",
+    "BR": "https://{state}.betrivers.com/?page=sportsbook#event/1028825221?coupon={pickType}|4473676538|{wagerAmount}",
+    "MGM": "https://sports.{state}.betmgm.com/en/sports?options=6:44132-5294657-9057199&type=Single"
+   },
+   "best": 3000,
+   "bestBook": "MGM",
+   "bestImplied": 3.2,
+   "medianImplied": 4.4,
+   "fetchedAt": "2026-12-31T16:02:35+00:00"
+  }
+ },
+ "unmatched": [
+  {
+   "game": "BAL@CIN",
+   "name": "Nick Vannett"
+  },
+  {
+   "game": "BAL@CIN",
+   "name": "Adam Randall"
+  }
+ ],
+ "dst": {
+  "CIN": {
+   "DK": 450,
+   "FD": 500,
+   "MGM": 325
+  },
+  "BAL": {
+   "DK": 700,
+   "FD": 650,
+   "MGM": 850,
+   "BOV": 700
+  }
+ }
+}
