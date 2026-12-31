@@ -15936,6 +15936,71 @@
         "status": "Out",
         "injury": "Groin"
       }
+    ],
+    "17": [
+      {
+        "team": "BAL",
+        "name": "Ronnie Stanley",
+        "position": "T",
+        "status": "Out",
+        "injury": "Ankle"
+      },
+      {
+        "team": "BAL",
+        "name": "Marlon Humphrey",
+        "position": "CB",
+        "status": "Out",
+        "injury": "Stinger"
+      },
+      {
+        "team": "BAL",
+        "name": "Chidobe Awuzie",
+        "position": "CB",
+        "status": "Out",
+        "injury": "Neck"
+      },
+      {
+        "team": "BAL",
+        "name": "Kyle Hamilton",
+        "position": "S",
+        "status": "Out",
+        "injury": "Groin"
+      },
+      {
+        "team": "CIN",
+        "name": "Dalton Risner",
+        "position": "G",
+        "status": "Out",
+        "injury": "Illness"
+      },
+      {
+        "team": "CIN",
+        "name": "Daxton Hill",
+        "position": "CB",
+        "status": "Out",
+        "injury": "Concussion"
+      },
+      {
+        "team": "CIN",
+        "name": "Swayze Bozeman",
+        "position": "LB",
+        "status": "Out",
+        "injury": "Neck"
+      },
+      {
+        "team": "CIN",
+        "name": "Cedric Johnson",
+        "position": "DE",
+        "status": "Out",
+        "injury": "Shoulder"
+      },
+      {
+        "team": "CIN",
+        "name": "Shemar Stewart",
+        "position": "DE",
+        "status": "Out",
+        "injury": "Knee"
+      }
     ]
   }
 }

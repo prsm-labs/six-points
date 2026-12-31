@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T16:02+00:00",
+ "generated_at": "2026-12-31T12:03+00:00",
  "season": 2026,
  "week": 17,
  "rule": {
@@ -3197,45 +3197,6 @@
      "trackN": 754
     },
     {
-     "player_id": "00-0037744",
-     "name": "Trey McBride",
-     "team": "ARI",
-     "opp": "LV",
-     "pos": "TE",
-     "depth": "TE1",
-     "line": 52.3,
-     "est": 73.3,
-     "z": 2.45,
-     "games": [
-      95,
-      41,
-      75,
-      31,
-      66,
-      53,
-      111,
-      72,
-      54,
-      37,
-      58,
-      67,
-      64,
-      71,
-      22
-     ],
-     "last": [
-      64,
-      71,
-      22
-     ],
-     "why": [
-      "role up: +15 yds (teammates out / snaps)",
-      "52 a game lately vs 61 on the season"
-     ],
-     "track": 0.661,
-     "trackN": 754
-    },
-    {
      "player_id": "00-0033288",
      "name": "George Kittle",
      "team": "SF",
@@ -3274,6 +3235,44 @@
      "trackN": 754
     },
     {
+     "player_id": "00-0036997",
+     "name": "Javonte Williams",
+     "team": "DAL",
+     "opp": "NYG",
+     "pos": "RB",
+     "depth": "RB1",
+     "line": 57.7,
+     "est": 78.8,
+     "z": 2.38,
+     "games": [
+      72,
+      50,
+      103,
+      83,
+      62,
+      50,
+      155,
+      57,
+      124,
+      67,
+      91,
+      123,
+      46,
+      78,
+      49
+     ],
+     "last": [
+      46,
+      78,
+      49
+     ],
+     "why": [
+      "58 a game lately vs 81 on the season"
+     ],
+     "track": 0.661,
+     "trackN": 754
+    },
+    {
      "player_id": "00-0033555",
      "name": "Mack Hollins",
      "team": "NE",
@@ -3302,44 +3301,6 @@
      ],
      "why": [
       "29 a game lately vs 41 on the season"
-     ],
-     "track": 0.661,
-     "trackN": 754
-    },
-    {
-     "player_id": "00-0036997",
-     "name": "Javonte Williams",
-     "team": "DAL",
-     "opp": "NYG",
-     "pos": "RB",
-     "depth": "RB1",
-     "line": 57.7,
-     "est": 78.4,
-     "z": 2.34,
-     "games": [
-      72,
-      50,
-      103,
-      83,
-      62,
-      50,
-      155,
-      57,
-      124,
-      67,
-      91,
-      123,
-      46,
-      78,
-      49
-     ],
-     "last": [
-      46,
-      78,
-      49
-     ],
-     "why": [
-      "58 a game lately vs 81 on the season"
      ],
      "track": 0.661,
      "trackN": 754
@@ -3420,7 +3381,7 @@
      "trackN": 754
     }
    ],
-   "updated_at": "2026-12-30T11:02-05:00"
+   "updated_at": "2026-12-31T07:03-05:00"
   }
  ]
 }

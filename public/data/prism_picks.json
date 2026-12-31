@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T16:02+00:00",
+ "generated_at": "2026-12-31T12:03+00:00",
  "season": 2026,
  "week": 17,
  "rule": {
@@ -3426,7 +3426,7 @@
       "team": "CIN",
       "opp": "BAL",
       "pos": "RB",
-      "est": 80.3,
+      "est": 81.0,
       "depth": "RB1",
       "game": "BAL-CIN",
       "stat": "TD",
@@ -3483,26 +3483,6 @@
       "trackN": 160
      },
      {
-      "player_id": "00-0037744",
-      "name": "Trey McBride",
-      "team": "ARI",
-      "opp": "LV",
-      "pos": "TE",
-      "est": 73.3,
-      "depth": "TE1",
-      "game": "ARI-LV",
-      "stat": "YDS",
-      "line": 85,
-      "label": "85+ scrimmage yards",
-      "chance": 0.2399,
-      "last": [
-       8,
-       0
-      ],
-      "track": 0.286,
-      "trackN": 160
-     },
-     {
       "player_id": "00-0040583",
       "name": "Woody Marks",
       "team": "HOU",
@@ -3521,6 +3501,26 @@
       ],
       "track": 0.286,
       "trackN": 160
+     },
+     {
+      "player_id": "00-0033090",
+      "name": "Hunter Henry",
+      "team": "NE",
+      "opp": "DEN",
+      "pos": "TE",
+      "est": 37.7,
+      "depth": "TE1",
+      "game": "DEN-NE",
+      "stat": "YDS",
+      "line": 50,
+      "label": "50+ scrimmage yards",
+      "chance": 0.1834,
+      "last": [
+       8,
+       0
+      ],
+      "track": 0.197,
+      "trackN": 80
      },
      {
       "player_id": "00-0041489",
@@ -3564,7 +3564,7 @@
      }
     ]
    },
-   "updated_at": "2026-12-30T11:02-05:00"
+   "updated_at": "2026-12-31T07:03-05:00"
   }
  ]
 }

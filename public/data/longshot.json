@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T16:02+00:00",
+ "generated_at": "2026-12-31T12:03+00:00",
  "season": 2026,
  "week": 17,
  "liveFromWeek": 10,
@@ -1719,7 +1719,7 @@
      "team": "CIN",
      "opp": "BAL",
      "pos": "TE",
-     "chance": 0.1609,
+     "chance": 0.1621,
      "rz3": 1.33,
      "tch3": 3.0,
      "gp": 3,
@@ -1762,7 +1762,7 @@
      "result": null
     }
    ],
-   "updated_at": "2026-12-30T11:02-05:00"
+   "updated_at": "2026-12-31T07:03-05:00"
   }
  ]
 }
