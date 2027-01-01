@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T16:02+00:00",
+ "generated_at": "2027-01-01T20:07+00:00",
  "season": 2026,
  "week": 17,
  "liveFromWeek": 9,
@@ -6520,6 +6520,61 @@
      "result": null
     },
     {
+     "player_id": "00-0039901",
+     "name": "Keon Coleman",
+     "team": "BUF",
+     "opp": "MIA",
+     "pos": "WR",
+     "chance": 0.2773,
+     "hits": 1,
+     "n": 8,
+     "own": 0.125,
+     "lift": 0.1523,
+     "est": 34.8,
+     "recent": [
+      [
+       "2026-11-09",
+       "MIN",
+       0
+      ],
+      [
+       "2026-11-15",
+       "NYJ",
+       0
+      ],
+      [
+       "2026-11-22",
+       "MIA",
+       0
+      ],
+      [
+       "2026-11-26",
+       "KC",
+       0
+      ],
+      [
+       "2026-12-13",
+       "GB",
+       0
+      ],
+      [
+       "2026-12-19",
+       "CHI",
+       1
+      ],
+      [
+       "2026-12-25",
+       "DEN",
+       0
+      ]
+     ],
+     "why": [
+      "+1.1 touches a game from teammates who are out",
+      "scored in 1 of his last 8 games"
+     ],
+     "result": null
+    },
+    {
      "player_id": "00-0038129",
      "name": "Cade Otton",
      "team": "TB",
@@ -6738,64 +6793,9 @@
       "scored in 1 of his last 8 games"
      ],
      "result": null
-    },
-    {
-     "player_id": "00-0039067",
-     "name": "Rashee Rice",
-     "team": "KC",
-     "opp": "LAC",
-     "pos": "WR",
-     "chance": 0.2568,
-     "hits": 1,
-     "n": 8,
-     "own": 0.125,
-     "lift": 0.1318,
-     "est": 43.7,
-     "recent": [
-      [
-       "2026-11-15",
-       "ATL",
-       0
-      ],
-      [
-       "2026-11-22",
-       "ARI",
-       0
-      ],
-      [
-       "2026-11-26",
-       "BUF",
-       0
-      ],
-      [
-       "2026-12-03",
-       "LA",
-       0
-      ],
-      [
-       "2026-12-13",
-       "CIN",
-       0
-      ],
-      [
-       "2026-12-21",
-       "NE",
-       0
-      ],
-      [
-       "2026-12-27",
-       "SF",
-       1
-      ]
-     ],
-     "why": [
-      "1.5 red-zone touches a game",
-      "scored in 1 of his last 8 games"
-     ],
-     "result": null
     }
    ],
-   "updated_at": "2027-01-01T11:02-05:00"
+   "updated_at": "2027-01-01T15:07-05:00"
   }
  ]
 }
