@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T00:07+00:00",
+ "generated_at": "2027-01-01T12:03+00:00",
  "season": 2026,
  "week": 17,
  "rule": {
@@ -3346,16 +3346,16 @@
    "picks": [],
    "nextGame": {
     "teams": [
-     "BAL",
-     "CIN"
+     "JAX",
+     "WAS"
     ],
-    "kickoff": "2026-12-31T20:15:00-05:00",
-    "label": "BAL @ CIN",
+    "kickoff": "2027-01-02T16:30:00-05:00",
+    "label": "WAS @ JAX",
     "closest": {
-     "name": "Mark Andrews",
-     "team": "BAL",
+     "name": "Brenton Strange",
+     "team": "JAX",
      "label": "25+ scrimmage yards",
-     "chance": 0.5389
+     "chance": 0.5758
     }
    },
    "tiers": {
@@ -3564,7 +3564,7 @@
      }
     ]
    },
-   "updated_at": "2026-12-31T19:07-05:00"
+   "updated_at": "2027-01-01T07:03-05:00"
   }
  ]
 }

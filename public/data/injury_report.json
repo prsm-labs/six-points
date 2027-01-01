@@ -16000,6 +16000,174 @@
         "position": "DE",
         "status": "Out",
         "injury": "Knee"
+      },
+      {
+        "team": "JAX",
+        "name": "Jessie Bates",
+        "position": "S",
+        "status": "Questionable",
+        "injury": "Concussion"
+      },
+      {
+        "team": "JAX",
+        "name": "Ventrell Miller",
+        "position": "LB",
+        "status": "Questionable",
+        "injury": "Knee"
+      },
+      {
+        "team": "JAX",
+        "name": "Brian Thomas Jr.",
+        "position": "WR",
+        "status": "Out",
+        "injury": "Hamstring"
+      },
+      {
+        "team": "JAX",
+        "name": "Wyatt Milum",
+        "position": "G",
+        "status": "Out",
+        "injury": "Ankle"
+      },
+      {
+        "team": "JAX",
+        "name": "LeQuint Allen Jr.",
+        "position": "RB",
+        "status": "Questionable",
+        "injury": "Shoulder"
+      },
+      {
+        "team": "JAX",
+        "name": "Travis Hunter",
+        "position": "CB",
+        "status": "Questionable",
+        "injury": "Thumb"
+      },
+      {
+        "team": "JAX",
+        "name": "Zach Durfee",
+        "position": "DE",
+        "status": "Out",
+        "injury": "Oblique"
+      },
+      {
+        "team": "KC",
+        "name": "L'Jarius Sneed",
+        "position": "CB",
+        "status": "Questionable",
+        "injury": "Knee"
+      },
+      {
+        "team": "KC",
+        "name": "Felix Anudike-Uzomah",
+        "position": "DE",
+        "status": "Out",
+        "injury": "Elbow"
+      },
+      {
+        "team": "KC",
+        "name": "Xavier Worthy",
+        "position": "WR",
+        "status": "Out",
+        "injury": "Shoulder"
+      },
+      {
+        "team": "KC",
+        "name": "Omarr Norman-Lott",
+        "position": "DT",
+        "status": "Out",
+        "injury": "Knee"
+      },
+      {
+        "team": "KC",
+        "name": "Jadon Canady",
+        "position": "CB",
+        "status": "Out",
+        "injury": "Shoulder"
+      },
+      {
+        "team": "KC",
+        "name": "R Mason Thomas",
+        "position": "DE",
+        "status": "Questionable",
+        "injury": "Ankle"
+      },
+      {
+        "team": "LAC",
+        "name": "Deane Leonard",
+        "position": "CB",
+        "status": "Questionable",
+        "injury": "Groin"
+      },
+      {
+        "team": "LAC",
+        "name": "Daiyan Henley",
+        "position": "LB",
+        "status": "Out",
+        "injury": "Knee"
+      },
+      {
+        "team": "LAC",
+        "name": "Tre Harris",
+        "position": "WR",
+        "status": "Questionable",
+        "injury": "Back"
+      },
+      {
+        "team": "LAC",
+        "name": "Isaiah World",
+        "position": "T",
+        "status": "Out",
+        "injury": "Knee"
+      },
+      {
+        "team": "WAS",
+        "name": "Stefon Diggs",
+        "position": "WR",
+        "status": "Questionable",
+        "injury": "Illness"
+      },
+      {
+        "team": "WAS",
+        "name": "Lucas Patrick",
+        "position": "C",
+        "status": "Questionable",
+        "injury": "Elbow"
+      },
+      {
+        "team": "WAS",
+        "name": "Charles Omenihu",
+        "position": "DE",
+        "status": "Questionable",
+        "injury": "Calf"
+      },
+      {
+        "team": "WAS",
+        "name": "Treylon Burks",
+        "position": "WR",
+        "status": "Out",
+        "injury": "Quadricep"
+      },
+      {
+        "team": "WAS",
+        "name": "Percy Butler",
+        "position": "S",
+        "status": "Out",
+        "injury": "Hamstring"
+      },
+      {
+        "team": "WAS",
+        "name": "Quan Martin",
+        "position": "S",
+        "status": "Out",
+        "injury": "Groin"
+      },
+      {
+        "team": "WAS",
+        "name": "Brandon Coleman",
+        "position": "T",
+        "status": "Questionable",
+        "injury": "Knee"
       }
     ]
   }
