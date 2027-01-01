@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T20:07+00:00",
+ "generated_at": "2027-01-01T00:07+00:00",
  "season": 2026,
  "week": 17,
  "liveFromWeek": 9,
@@ -6745,12 +6745,12 @@
      "team": "KC",
      "opp": "LAC",
      "pos": "WR",
-     "chance": 0.2485,
+     "chance": 0.2568,
      "hits": 1,
      "n": 8,
      "own": 0.125,
-     "lift": 0.1235,
-     "est": 41.3,
+     "lift": 0.1318,
+     "est": 43.7,
      "recent": [
       [
        "2026-11-15",
@@ -6789,14 +6789,13 @@
       ]
      ],
      "why": [
-      "+1.3 touches a game from teammates who are out",
       "1.5 red-zone touches a game",
       "scored in 1 of his last 8 games"
      ],
      "result": null
     }
    ],
-   "updated_at": "2026-12-31T15:07-05:00"
+   "updated_at": "2026-12-31T19:07-05:00"
   }
  ]
 }

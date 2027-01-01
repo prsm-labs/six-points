@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T20:07+00:00",
+ "generated_at": "2027-01-01T00:07+00:00",
  "season": 2026,
  "week": 17,
  "rule": {
@@ -6025,8 +6025,8 @@
      "pos": "RB",
      "depth": "RB4",
      "line": 28.9,
-     "est": 12.9,
-     "z": 4.45,
+     "est": 13.2,
+     "z": 4.31,
      "games": [
       32,
       13,
@@ -6146,8 +6146,8 @@
      "pos": "RB",
      "depth": "RB2",
      "line": 56.3,
-     "est": 37.6,
-     "z": 3.04,
+     "est": 38.1,
+     "z": 2.94,
      "games": [
       68,
       35,
@@ -6168,8 +6168,8 @@
      "why": [
       "one big game (171) lifts his average -- 48 a game in the others"
      ],
-     "track": 0.812,
-     "trackN": 557
+     "track": 0.716,
+     "trackN": 697
     },
     {
      "player_id": "00-0039739",
@@ -6234,7 +6234,7 @@
      "trackN": 697
     }
    ],
-   "updated_at": "2026-12-31T15:07-05:00"
+   "updated_at": "2026-12-31T19:07-05:00"
   }
  ]
 }
