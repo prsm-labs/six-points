@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T20:07+00:00",
+ "generated_at": "2027-01-02T00:07+00:00",
  "season": 2026,
  "week": 17,
  "rule": {
@@ -3159,6 +3159,45 @@
      "trackN": 391
     },
     {
+     "player_id": "00-0033288",
+     "name": "George Kittle",
+     "team": "SF",
+     "opp": "PHI",
+     "pos": "TE",
+     "depth": "TE1",
+     "line": 28.3,
+     "est": 52.1,
+     "z": 3.29,
+     "games": [
+      12,
+      80,
+      82,
+      70,
+      24,
+      69,
+      88,
+      58,
+      74,
+      34,
+      55,
+      58,
+      20,
+      38,
+      27
+     ],
+     "last": [
+      20,
+      38,
+      27
+     ],
+     "why": [
+      "role up: +8 yds (teammates out / snaps)",
+      "28 a game lately vs 53 on the season"
+     ],
+     "track": 0.782,
+     "trackN": 391
+    },
+    {
      "player_id": "00-0037840",
      "name": "Kyren Williams",
      "team": "LA",
@@ -3197,39 +3236,79 @@
      "trackN": 754
     },
     {
-     "player_id": "00-0033288",
-     "name": "George Kittle",
-     "team": "SF",
-     "opp": "PHI",
+     "player_id": "00-0037744",
+     "name": "Trey McBride",
+     "team": "ARI",
+     "opp": "LV",
      "pos": "TE",
      "depth": "TE1",
-     "line": 28.3,
-     "est": 44.4,
-     "z": 2.41,
+     "line": 52.3,
+     "est": 73.3,
+     "z": 2.45,
      "games": [
-      12,
-      80,
-      82,
-      70,
-      24,
-      69,
-      88,
+      95,
+      41,
+      75,
+      31,
+      66,
+      53,
+      111,
+      72,
+      54,
+      37,
       58,
-      74,
-      34,
-      55,
-      58,
-      20,
-      38,
-      27
+      67,
+      64,
+      71,
+      22
      ],
      "last": [
-      20,
-      38,
-      27
+      64,
+      71,
+      22
      ],
      "why": [
-      "28 a game lately vs 53 on the season"
+      "role up: +15 yds (teammates out / snaps)",
+      "52 a game lately vs 61 on the season"
+     ],
+     "track": 0.661,
+     "trackN": 754
+    },
+    {
+     "player_id": "00-0041052",
+     "name": "Kaelon Black",
+     "team": "SF",
+     "opp": "PHI",
+     "pos": "RB",
+     "depth": "RB2",
+     "line": 33.7,
+     "est": 50.8,
+     "z": 2.4,
+     "games": [
+      70,
+      25,
+      17,
+      13,
+      16,
+      37,
+      59,
+      70,
+      66,
+      15,
+      6,
+      31,
+      60,
+      31,
+      10
+     ],
+     "last": [
+      60,
+      31,
+      10
+     ],
+     "why": [
+      "role up: +22 yds (teammates out / snaps)",
+      "34 a game lately vs 35 on the season"
      ],
      "track": 0.661,
      "trackN": 754
@@ -3416,7 +3495,7 @@
      "trackN": 754
     }
    ],
-   "updated_at": "2027-01-01T15:07-05:00"
+   "updated_at": "2027-01-01T19:07-05:00"
   }
  ]
 }

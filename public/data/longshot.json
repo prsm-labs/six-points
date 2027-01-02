@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T20:07+00:00",
+ "generated_at": "2027-01-02T00:07+00:00",
  "season": 2026,
  "week": 17,
  "liveFromWeek": 10,
@@ -1644,9 +1644,9 @@
      "tch3": 7.7,
      "gp": 3,
      "rzSeason": 0.84,
-     "pct": 0.9917,
+     "pct": 0.9915,
      "rank": 2,
-     "of": 121,
+     "of": 117,
      "result": null
     },
     {
@@ -1660,9 +1660,9 @@
      "tch3": 8.7,
      "gp": 3,
      "rzSeason": 0.64,
-     "pct": 0.9835,
+     "pct": 0.9829,
      "rank": 3,
-     "of": 121,
+     "of": 117,
      "result": null
     },
     {
@@ -1676,9 +1676,9 @@
      "tch3": 7.0,
      "gp": 3,
      "rzSeason": 0.64,
-     "pct": 0.9677,
+     "pct": 0.9672,
      "rank": 3,
-     "of": 62,
+     "of": 61,
      "result": null
     },
     {
@@ -1692,9 +1692,25 @@
      "tch3": 8.0,
      "gp": 3,
      "rzSeason": 0.66,
-     "pct": 0.9421,
+     "pct": 0.9402,
      "rank": 8,
-     "of": 121,
+     "of": 117,
+     "result": null
+    },
+    {
+     "player_id": "00-0036244",
+     "name": "Colby Parkinson",
+     "team": "LA",
+     "opp": "TB",
+     "pos": "TE",
+     "chance": 0.217,
+     "rz3": 1.33,
+     "tch3": 7.0,
+     "gp": 3,
+     "rzSeason": 1.17,
+     "pct": 0.9344,
+     "rank": 5,
+     "of": 61,
      "result": null
     },
     {
@@ -1708,9 +1724,9 @@
      "tch3": 6.0,
      "gp": 3,
      "rzSeason": 0.73,
-     "pct": 0.9194,
+     "pct": 0.918,
      "rank": 6,
-     "of": 62,
+     "of": 61,
      "result": null
     },
     {
@@ -1740,29 +1756,13 @@
      "tch3": 8.3,
      "gp": 3,
      "rzSeason": 1.11,
-     "pct": 0.8871,
+     "pct": 0.8852,
      "rank": 8,
-     "of": 62,
-     "result": null
-    },
-    {
-     "player_id": "00-0040134",
-     "name": "Pat Bryant",
-     "team": "DEN",
-     "opp": "NE",
-     "pos": "WR",
-     "chance": 0.296,
-     "rz3": 1.33,
-     "tch3": 8.7,
-     "gp": 3,
-     "rzSeason": 0.89,
-     "pct": 0.8595,
-     "rank": 18,
-     "of": 121,
+     "of": 61,
      "result": null
     }
    ],
-   "updated_at": "2027-01-01T15:07-05:00"
+   "updated_at": "2027-01-01T19:07-05:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T20:07+00:00",
+ "generated_at": "2027-01-02T00:07+00:00",
  "season": 2026,
  "week": 17,
  "rule": {
@@ -3483,43 +3483,63 @@
       "trackN": 160
      },
      {
-      "player_id": "00-0033090",
-      "name": "Hunter Henry",
-      "team": "NE",
-      "opp": "DEN",
+      "player_id": "00-0037744",
+      "name": "Trey McBride",
+      "team": "ARI",
+      "opp": "LV",
       "pos": "TE",
-      "est": 37.7,
+      "est": 73.3,
       "depth": "TE1",
-      "game": "DEN-NE",
+      "game": "ARI-LV",
       "stat": "YDS",
-      "line": 50,
-      "label": "50+ scrimmage yards",
-      "chance": 0.1834,
+      "line": 85,
+      "label": "85+ scrimmage yards",
+      "chance": 0.2399,
       "last": [
        8,
        0
       ],
-      "track": 0.197,
+      "track": 0.286,
+      "trackN": 160
+     },
+     {
+      "player_id": "00-0040122",
+      "name": "Ashton Jeanty",
+      "team": "LV",
+      "opp": "ARI",
+      "pos": "RB",
+      "est": 119.7,
+      "depth": "RB1",
+      "game": "ARI-LV",
+      "stat": "TD2",
+      "line": 2,
+      "label": "2+ TDs",
+      "chance": 0.1709,
+      "last": [
+       8,
+       0
+      ],
+      "track": 0.192,
       "trackN": 80
      },
      {
-      "player_id": "00-0041489",
-      "name": "Germie Bernard",
-      "team": "PIT",
-      "opp": "TEN",
-      "pos": "WR",
-      "est": 40.2,
-      "depth": "WR2",
-      "game": "PIT-TEN",
+      "player_id": "00-0036244",
+      "name": "Colby Parkinson",
+      "team": "LA",
+      "opp": "TB",
+      "pos": "TE",
+      "est": 37.5,
+      "depth": "TE1",
+      "game": "LA-TB",
       "stat": "TD",
       "line": 1,
       "label": "Anytime TD",
-      "chance": 0.1513,
+      "chance": 0.167,
       "last": [
        8,
        0
       ],
-      "track": 0.184,
+      "track": 0.191,
       "trackN": 80
      },
      {
@@ -3541,30 +3561,10 @@
       ],
       "track": 0.132,
       "trackN": 49
-     },
-     {
-      "player_id": "00-0040122",
-      "name": "Ashton Jeanty",
-      "team": "LV",
-      "opp": "ARI",
-      "pos": "RB",
-      "est": 96.1,
-      "depth": "RB1",
-      "game": "ARI-LV",
-      "stat": "TD2",
-      "line": 2,
-      "label": "2+ TDs",
-      "chance": 0.1122,
-      "last": [
-       8,
-       0
-      ],
-      "track": 0.116,
-      "trackN": 49
      }
     ]
    },
-   "updated_at": "2027-01-01T15:07-05:00"
+   "updated_at": "2027-01-01T19:07-05:00"
   }
  ]
 }

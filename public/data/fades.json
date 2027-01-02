@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T20:07+00:00",
+ "generated_at": "2027-01-02T00:07+00:00",
  "season": 2026,
  "week": 17,
  "rule": {
@@ -6112,33 +6112,6 @@
      "trackN": 557
     },
     {
-     "player_id": "00-0040172",
-     "name": "Jordan Watkins",
-     "team": "SF",
-     "opp": "PHI",
-     "pos": "WR",
-     "depth": "WR5",
-     "line": 38.3,
-     "est": 23.2,
-     "z": 3.14,
-     "games": [
-      60,
-      22,
-      56,
-      86,
-      49,
-      19,
-      39,
-      14,
-      0
-     ],
-     "why": [
-      "one big game (86) lifts his average -- 32 a game in the others"
-     ],
-     "track": 0.812,
-     "trackN": 557
-    },
-    {
      "player_id": "00-0041013",
      "name": "Emmett Johnson",
      "team": "KC",
@@ -6201,6 +6174,33 @@
      "trackN": 697
     },
     {
+     "player_id": "00-0040172",
+     "name": "Jordan Watkins",
+     "team": "SF",
+     "opp": "PHI",
+     "pos": "WR",
+     "depth": "WR5",
+     "line": 38.3,
+     "est": 24.9,
+     "z": 2.69,
+     "games": [
+      60,
+      22,
+      56,
+      86,
+      49,
+      19,
+      39,
+      14,
+      0
+     ],
+     "why": [
+      "one big game (86) lifts his average -- 32 a game in the others"
+     ],
+     "track": 0.716,
+     "trackN": 697
+    },
+    {
      "player_id": "00-0038543",
      "name": "Jaxon Smith-Njigba",
      "team": "SEA",
@@ -6234,7 +6234,7 @@
      "trackN": 697
     }
    ],
-   "updated_at": "2027-01-01T15:07-05:00"
+   "updated_at": "2027-01-01T19:07-05:00"
   }
  ]
 }
